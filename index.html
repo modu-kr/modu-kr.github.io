@@ -1415,7 +1415,10 @@
 
     function renderVariant(course, variant, index, isMulti) {
       var html = '';
-      html += '<div class="variant-panel" role="tabpanel" id="variant-' + variant.id + '" data-variant-panel="' + index + '"' + (isMulti && index !== 0 ? ' hidden' : '') + ' aria-labelledby="vtab-' + variant.id + '">';
+      var panelAttrs = isMulti
+        ? ' role="tabpanel" id="variant-' + variant.id + '" aria-labelledby="vtab-' + variant.id + '"'
+        : '';
+      html += '<div class="variant-panel"' + panelAttrs + ' data-variant-panel="' + index + '"' + (isMulti && index !== 0 ? ' hidden' : '') + '>';
 
       // 일정표
       html += '<div class="modal-section"><h3>날짜별 일정표</h3><ol class="timeline">';
@@ -1560,7 +1563,8 @@
           closeCourse();
           var calc = $('#calculator');
           if (calc) calc.scrollIntoView({ behavior: 'smooth', block: 'start' });
-          showToast('계산기에 ' + c.name + ' 예시 값을 채웠습니다');
+          var presetLabel = c.name + (variant.label && c.variants ? ' · ' + variant.label : '');
+          showToast('계산기에 ' + presetLabel + ' 예시 값을 채웠습니다');
         });
       });
       $all('[data-close-modal]', content).forEach(function (el) {
