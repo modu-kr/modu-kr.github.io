@@ -266,3 +266,6 @@ table.cmp .row-sub{display:block;font-weight:600;font-size:11.5px;color:var(--in
   .site-header,.toc,.calc,.site-footer,.related{display:none}
   body{background:#fff}
 }
+
+/* AI 생성 이미지 표기 */
+.credit-ai{display:inline-block;font-size:10px;font-weight:800;letter-spacing:.02em;padding:2px 7px;border-radius:999px;background:var(--brand-soft);color:var(--brand-deep);margin-right:4px}
