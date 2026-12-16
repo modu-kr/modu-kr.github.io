@@ -13,15 +13,17 @@
 ## 페이지
 - [홈·코스 비교표](https://modu-kr.github.io/): 7개 코스의 기간·1인 예상 경비·이동수단·추천 시즌 비교
 - [여행 경비 계산기](https://modu-kr.github.io/#calculator): 예산 입력 → 갈 수 있는 코스 추천 + 숙소·티켓·항공 링크
-- [제주](https://modu-kr.github.io/#jeju)
-- [부산](https://modu-kr.github.io/#busan)
-- [강릉·속초](https://modu-kr.github.io/#gangneung)
-- [도쿄](https://modu-kr.github.io/#tokyo)
-- [오사카·교토](https://modu-kr.github.io/#osaka)
-- [다낭](https://modu-kr.github.io/#danang)
-- [방콕](https://modu-kr.github.io/#bangkok)
 - [자주 묻는 질문](https://modu-kr.github.io/#faq)
 - [제휴·광고 고지](https://modu-kr.github.io/#disclosure) · [면책](https://modu-kr.github.io/#disclaimer) · [개인정보처리방침](https://modu-kr.github.io/#privacy)
+
+## 도시별 개별 가이드 (독립 페이지)
+- [제주 2박 3일](https://modu-kr.github.io/jeju/): 힐링 · 자연 · 드라이브 1인 45~75만 원 · 렌터카 또는 광역버스
+- [부산 1박 2일](https://modu-kr.github.io/busan/): 도시 · 미식 · 야경 1인 28~45만 원 · KTX·SRT + 도시철도
+- [강릉·속초 1박 2일](https://modu-kr.github.io/gangneung/): 바다 · 휴양 · 카페 1인 22~37만 원 · KTX 강릉 + 렌터카·버스
+- [도쿄 3박 4일](https://modu-kr.github.io/tokyo/): 도시 · 트렌드 · 야경 1인 90~165만 원 · 지하철 · JR · 도보
+- [오사카·교토 3박 4일](https://modu-kr.github.io/osaka/): 도시 · 미식 · 고도 1인 85~155만 원 · 지하철 · JR · 사철
+- [다낭 4박 5일](https://modu-kr.github.io/danang/): 휴양 · 해변 · 가성비 1인 75~130만 원 · 항공 + 택시·그랩
+- [방콕 4박 5일](https://modu-kr.github.io/bangkok/): 도시 · 사원 · 야시장 1인 75~140만 원 · 항공 + BTS·MRT·보트
 
 ## 코스별 요약
 ### 제주 (1인 약 47만 원)
