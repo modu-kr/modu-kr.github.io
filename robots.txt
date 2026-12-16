@@ -1,4 +1,49 @@
+# 모두의 여행·나들이 — 검색·AI 크롤러 허용 정책 (2026-12-16)
 User-agent: *
+Allow: /
+
+# AI 검색/에이전트 크롤러 (인용·요약 목적)
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-Web
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Perplexity-User
+Allow: /
+
+User-agent: Applebot
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+# 국내 검색
+User-agent: Yeti
+Allow: /
+
+User-agent: Daum
 Allow: /
 
 Sitemap: https://modu-kr.github.io/sitemap.xml
