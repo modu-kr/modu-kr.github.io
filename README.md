@@ -15,7 +15,7 @@
 | `city.css` / `city.js` | 도시 페이지 공통 스타일·스크립트(경비 계산기, 체크리스트 저장) |
 | `photos/` | 실사 사진 18장 × 640w/1280w (Wikimedia Commons, CC0·PD·CC BY·CC BY-SA) |
 | `robots.txt` | 검색·AI 크롤러 허용 정책 + Sitemap 선언 |
-| `sitemap.xml` | 정규 URL 36개 (홈 + 한국어 7 + 다국어 28), `xhtml:link` hreflang 포함 |
+| `sitemap.xml` | 정규 URL 36개 (홈 + 한국어 7 + 다국어 28), `lastmod` 자동 생성 |
 | `llms.txt` / `llms-full.txt` | AI 검색용 요약·전체 데이터 |
 | `ads.txt` | Google AdSense |
 | `googleb51124ba16cc4a13.html` | Google Search Console 소유권 확인 파일 |
