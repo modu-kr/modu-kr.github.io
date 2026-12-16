@@ -115,7 +115,6 @@
     var input = document.getElementById('passRides');
     var verdictEl = document.getElementById('passVerdict');
     var detailEl = document.getElementById('passDetail');
-    var compareEl = document.getElementById('passCompare');
     if (!input || !verdictEl) return;
 
     var price = parseFloat(root.getAttribute('data-price')) || 0;
@@ -147,7 +146,6 @@
         price: moneyText(cur, price, lang),
         single_total: singleTotal
       });
-      compareEl.textContent = moneyText(cur, price, lang) + ' vs ' + singleTotal;
     }
 
     input.addEventListener('input', render);
