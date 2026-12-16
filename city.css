@@ -223,3 +223,31 @@ tbody tr.total th,tbody tr.total td{font-weight:800;color:var(--pine-deep)}
   .site-header,.toc,.calc,.site-footer,.related{display:none}
   body{background:#fff}
 }
+
+/* ---------- 공항 비교표 · 패스 계산기 · 준비물 체크리스트 (v2 모듈) ---------- */
+table.cmp th[scope="row"]{display:table-cell}
+table.cmp .row-sub{display:block;font-weight:600;font-size:12px;color:var(--ink-mute);letter-spacing:.01em}
+.pass-calc{margin-top:6px}
+.pass-facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:0 0 14px;padding:0}
+.pass-facts>div{border:1px solid var(--line);border-radius:var(--radius-sm);background:var(--paper);padding:10px 12px}
+.pass-facts dt{font-size:11.5px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--ink-mute);margin:0 0 3px}
+.pass-facts dd{margin:0;font-weight:700;font-size:14px;line-height:1.5}
+.pass-calc .calc-total{font-size:clamp(19px,2.6vw,24px);line-height:1.4}
+.pass-calc .calc-total.is-yes{color:var(--pine)}
+.pass-calc .calc-total.is-no{color:var(--coral)}
+#prepChecklist{margin-top:12px}
+@media (max-width:680px){
+  .pass-facts{grid-template-columns:1fr}
+  table.cmp th,table.cmp td{padding:10px 10px;font-size:13px}
+}
+
+/* ---------- 모바일 가로 넘침 방지 (v2) ---------- */
+.field input,.field select{width:100%;min-width:0}
+.calc,.calc-form,.calc-out,.calc-grid,.pass-facts{min-width:0}
+.calc-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+html:not([lang="ko"]) body{word-break:normal;overflow-wrap:anywhere}
+@media (max-width:520px){
+  .calc-grid{grid-template-columns:1fr}
+  .pass-facts{grid-template-columns:1fr}
+  .bars .bar-top{flex-wrap:wrap}
+}

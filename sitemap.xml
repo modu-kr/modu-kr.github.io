@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://modu-kr.github.io/</loc>
     <lastmod>2026-12-16</lastmod>
@@ -8,44 +8,422 @@
   </url>
   <url>
     <loc>https://modu-kr.github.io/jeju/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://modu-kr.github.io/jeju/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://modu-kr.github.io/en/jeju/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://modu-kr.github.io/ja/jeju/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://modu-kr.github.io/zh/jeju/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://modu-kr.github.io/th/jeju/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://modu-kr.github.io/jeju/"/>
     <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://modu-kr.github.io/en/jeju/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://modu-kr.github.io/jeju/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://modu-kr.github.io/en/jeju/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://modu-kr.github.io/ja/jeju/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://modu-kr.github.io/zh/jeju/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://modu-kr.github.io/th/jeju/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://modu-kr.github.io/jeju/"/>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://modu-kr.github.io/ja/jeju/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://modu-kr.github.io/jeju/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://modu-kr.github.io/en/jeju/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://modu-kr.github.io/ja/jeju/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://modu-kr.github.io/zh/jeju/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://modu-kr.github.io/th/jeju/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://modu-kr.github.io/jeju/"/>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://modu-kr.github.io/zh/jeju/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://modu-kr.github.io/jeju/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://modu-kr.github.io/en/jeju/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://modu-kr.github.io/ja/jeju/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://modu-kr.github.io/zh/jeju/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://modu-kr.github.io/th/jeju/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://modu-kr.github.io/jeju/"/>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://modu-kr.github.io/th/jeju/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://modu-kr.github.io/jeju/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://modu-kr.github.io/en/jeju/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://modu-kr.github.io/ja/jeju/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://modu-kr.github.io/zh/jeju/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://modu-kr.github.io/th/jeju/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://modu-kr.github.io/jeju/"/>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://modu-kr.github.io/busan/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://modu-kr.github.io/busan/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://modu-kr.github.io/en/busan/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://modu-kr.github.io/ja/busan/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://modu-kr.github.io/zh/busan/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://modu-kr.github.io/th/busan/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://modu-kr.github.io/busan/"/>
     <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://modu-kr.github.io/en/busan/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://modu-kr.github.io/busan/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://modu-kr.github.io/en/busan/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://modu-kr.github.io/ja/busan/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://modu-kr.github.io/zh/busan/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://modu-kr.github.io/th/busan/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://modu-kr.github.io/busan/"/>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://modu-kr.github.io/ja/busan/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://modu-kr.github.io/busan/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://modu-kr.github.io/en/busan/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://modu-kr.github.io/ja/busan/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://modu-kr.github.io/zh/busan/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://modu-kr.github.io/th/busan/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://modu-kr.github.io/busan/"/>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://modu-kr.github.io/zh/busan/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://modu-kr.github.io/busan/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://modu-kr.github.io/en/busan/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://modu-kr.github.io/ja/busan/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://modu-kr.github.io/zh/busan/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://modu-kr.github.io/th/busan/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://modu-kr.github.io/busan/"/>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://modu-kr.github.io/th/busan/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://modu-kr.github.io/busan/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://modu-kr.github.io/en/busan/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://modu-kr.github.io/ja/busan/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://modu-kr.github.io/zh/busan/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://modu-kr.github.io/th/busan/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://modu-kr.github.io/busan/"/>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://modu-kr.github.io/gangneung/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://modu-kr.github.io/gangneung/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://modu-kr.github.io/en/gangneung/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://modu-kr.github.io/ja/gangneung/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://modu-kr.github.io/zh/gangneung/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://modu-kr.github.io/th/gangneung/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://modu-kr.github.io/gangneung/"/>
     <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://modu-kr.github.io/en/gangneung/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://modu-kr.github.io/gangneung/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://modu-kr.github.io/en/gangneung/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://modu-kr.github.io/ja/gangneung/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://modu-kr.github.io/zh/gangneung/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://modu-kr.github.io/th/gangneung/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://modu-kr.github.io/gangneung/"/>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://modu-kr.github.io/ja/gangneung/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://modu-kr.github.io/gangneung/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://modu-kr.github.io/en/gangneung/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://modu-kr.github.io/ja/gangneung/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://modu-kr.github.io/zh/gangneung/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://modu-kr.github.io/th/gangneung/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://modu-kr.github.io/gangneung/"/>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://modu-kr.github.io/zh/gangneung/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://modu-kr.github.io/gangneung/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://modu-kr.github.io/en/gangneung/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://modu-kr.github.io/ja/gangneung/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://modu-kr.github.io/zh/gangneung/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://modu-kr.github.io/th/gangneung/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://modu-kr.github.io/gangneung/"/>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://modu-kr.github.io/th/gangneung/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://modu-kr.github.io/gangneung/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://modu-kr.github.io/en/gangneung/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://modu-kr.github.io/ja/gangneung/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://modu-kr.github.io/zh/gangneung/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://modu-kr.github.io/th/gangneung/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://modu-kr.github.io/gangneung/"/>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://modu-kr.github.io/tokyo/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://modu-kr.github.io/tokyo/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://modu-kr.github.io/en/tokyo/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://modu-kr.github.io/ja/tokyo/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://modu-kr.github.io/zh/tokyo/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://modu-kr.github.io/th/tokyo/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://modu-kr.github.io/tokyo/"/>
     <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://modu-kr.github.io/en/tokyo/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://modu-kr.github.io/tokyo/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://modu-kr.github.io/en/tokyo/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://modu-kr.github.io/ja/tokyo/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://modu-kr.github.io/zh/tokyo/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://modu-kr.github.io/th/tokyo/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://modu-kr.github.io/tokyo/"/>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://modu-kr.github.io/ja/tokyo/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://modu-kr.github.io/tokyo/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://modu-kr.github.io/en/tokyo/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://modu-kr.github.io/ja/tokyo/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://modu-kr.github.io/zh/tokyo/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://modu-kr.github.io/th/tokyo/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://modu-kr.github.io/tokyo/"/>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://modu-kr.github.io/zh/tokyo/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://modu-kr.github.io/tokyo/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://modu-kr.github.io/en/tokyo/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://modu-kr.github.io/ja/tokyo/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://modu-kr.github.io/zh/tokyo/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://modu-kr.github.io/th/tokyo/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://modu-kr.github.io/tokyo/"/>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://modu-kr.github.io/th/tokyo/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://modu-kr.github.io/tokyo/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://modu-kr.github.io/en/tokyo/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://modu-kr.github.io/ja/tokyo/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://modu-kr.github.io/zh/tokyo/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://modu-kr.github.io/th/tokyo/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://modu-kr.github.io/tokyo/"/>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://modu-kr.github.io/osaka/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://modu-kr.github.io/osaka/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://modu-kr.github.io/en/osaka/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://modu-kr.github.io/ja/osaka/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://modu-kr.github.io/zh/osaka/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://modu-kr.github.io/th/osaka/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://modu-kr.github.io/osaka/"/>
     <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://modu-kr.github.io/en/osaka/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://modu-kr.github.io/osaka/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://modu-kr.github.io/en/osaka/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://modu-kr.github.io/ja/osaka/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://modu-kr.github.io/zh/osaka/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://modu-kr.github.io/th/osaka/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://modu-kr.github.io/osaka/"/>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://modu-kr.github.io/ja/osaka/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://modu-kr.github.io/osaka/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://modu-kr.github.io/en/osaka/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://modu-kr.github.io/ja/osaka/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://modu-kr.github.io/zh/osaka/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://modu-kr.github.io/th/osaka/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://modu-kr.github.io/osaka/"/>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://modu-kr.github.io/zh/osaka/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://modu-kr.github.io/osaka/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://modu-kr.github.io/en/osaka/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://modu-kr.github.io/ja/osaka/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://modu-kr.github.io/zh/osaka/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://modu-kr.github.io/th/osaka/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://modu-kr.github.io/osaka/"/>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://modu-kr.github.io/th/osaka/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://modu-kr.github.io/osaka/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://modu-kr.github.io/en/osaka/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://modu-kr.github.io/ja/osaka/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://modu-kr.github.io/zh/osaka/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://modu-kr.github.io/th/osaka/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://modu-kr.github.io/osaka/"/>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://modu-kr.github.io/danang/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://modu-kr.github.io/danang/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://modu-kr.github.io/en/danang/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://modu-kr.github.io/ja/danang/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://modu-kr.github.io/zh/danang/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://modu-kr.github.io/th/danang/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://modu-kr.github.io/danang/"/>
     <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
+    <loc>https://modu-kr.github.io/en/danang/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://modu-kr.github.io/danang/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://modu-kr.github.io/en/danang/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://modu-kr.github.io/ja/danang/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://modu-kr.github.io/zh/danang/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://modu-kr.github.io/th/danang/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://modu-kr.github.io/danang/"/>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://modu-kr.github.io/ja/danang/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://modu-kr.github.io/danang/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://modu-kr.github.io/en/danang/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://modu-kr.github.io/ja/danang/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://modu-kr.github.io/zh/danang/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://modu-kr.github.io/th/danang/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://modu-kr.github.io/danang/"/>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://modu-kr.github.io/zh/danang/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://modu-kr.github.io/danang/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://modu-kr.github.io/en/danang/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://modu-kr.github.io/ja/danang/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://modu-kr.github.io/zh/danang/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://modu-kr.github.io/th/danang/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://modu-kr.github.io/danang/"/>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://modu-kr.github.io/th/danang/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://modu-kr.github.io/danang/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://modu-kr.github.io/en/danang/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://modu-kr.github.io/ja/danang/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://modu-kr.github.io/zh/danang/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://modu-kr.github.io/th/danang/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://modu-kr.github.io/danang/"/>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://modu-kr.github.io/bangkok/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://modu-kr.github.io/bangkok/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://modu-kr.github.io/en/bangkok/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://modu-kr.github.io/ja/bangkok/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://modu-kr.github.io/zh/bangkok/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://modu-kr.github.io/th/bangkok/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://modu-kr.github.io/bangkok/"/>
     <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://modu-kr.github.io/en/bangkok/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://modu-kr.github.io/bangkok/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://modu-kr.github.io/en/bangkok/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://modu-kr.github.io/ja/bangkok/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://modu-kr.github.io/zh/bangkok/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://modu-kr.github.io/th/bangkok/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://modu-kr.github.io/bangkok/"/>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://modu-kr.github.io/ja/bangkok/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://modu-kr.github.io/bangkok/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://modu-kr.github.io/en/bangkok/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://modu-kr.github.io/ja/bangkok/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://modu-kr.github.io/zh/bangkok/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://modu-kr.github.io/th/bangkok/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://modu-kr.github.io/bangkok/"/>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://modu-kr.github.io/zh/bangkok/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://modu-kr.github.io/bangkok/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://modu-kr.github.io/en/bangkok/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://modu-kr.github.io/ja/bangkok/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://modu-kr.github.io/zh/bangkok/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://modu-kr.github.io/th/bangkok/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://modu-kr.github.io/bangkok/"/>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://modu-kr.github.io/th/bangkok/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://modu-kr.github.io/bangkok/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://modu-kr.github.io/en/bangkok/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://modu-kr.github.io/ja/bangkok/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://modu-kr.github.io/zh/bangkok/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://modu-kr.github.io/th/bangkok/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://modu-kr.github.io/bangkok/"/>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
   </url>
 </urlset>

@@ -375,3 +375,42 @@
 
 ---
 출처 페이지에 제휴 링크가 포함되어 있으며, 예약·결제·환불의 책임은 각 서비스 제공처에 있습니다.
+
+## 다국어 페이지 색인 (영·일·중·태 × 7도시)
+
+### English
+- [Jeju 3-Day Itinerary (2 Nights) — Route, Budget & Airport Transfer](https://modu-kr.github.io/en/jeju/) — A west-coast to east-coast Jeju route for 2 nights: day-by-day plan, per-person budget around ₩470,000, airport transfer options, rental-car break-even and a 6-item prep checklist.
+- [Busan 2-Day Itinerary (1 Night) — Route, Budget & Airport Transfer](https://modu-kr.github.io/en/busan/) — A weekend Busan route by KTX: Yeongdo, Jagalchi, Gwangalli night views and the Haeundae beach train, with per-person costs, Gimhae airport transfer comparison and a pass break-even check.
+- [Gangneung & Sokcho 2-Day Itinerary (1 Night) — Route, Budget](https://modu-kr.github.io/en/gangneung/) — An east-coast drive from Anmok coffee street and Gyeongpo to Jumunjin and Sokcho market: day-by-day plan, costs, KTX and airport access, rental-car break-even and prep checklist.
+- [Tokyo 4-Day Itinerary (3 Nights) — Route, Budget & Subway Pass Check](https://modu-kr.github.io/en/tokyo/) — A 3-night Tokyo plan: Asakusa, Shibuya and Shinjuku by day, with per-person budget, Narita and Haneda transfer comparison, a Tokyo Subway Ticket break-even check and prep checklist.
+- [Osaka & Kyoto 4-Day Itinerary (3 Nights) — Route, Budget & Pass Check](https://modu-kr.github.io/en/osaka/) — Osaka and Kyoto in 3 nights: Dotonbori and Osaka Castle, a full Kyoto day at Fushimi Inari and Gion, plus budget, Kansai airport transfer comparison and Osaka Amazing Pass break-even.
+- [Da Nang 5-Day Itinerary (4 Nights) — Route, Budget & Airport Transfer](https://modu-kr.github.io/en/danang/) — Danang for 4 nights: My Khe beach, Ba Na Hills and the Golden Bridge, Hoi An at night, plus per-person budget, airport transfer comparison and a motorbike rental break-even check.
+- [Bangkok 5-Day Itinerary (4 Nights) — Route, Budget & Airport Transfer](https://modu-kr.github.io/en/bangkok/) — Bangkok for 4 nights: Wat Arun and the old town, Chatuchak market, a river boat evening, plus per-person budget, Suvarnabhumi and Don Mueang transfer comparison and a BTS pass check.
+
+### 日本語
+- [済州島 2泊3日の旅 — モデルコース・予算・空港からの移動](https://modu-kr.github.io/ja/jeju/) — 西海岸から東海岸へ周る済州島2泊3日のモデルコース。日別スケジュール、1人約47万ウォンの予算、空港からの移動比較、レンタカーの元取り計算、持ち物6点チェックをまとめました。
+- [釜山 1泊2日の旅 — モデルコース・予算・金海空港からの移動](https://modu-kr.github.io/ja/busan/) — KTXで行く週末釜山。影島・チャガルチ・広安里の夜景・海雲台のビーチトレインを巡る1泊2日のモデルコースと、1人予算、金海空港からの移動比較、パスの元取り計算をまとめました。
+- [江陵・束草 1泊2日の旅 — モデルコース・予算・アクセス](https://modu-kr.github.io/ja/gangneung/) — 安木コーヒー通りと鏡浦から注文津、束草市場へ北上する東海岸1泊2日のモデルコース。日別日程、費用、KTXと空港アクセス、レンタカーの元取り計算をまとめました。
+- [東京 3泊4日の旅 — モデルコース・予算・地下鉄パスの元取り](https://modu-kr.github.io/ja/tokyo/) — 浅草・渋谷・新宿を巡る東京3泊4日のモデルコース。1人予算、成田・羽田からの移動比較、東京メトロ24時間券の元取り計算、持ち物チェックをまとめました。
+- [大阪・京都 3泊4日の旅 — モデルコース・予算・周遊パスの元取り](https://modu-kr.github.io/ja/osaka/) — 道頓堀と大阪城、伏見稲荷・祇園・嵐山の京都1日を組み合わせた大阪・京都3泊4日。1人予算、関西空港からの移動比較、大阪周遊パスの元取り計算をまとめました。
+- [ダナン 4泊5日の旅 — モデルコース・予算・空港からの移動](https://modu-kr.github.io/ja/danang/) — ミーケービーチ、バーナーヒルズとゴールデンブリッジ、夜のホイアンを巡るダナン4泊5日。1人予算、空港からの移動比較、バイクレンタルの元取り計算をまとめました。
+- [バンコク 4泊5日の旅 — モデルコース・予算・空港からの移動](https://modu-kr.github.io/ja/bangkok/) — ワットアルンと旧市街、チャトゥチャック市場、川船の夕べを巡るバンコク4泊5日。1人予算、スワンナプームとドンムアンからの移動比較、BTS1日券の元取りをまとめました。
+
+### 中文(简体)
+- [济州岛 3天2夜行程 — 路线、预算与机场交通](https://modu-kr.github.io/zh/jeju/) — 从西海岸到东海岸环游济州岛的2晚3天路线：逐日行程、人均约47万韩元预算、机场交通对比、租车回本计算和6项出行准备清单。
+- [釜山 2天1夜行程 — 路线、预算与金海机场交通](https://modu-kr.github.io/zh/busan/) — 乘KTX周末游釜山：影岛、札嘎其、广安里夜景与海云台海边列车，附人均预算、金海机场进城方式对比与交通卡回本计算。
+- [江陵·束草 2天1夜行程 — 路线、预算与交通](https://modu-kr.github.io/zh/gangneung/) — 从安木咖啡街、镜浦一路向北到注文津与束草市场的东海岸1晚2天路线：逐日行程、费用、KTX与机场交通、租车回本计算与准备清单。
+- [东京 4天3夜行程 — 路线、预算与地铁卡回本计算](https://modu-kr.github.io/zh/tokyo/) — 浅草、涩谷、新宿的东京3晚4天路线：逐日行程、人均预算、成田与羽田机场交通对比、东京地铁24/48/72小时券回本计算与准备清单。
+- [大阪·京都 4天3夜行程 — 路线、预算与周游卡回本计算](https://modu-kr.github.io/zh/osaka/) — 道顿堀与大阪城，加上伏见稻荷、祇园与岚山的京都一日游：大阪·京都3晚4天路线、人均预算、关西机场交通对比与大阪周游卡回本计算。
+- [岘港 5天4夜行程 — 路线、预算与机场交通](https://modu-kr.github.io/zh/danang/) — 美溪海滩、巴拿山与黄金桥、夜晚会安古镇的岘港4晚5天路线，含人均预算、机场交通对比与摩托租车回本计算。
+- [曼谷 5天4夜行程 — 路线、预算与机场交通](https://modu-kr.github.io/zh/bangkok/) — 郑王庙与老城、恰图恰市场、湄南河夜游船的曼谷4晚5天路线，含人均预算、素万那普与廊曼机场交通对比及BTS一日票回本计算。
+
+### ไทย
+- [เส้นทางเชจู 3 วัน 2 คืน — แผนเที่ยว งบประมาณ และการเดินทางจากสนามบิน](https://modu-kr.github.io/th/jeju/) — เส้นทางวนเกาะเชจูจากชายฝั่งตะวันตกสู่ตะวันออกใน 2 คืน แผนรายวัน งบประมาณประมาณ 470,000 วอนต่อคน ตัวเลือกการเดินทางจากสนามบิน คุ้มไหมรถเช่า และเช็กลิสต์ 6 อย่าง
+- [เส้นทางปูซาน 2 วัน 1 คืน — แผนเที่ยว งบ และการเดินทางจากสนามบินกิมแฮ](https://modu-kr.github.io/th/busan/) — ทริปสุดสัปดาห์ปูซานด้วย KTX: ยองโด จากัลชี วิวกลางคืนควังอัลลี และรถไฟชายหาดแฮอุนแด พร้อมงบต่อคน วิธีเดินทางจากสนามบินกิมแฮ และคุ้มไหมพาส
+- [เส้นทางคังนึง–ซกโช 2 วัน 1 คืน — แผนเที่ยว งบ และการเดินทาง](https://modu-kr.github.io/th/gangneung/) — เส้นทางขับเลียบชายฝั่งตะวันออกจากถนนคาเฟ่อันมกและคยองโพไปชูมุนจินและตลาดซกโช: แผนรายวัน ค่าใช้จ่าย KTX และสนามบิน คุ้มไหมรถเช่า
+- [เส้นทางโตเกียว 4 วัน 3 คืน — แผนเที่ยว งบ และคุ้มไหมตั๋วรถไฟใต้ดิน](https://modu-kr.github.io/th/tokyo/) — แผนโตเกียว 3 คืน: อาซากุสะ ชิบูย่า ชินจูกุ พร้อมงบต่อคน การเดินทางจากนาริตะและฮาเนดะ คุ้มไหม Tokyo Subway Ticket และเช็กลิสต์ก่อนเที่ยว
+- [เส้นทางโอซาก้า–เกียวโต 4 วัน 3 คืน — แผนเที่ยว งบ และคุ้มไหมพาส](https://modu-kr.github.io/th/osaka/) — โอซาก้าและเกียวโต 3 คืน: โดทงโบริกับปราสาทโอซาก้า หนึ่งวันเต็มที่ฟูชิมิอินาริ กิองและอาราชิยามะ พร้อมงบ วิธีเดินทางจากสนามบินคันไซ และคุ้มไหม Osaka Amazing Pass
+- [เส้นทางดานัง 5 วัน 4 คืน — แผนเที่ยว งบ และการเดินทางจากสนามบิน](https://modu-kr.github.io/th/danang/) — ดานัง 4 คืน: หาดหมีเค บานาฮิลส์กับสะพานทอง หอยอันยามค่ำ พร้อมงบต่อคน วิธีเดินทางจากสนามบิน และคุ้มไหมเช่ามอเตอร์ไซค์
+- [เส้นทางกรุงเทพฯ 5 วัน 4 คืน — แผนเที่ยว งบ และการเดินทางจากสนามบิน](https://modu-kr.github.io/th/bangkok/) — กรุงเทพฯ 4 คืน: วัดอรุณกับเมืองเก่า ตลาดจตุจักร ล่องเรือเจ้าพระยาตอนค่ำ พร้อมงบต่อคน วิธีเดินทางจากสุวรรณภูมิและดอนเมือง และคุ้มไหมตั๋ว BTS วันเดียว
+

@@ -10,6 +10,10 @@
 <meta name="theme-color" content="#0e5a54">
 <link rel="canonical" href="https://modu-kr.github.io/busan/">
 <link rel="alternate" hreflang="ko" href="https://modu-kr.github.io/busan/">
+<link rel="alternate" hreflang="en" href="https://modu-kr.github.io/en/busan/">
+<link rel="alternate" hreflang="ja" href="https://modu-kr.github.io/ja/busan/">
+<link rel="alternate" hreflang="zh-Hans" href="https://modu-kr.github.io/zh/busan/">
+<link rel="alternate" hreflang="th" href="https://modu-kr.github.io/th/busan/">
 <link rel="alternate" hreflang="x-default" href="https://modu-kr.github.io/busan/">
 
 <meta property="og:type" content="article">
@@ -192,7 +196,7 @@
       <a class="lnk-sec" href="#cost">경비</a>
       <a class="lnk-sec" href="#faq">FAQ</a>
       <span class="lang-mini" aria-label="언어 전환">
-        <span aria-current="true">한국어</span><a href="../?lang=en#busan" hreflang="en">EN</a><a href="../?lang=ja#busan" hreflang="ja">日本語</a><a href="../?lang=zh#busan" hreflang="zh-Hans">中文</a><a href="../?lang=th#busan" hreflang="th">ไทย</a>
+        <span aria-current="true">한국어</span><a href="../en/busan/" hreflang="en">EN</a><a href="../ja/busan/" hreflang="ja">日本語</a><a href="../zh/busan/" hreflang="zh-Hans">中文</a><a href="../th/busan/" hreflang="th">ไทย</a>
       </span>
     </nav>
   </div>
@@ -227,6 +231,9 @@
         <li><a href="#overview">코스 소개</a></li>
         <li><a href="#itinerary">일정표</a></li>
         <li><a href="#cost">예상 경비</a></li>
+        <li><a href="#airport">공항↔시내 비교</a></li>
+        <li><a href="#pass">패스 본전 계산기</a></li>
+        <li><a href="#prep">준비물 체크리스트</a></li>
         <li><a href="#stay">추천 숙소</a></li>
         <li><a href="#tickets">티켓 체크리스트</a></li>
         <li><a href="#tips">여행 팁</a></li>
@@ -312,10 +319,56 @@
       </div>
     </section>
 
-    <section class="sec sec-alt" id="stay" aria-labelledby="stayT">
+    <section class="sec sec-alt" id="airport" aria-labelledby="airT">
       <div class="wrap">
         <div class="sec-head">
-          <span class="sec-num">04 — WHERE TO STAY</span>
+          <span class="sec-num">04 — AIRPORT</span>
+          <h2 id="airT">공항에서 시내까지 1분 비교</h2>
+          <p>공항에서 숙소까지, 수단별 소요 시간과 참고 요금을 한 표로 비교했습니다. 표의 요금은 2026년 12월 기준 참고치이며 교통 상황·환율·시간대에 따라 달라집니다.</p>
+        </div>
+        <div class="table-shell"><table class="cmp"><caption>김해국제공항(PUS) → 서면·부산역·해운대</caption><thead><tr><th scope="col">수단</th><th scope="col">소요 시간</th><th scope="col">참고 요금</th><th scope="col">이런 분께</th></tr></thead><tbody><tr><th scope="row">부산김해경전철 + 도시철도<span class="row-sub">철도·지하철</span></th><td>약 25~50분</td><td>약 1,600원~1,800원</td><td>가성비</td></tr>
+<tr><th scope="row">공항리무진 2 (서면·부전)<span class="row-sub">리무진 버스</span></th><td>약 50분</td><td>약 6,000원</td><td>환승 없이</td></tr>
+<tr><th scope="row">공항리무진 1 (해운대)<span class="row-sub">리무진 버스</span></th><td>약 70~90분</td><td>약 9,500원</td><td>일행·가족</td></tr>
+<tr><th scope="row">택시<span class="row-sub">택시</span></th><td>약 40~45분</td><td>약 18,000원~25,000원</td><td>짐이 많을 때</td></tr></tbody></table></div>
+        <div class="notice" style="margin-top:16px">
+          <p>아래 버튼은 제휴 마케팅 링크입니다. 실시간 요금과 예약 가능 여부는 파트너 사이트에서 확인하세요.</p>
+          <div class="card-actions"><a class="btn btn-aff " href="https://www.klook.com/ko/" target="_blank" rel="sponsored noopener noreferrer" data-affiliate="klook">공항 픽업·이동 비교 (Klook)</a></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="sec" id="pass" aria-labelledby="passT">
+      <div class="wrap">
+        <div class="sec-head">
+          <span class="sec-num">05 — PASS CHECK</span>
+          <h2 id="passT">패스·렌터카 본전 계산기</h2>
+          <p>대표 패스나 렌터카를 살지, 그때그때 결제할지 하루 이용 횟수로 바로 판정합니다. 환율·요금 개정으로 숫자는 달라질 수 있습니다.</p>
+        </div>
+        <div class="calc pass-calc" id="passCalc" data-price="55000" data-single="12000" data-break="5" data-cur="KRW" data-scur="KRW" data-lang="ko" data-l-yes="패스·렌터카가 유리합니다" data-l-no="개별 결제가 유리합니다" data-l-result="내 1일 {n}회 → {verdict}" data-l-break="본전 {n}회 · 패스 {price} vs 개별 {single_total}" data-l-rides="회"><div class="calc-form"><h3>비짓부산패스 24시간</h3><dl class="pass-facts"><div><dt>대상</dt><dd>부산 34곳 무료 입장 + 150곳 할인(외국인 전용)</dd></div><div><dt>패스·차량 가격</dt><dd>55,000원</dd></div><div><dt>1회 기준 요금</dt><dd>12,000원</dd></div></dl><div class="calc-grid"><div class="field"><label for="passRides">1일 예상 이용 횟수</label><input id="passRides" type="number" min="0" max="30" value="6" inputmode="numeric"><span class="hint">회</span></div></div><p class="calc-note">48시간권은 85,000원, BIG3·BIG5는 45,000·65,000원입니다. 외국인 전용이라 여권이 필요하고, 모바일 패스는 교통카드 기능이 없습니다.</p></div><div class="calc-out" aria-live="polite"><h3>본전 지점</h3><p class="calc-total" id="passVerdict">—</p><p class="calc-sub" id="passDetail"></p><p class="calc-sub" id="passCompare"></p></div></div>
+        <p class="calc-note">패스 요금은 2026년 12월 기준 공개된 가격표를 참고했습니다. 판매 조건·대상(외국인 전용 등)은 구매 전 공식 안내를 확인하세요.</p>
+      </div>
+    </section>
+
+    <section class="sec sec-alt" id="prep" aria-labelledby="prepT">
+      <div class="wrap">
+        <div class="sec-head">
+          <span class="sec-num">06 — PREP CHECKLIST</span>
+          <h2 id="prepT">eSIM·준비물 6종 체크리스트</h2>
+          <p>출발 전에 챙길 6가지입니다. 체크한 내용은 이 브라우저에만 저장되고 서버로 전송되지 않습니다.</p>
+        </div>
+        <p class="progress" id="prepProgress" data-tpl="{done}/{total} 준비 완료">0/6 준비 완료</p><ul class="checks" id="prepChecklist" data-slug="busan"><li><input type="checkbox" id="prep-0" data-key="0"><span class="ck-body"><label class="ck-name" for="prep-0">eSIM·유심 준비</label><p class="ck-note">도착 후 데이터가 필요하면 출발 전에 설치·개통</p></span></li>
+<li><input type="checkbox" id="prep-1" data-key="1"><span class="ck-body"><label class="ck-name" for="prep-1">공항 픽업·교통카드</label><p class="ck-note">심야 도착·짐이 많으면 픽업 예약, 시내 이동은 교통카드 충전</p></span></li>
+<li><input type="checkbox" id="prep-2" data-key="2"><span class="ck-body"><label class="ck-name" for="prep-2">입장권·패스 사전 예매</label><p class="ck-note">시간 지정 입장·주말 매진이 있는 곳은 미리 예약</p></span></li>
+<li><input type="checkbox" id="prep-3" data-key="3"><span class="ck-body"><label class="ck-name" for="prep-3">여행자보험</label><p class="ck-note">의료비·휴대품 손해 보장 범위를 확인하고 가입</p></span></li>
+<li><input type="checkbox" id="prep-4" data-key="4"><span class="ck-body"><label class="ck-name" for="prep-4">오프라인 지도 저장</label><p class="ck-note">데이터가 끊겨도 길을 찾도록 지도·교통 앱을 미리 내려받기</p></span></li>
+<li><input type="checkbox" id="prep-5" data-key="5"><span class="ck-body"><label class="ck-name" for="prep-5">비상 연락처·여권 사본</label><p class="ck-note">영사관·보험사·숙소 번호를 저장하고 여권 사본을 따로 보관</p></span></li></ul>
+      </div>
+    </section>
+
+    <section class="sec" id="stay" aria-labelledby="stayT">
+      <div class="wrap">
+        <div class="sec-head">
+          <span class="sec-num">07 — WHERE TO STAY</span>
           <h2 id="stayT">추천 숙소 지역</h2>
           <p>일정 동선을 기준으로 고른 지역입니다. 같은 예산이라도 지역에 따라 이동 시간이 달라집니다.</p>
         </div>
@@ -327,7 +380,7 @@
     <section class="sec" id="tickets" aria-labelledby="tkT">
       <div class="wrap">
         <div class="sec-head">
-          <span class="sec-num">05 — TICKETS</span>
+          <span class="sec-num">08 — TICKETS</span>
           <h2 id="tkT">티켓·패스 체크리스트</h2>
           <p>출발 전에 미리 준비할 항목입니다. 체크한 내용은 이 브라우저에만 저장됩니다.</p>
         </div>
@@ -341,7 +394,7 @@
     <section class="sec sec-alt" id="tips" aria-labelledby="tipT">
       <div class="wrap">
         <div class="sec-head">
-          <span class="sec-num">06 — TIPS</span>
+          <span class="sec-num">09 — TIPS</span>
           <h2 id="tipT">여행 전에 알아두면 좋은 것</h2>
         </div>
         <ul class="tips"><li>주말 KTX는 금요일 저녁·일요일 오후가 특히 혼잡합니다.</li><li>광안리 드론쇼는 날씨에 따라 취소될 수 있어 당일 공지를 확인하세요.</li><li>자갈치시장은 오전보다 늦은 오후가 활기 있습니다.</li></ul>
@@ -351,7 +404,7 @@
     <section class="sec" id="photos" aria-labelledby="phT">
       <div class="wrap">
         <div class="sec-head">
-          <span class="sec-num">07 — PHOTOS</span>
+          <span class="sec-num">10 — PHOTOS</span>
           <h2 id="phT">부산 사진</h2>
           <p>모두 상업적 이용이 허용된 라이선스(CC0·퍼블릭 도메인·CC BY·CC BY-SA) 사진이며, 저작자와 라이선스를 사진 아래에 표기했습니다.</p>
         </div>
@@ -363,7 +416,7 @@
     <section class="sec sec-alt" id="faq" aria-labelledby="faqT">
       <div class="wrap">
         <div class="sec-head">
-          <span class="sec-num">08 — FAQ</span>
+          <span class="sec-num">11 — FAQ</span>
           <h2 id="faqT">부산 여행 자주 묻는 질문</h2>
         </div>
         <div class="faq"><details><summary>부산 1박2일 예상 경비는 얼마인가요?</summary><p>2인 1실 기준 1인 약 310,000원(28~45만 원)입니다. KTX·SRT 왕복 10~14만 원, 숙박 8~15만 원, 식비 8~12만 원, 액티비티 2~4만 원으로 잡았습니다. 출발지와 열차 등급, 숙소 등급에 따라 차이가 크니 계산기로 조정해 보세요.</p></details>
@@ -378,7 +431,7 @@
     <section class="sec" id="related" aria-labelledby="relT">
       <div class="wrap">
         <div class="sec-head">
-          <span class="sec-num">09 — MORE CITIES</span>
+          <span class="sec-num">12 — MORE CITIES</span>
           <h2 id="relT">다른 도시 가이드</h2>
           <p>같은 형식으로 정리한 다른 코스입니다.</p>
         </div>

@@ -25,6 +25,36 @@
 - [다낭 4박 5일](https://modu-kr.github.io/danang/): 휴양 · 해변 · 가성비 1인 75~130만 원 · 항공 + 택시·그랩
 - [방콕 4박 5일](https://modu-kr.github.io/bangkok/): 도시 · 사원 · 야시장 1인 75~140만 원 · 항공 + BTS·MRT·보트
 
+## 다국어 페이지 (English · 日本語 · 中文 · ไทย)
+- [Jeju 3-Day Itinerary (2 Nights) — Route, Budget & Airport Transfer](https://modu-kr.github.io/en/jeju/): jeju
+- [Busan 2-Day Itinerary (1 Night) — Route, Budget & Airport Transfer](https://modu-kr.github.io/en/busan/): busan
+- [Gangneung & Sokcho 2-Day Itinerary (1 Night) — Route, Budget](https://modu-kr.github.io/en/gangneung/): gangneung
+- [Tokyo 4-Day Itinerary (3 Nights) — Route, Budget & Subway Pass Check](https://modu-kr.github.io/en/tokyo/): tokyo
+- [Osaka & Kyoto 4-Day Itinerary (3 Nights) — Route, Budget & Pass Check](https://modu-kr.github.io/en/osaka/): osaka
+- [Da Nang 5-Day Itinerary (4 Nights) — Route, Budget & Airport Transfer](https://modu-kr.github.io/en/danang/): danang
+- [Bangkok 5-Day Itinerary (4 Nights) — Route, Budget & Airport Transfer](https://modu-kr.github.io/en/bangkok/): bangkok
+- [済州島 2泊3日の旅 — モデルコース・予算・空港からの移動](https://modu-kr.github.io/ja/jeju/): jeju
+- [釜山 1泊2日の旅 — モデルコース・予算・金海空港からの移動](https://modu-kr.github.io/ja/busan/): busan
+- [江陵・束草 1泊2日の旅 — モデルコース・予算・アクセス](https://modu-kr.github.io/ja/gangneung/): gangneung
+- [東京 3泊4日の旅 — モデルコース・予算・地下鉄パスの元取り](https://modu-kr.github.io/ja/tokyo/): tokyo
+- [大阪・京都 3泊4日の旅 — モデルコース・予算・周遊パスの元取り](https://modu-kr.github.io/ja/osaka/): osaka
+- [ダナン 4泊5日の旅 — モデルコース・予算・空港からの移動](https://modu-kr.github.io/ja/danang/): danang
+- [バンコク 4泊5日の旅 — モデルコース・予算・空港からの移動](https://modu-kr.github.io/ja/bangkok/): bangkok
+- [济州岛 3天2夜行程 — 路线、预算与机场交通](https://modu-kr.github.io/zh/jeju/): jeju
+- [釜山 2天1夜行程 — 路线、预算与金海机场交通](https://modu-kr.github.io/zh/busan/): busan
+- [江陵·束草 2天1夜行程 — 路线、预算与交通](https://modu-kr.github.io/zh/gangneung/): gangneung
+- [东京 4天3夜行程 — 路线、预算与地铁卡回本计算](https://modu-kr.github.io/zh/tokyo/): tokyo
+- [大阪·京都 4天3夜行程 — 路线、预算与周游卡回本计算](https://modu-kr.github.io/zh/osaka/): osaka
+- [岘港 5天4夜行程 — 路线、预算与机场交通](https://modu-kr.github.io/zh/danang/): danang
+- [曼谷 5天4夜行程 — 路线、预算与机场交通](https://modu-kr.github.io/zh/bangkok/): bangkok
+- [เส้นทางเชจู 3 วัน 2 คืน — แผนเที่ยว งบประมาณ และการเดินทางจากสนามบิน](https://modu-kr.github.io/th/jeju/): jeju
+- [เส้นทางปูซาน 2 วัน 1 คืน — แผนเที่ยว งบ และการเดินทางจากสนามบินกิมแฮ](https://modu-kr.github.io/th/busan/): busan
+- [เส้นทางคังนึง–ซกโช 2 วัน 1 คืน — แผนเที่ยว งบ และการเดินทาง](https://modu-kr.github.io/th/gangneung/): gangneung
+- [เส้นทางโตเกียว 4 วัน 3 คืน — แผนเที่ยว งบ และคุ้มไหมตั๋วรถไฟใต้ดิน](https://modu-kr.github.io/th/tokyo/): tokyo
+- [เส้นทางโอซาก้า–เกียวโต 4 วัน 3 คืน — แผนเที่ยว งบ และคุ้มไหมพาส](https://modu-kr.github.io/th/osaka/): osaka
+- [เส้นทางดานัง 5 วัน 4 คืน — แผนเที่ยว งบ และการเดินทางจากสนามบิน](https://modu-kr.github.io/th/danang/): danang
+- [เส้นทางกรุงเทพฯ 5 วัน 4 คืน — แผนเที่ยว งบ และการเดินทางจากสนามบิน](https://modu-kr.github.io/th/bangkok/): bangkok
+
 ## 코스별 요약
 ### 제주 (1인 약 47만 원)
 - Day 1 (도착 · 서부 해안): 제주공항 도착 → 렌터카 수령 또는 버스 탑승 → 애월 해안도로 드라이브, 바다 뷰 카페에서 여유 한 잔 → 한림읍 저녁 — 고등어구이 또는 흑돼지 → 애월·한림 숙소 체크인 후 노을 산책
