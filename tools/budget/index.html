@@ -1,0 +1,1076 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>여행 경비 계산기 — 예산·인원·2인1실로 7개 도시 즉시 비교 | 모두의 여행·나들이</title>
+<meta name="description" content="1인 예산과 인원, 박수, 2인1실 여부만 넣으면 제주·부산·강릉·도쿄·오사카·다낭·방콕 7개 도시의 1인 총경비와 항목별 비중(항공·숙소·식비·입장료·현지 교통)을 즉시 계산합니다. 예산 안에 들어오는 도시와 모자란 금액까지 한 화면에서 비교하세요.">
+<meta name="keywords" content="여행 경비 계산기, 여행 예산 계산기, 2인1실 숙박비, 제주 여행 경비, 도쿄 3박4일 경비, 오사카 경비, 다낭 경비, 방콕 경비, 부산 1박2일 경비">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="theme-color" content="#0e5a54">
+<meta name="author" content="모두의 여행·나들이 (modu-kr)">
+<link rel="canonical" href="https://modu-kr.github.io/tools/budget/">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="모두의 여행·나들이">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:title" content="여행 경비 계산기 — 예산·인원·2인1실로 7개 도시 즉시 비교 | 모두의 여행·나들이">
+<meta property="og:description" content="1인 예산과 인원, 박수, 2인1실 여부만 넣으면 제주·부산·강릉·도쿄·오사카·다낭·방콕 7개 도시의 1인 총경비와 항목별 비중(항공·숙소·식비·입장료·현지 교통)을 즉시 계산합니다. 예산 안에 들어오는 도시와 모자란 금액까지 한 화면에서 비교하세요.">
+<meta property="og:url" content="https://modu-kr.github.io/tools/budget/">
+<meta property="og:image" content="https://modu-kr.github.io/photos/jeju-alt-1-1280w.jpg">
+<meta property="og:image:width" content="1280">
+<meta property="og:image:height" content="854">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="여행 경비 계산기 — 예산·인원·2인1실로 7개 도시 즉시 비교 | 모두의 여행·나들이">
+<meta name="twitter:description" content="1인 예산과 인원, 박수, 2인1실 여부만 넣으면 제주·부산·강릉·도쿄·오사카·다낭·방콕 7개 도시의 1인 총경비와 항목별 비중(항공·숙소·식비·입장료·현지 교통)을 즉시 계산합니다. 예산 안에 들어오는 도시와 모자란 금액까지 한 화면에서 비교하세요.">
+<meta name="twitter:image" content="https://modu-kr.github.io/photos/jeju-alt-1-1280w.jpg">
+
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230e5a54'/%3E%3Cpath d='M14 44c8-12 14-18 22-18 6 0 10 3 14 8' fill='none' stroke='%23f6b95a' stroke-width='5' stroke-linecap='round'/%3E%3Ccircle cx='46' cy='20' r='6' fill='%23f7f3ea'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://pagead2.googlesyndication.com">
+<link rel="preconnect" href="https://fundingchoicesmessages.google.com">
+
+<!-- Google AdSense -->
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5722243248301893"
+        crossorigin="anonymous"></script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://modu-kr.github.io/#website",
+      "url": "https://modu-kr.github.io/",
+      "name": "모두의 여행·나들이",
+      "inLanguage": "ko"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://modu-kr.github.io/tools/budget/#webpage",
+      "url": "https://modu-kr.github.io/tools/budget/",
+      "name": "여행 경비 계산기 — 예산·인원·2인1실로 7개 도시 즉시 비교 | 모두의 여행·나들이",
+      "description": "1인 예산과 인원, 박수, 2인1실 여부만 넣으면 제주·부산·강릉·도쿄·오사카·다낭·방콕 7개 도시의 1인 총경비와 항목별 비중(항공·숙소·식비·입장료·현지 교통)을 즉시 계산합니다. 예산 안에 들어오는 도시와 모자란 금액까지 한 화면에서 비교하세요.",
+      "isPartOf": {
+        "@id": "https://modu-kr.github.io/#website"
+      },
+      "inLanguage": "ko-KR",
+      "datePublished": "2026-12-17",
+      "dateModified": "2026-12-17",
+      "breadcrumb": {
+        "@id": "https://modu-kr.github.io/tools/budget/#breadcrumb"
+      },
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "url": "https://modu-kr.github.io/photos/jeju-alt-1-1280w.jpg"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://modu-kr.github.io/tools/budget/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "모두의 여행·나들이",
+          "item": "https://modu-kr.github.io/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "여행 경비·2인1실 시뮬레이터",
+          "item": "https://modu-kr.github.io/tools/budget/"
+        }
+      ]
+    },
+    {
+      "@type": "WebApplication",
+      "@id": "https://modu-kr.github.io/tools/budget/#app",
+      "name": "여행 경비·2인1실 시뮬레이터",
+      "url": "https://modu-kr.github.io/tools/budget/",
+      "description": "1인 예산·인원·박수를 입력하면 제주·부산·강릉·도쿄·오사카·다낭·방콕 7개 도시의 1인 경비와 항목별 비중을 계산해 예산에 맞는 도시를 추천하는 무료 웹 계산기.",
+      "applicationCategory": "TravelApplication",
+      "operatingSystem": "모든 웹 브라우저 (JavaScript 필요)",
+      "browserRequirements": "JavaScript를 켜야 계산이 동작합니다.",
+      "inLanguage": "ko-KR",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "KRW"
+      },
+      "featureList": [],
+      "publisher": {
+        "@id": "https://modu-kr.github.io/#website"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://modu-kr.github.io/tools/budget/#faq",
+      "inLanguage": "ko-KR",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "2인 1실이면 숙박비는 어떻게 계산되나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "‘객실 1박 요금 × 객실 수 × 박수 ÷ 인원’으로 계산합니다. 객실 수는 인원을 ‘객실당 인원’으로 나눈 뒤 올림합니다. 예를 들어 3명이 2인 1실 기준이면 객실 2개가 되어 1인당 숙박비가 2인일 때보다 올라갑니다. 4인 2실과 4인 4실의 차이도 같은 방식으로 바로 비교할 수 있습니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "예산에 맞는 도시만 보여주나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "아니요. 7개 도시 전체를 계산해 예산 안에 들어오는 곳을 위로 정렬하고, 초과하는 도시는 ‘얼마가 모자란지’를 함께 표시합니다. 예산을 조금만 올리면 어느 도시가 새로 들어오는지 보는 데 쓰시면 됩니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "성수기·비수기는 얼마나 반영되나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "항공권은 비수기 -10%·성수기 +15%, 숙소는 비수기 -10%·성수기 +30% 범위의 가정값을 적용합니다. 실제 인상 폭은 노선과 날짜에 따라 크게 달라지므로, 결제 전에는 반드시 예약 화면의 최종 금액을 확인하세요."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "항공권이 예산의 절반을 넘으면 어떻게 해야 하나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "항공 비중이 45%를 넘으면 숙소 등급을 낮추는 것보다 출발일을 옮기는 편이 효과가 큽니다. 같은 도시라도 평일 출발·비수기 출발로 20~30만 원이 줄어드는 경우가 흔합니다. 계산기에서 ‘성수기/비수기’를 바꿔 차이를 먼저 확인해 보세요."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "계산 결과와 실제 결제 금액이 다른 이유는 무엇인가요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "계산기는 2026년 12월 기준의 일반적인 단가(2인 1실 중급 숙소, 일반석 항공, 1일 3식 기준)를 쓰는 추정치입니다. 환율, 예약 시점, 숙소 등급, 좌석 등급, 성수기 여부에 따라 실제 금액은 달라집니다. 예산의 여유분 10%를 남겨 두는 것을 권합니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "입력한 예산과 인원이 서버에 저장되나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "아니요. 모든 계산은 이용자의 브라우저 안에서만 이루어지며, 입력값은 서버로 전송되거나 저장되지 않습니다. 페이지를 닫으면 값도 사라집니다."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+
+<style>
+/* ============================================================================
+   modu-kr · 도구·롱테일 가이드 공통 스타일
+   메인/도시 페이지와 같은 팔레트(--paper, --pine)를 쓰되, 도구 화면에 맞춘
+   모던 카드 레이아웃. 외부 폰트·프레임워크 없이 단독으로 동작합니다.
+   ========================================================================== */
+:root{
+  --paper:#f7f3ea; --paper-2:#efe7d8; --paper-3:#e7dcc8;
+  --card:#fffdf8; --ink:#16282b; --ink-soft:#44585d; --ink-mute:#6b7b7e;
+  --pine:#0e5a54; --pine-deep:#0a3f3c; --pine-tint:#e3efec; --pine-soft:#cfe3de;
+  --coral:#d2593a; --coral-tint:#fbe9e2; --gold:#c08c35; --gold-tint:#f7edd8;
+  --line:rgba(22,40,43,.12); --line-strong:rgba(22,40,43,.22);
+  --radius:20px; --radius-sm:13px;
+  --shadow:0 22px 48px -28px rgba(18,40,43,.42);
+  --shadow-soft:0 8px 22px -14px rgba(18,40,43,.35);
+  --font-display:"Nanum Myeongjo","AppleMyungjo","Batang",Georgia,serif;
+  --font-body:"Pretendard","Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",system-ui,-apple-system,sans-serif;
+  --wrap:1120px;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  margin:0;background:var(--paper);color:var(--ink);font-family:var(--font-body);
+  font-size:16.5px;line-height:1.78;word-break:keep-all;overflow-wrap:break-word;
+  -webkit-font-smoothing:antialiased;
+}
+img,svg{max-width:100%}
+a{color:var(--pine);text-underline-offset:3px}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible{
+  outline:2px solid var(--pine);outline-offset:3px;border-radius:6px;
+}
+h1,h2,h3,h4{font-family:var(--font-display);letter-spacing:-.02em;line-height:1.28;margin:0}
+p{margin:0 0 1em}
+ul,ol{margin:0 0 1em;padding-left:1.15em}
+li{margin:.3em 0}
+strong{font-weight:700}
+.wrap{width:100%;max-width:var(--wrap);margin:0 auto;padding:0 22px}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+.num{font-variant-numeric:tabular-nums}
+
+/* ---------- header ---------- */
+.site-header{position:sticky;top:0;z-index:50;background:rgba(247,243,234,.92);border-bottom:1px solid var(--line);backdrop-filter:saturate(1.2) blur(10px)}
+.hd{display:flex;align-items:center;gap:14px;min-height:62px;padding:8px 0;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink);flex:none}
+.brand-mark{width:34px;height:34px;border-radius:10px;background:var(--pine);display:grid;place-items:center;flex:none}
+.brand-mark svg{width:19px;height:19px}
+.brand-name{font-family:var(--font-display);font-size:16.5px;font-weight:800;line-height:1.15;display:block}
+.brand-sub{display:block;font-size:9px;letter-spacing:.15em;color:var(--ink-mute);font-weight:700;margin-top:2px}
+.hd-nav{display:flex;gap:2px;margin-left:auto;align-items:center;flex-wrap:nowrap;overflow-x:auto;max-width:100%;scrollbar-width:none}
+.hd-nav::-webkit-scrollbar{display:none}
+.hd-nav a{font-size:13px;font-weight:600;color:var(--ink-soft);text-decoration:none;padding:7px 10px;border-radius:9px;white-space:nowrap}
+.hd-nav a:hover{background:var(--paper-2);color:var(--pine-deep)}
+.hd-nav a[aria-current="page"]{background:var(--pine);color:#fff}
+@media (max-width:760px){
+  .site-header{position:static}
+  .hd{gap:6px;padding:9px 0 8px;min-height:0}
+  .hd-nav{margin-left:0;width:100%;order:3;gap:0;padding-bottom:2px;flex-wrap:wrap;overflow:visible}
+  .hd-nav a{font-size:12px;padding:5px 8px}
+}
+
+/* ---------- breadcrumb ---------- */
+.crumb{font-size:12.5px;color:var(--ink-mute);padding:16px 0 0}
+.crumb ol{list-style:none;display:flex;flex-wrap:wrap;gap:6px;margin:0;padding:0}
+.crumb li{display:flex;align-items:center;gap:6px;margin:0}
+.crumb li+li::before{content:"›";color:var(--line-strong)}
+.crumb a{color:var(--ink-mute);text-decoration:none}
+.crumb a:hover{color:var(--pine);text-decoration:underline}
+
+/* ---------- hero ---------- */
+.hero{position:relative;overflow:hidden;padding:34px 0 8px}
+.hero::before{
+  content:"";position:absolute;inset:-40% -10% auto -10%;height:520px;pointer-events:none;
+  background:
+    radial-gradient(46% 60% at 18% 28%,rgba(14,90,84,.16),transparent 70%),
+    radial-gradient(38% 50% at 82% 12%,rgba(192,140,53,.16),transparent 72%),
+    radial-gradient(34% 46% at 64% 78%,rgba(210,89,58,.10),transparent 74%);
+  filter:blur(2px);
+}
+.hero-inner{position:relative;display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,.85fr);gap:30px;align-items:end}
+.hero-badge{display:inline-flex;align-items:center;gap:8px;font-size:11.5px;font-weight:800;letter-spacing:.09em;color:var(--pine);background:var(--pine-tint);border:1px solid var(--pine-soft);padding:6px 12px;border-radius:999px;margin-bottom:16px}
+.hero-badge .dot{width:6px;height:6px;border-radius:50%;background:var(--coral)}
+.hero h1{font-size:clamp(28px,4.6vw,45px);font-weight:800;margin-bottom:14px}
+.hero h1 em{font-style:normal;color:var(--pine);border-bottom:3px solid var(--gold);padding-bottom:1px}
+.hero .lead{font-size:16px;color:var(--ink-soft);max-width:44em}
+.hero-stats{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin:0;padding:0;list-style:none}
+.hero-stats li{background:var(--card);border:1px solid var(--line);border-radius:var(--radius-sm);padding:12px 14px;box-shadow:var(--shadow-soft)}
+.hero-stats b{display:block;font-family:var(--font-display);font-size:21px;line-height:1.2;color:var(--pine-deep)}
+.hero-stats span{font-size:11.5px;color:var(--ink-mute);font-weight:600}
+@media (max-width:880px){
+  .hero-inner{grid-template-columns:1fr;align-items:start}
+  .hero{padding-top:22px}
+  .hero-stats{grid-template-columns:repeat(4,1fr);gap:8px}
+  .hero-stats li{padding:10px}
+  .hero-stats b{font-size:17px}
+  .hero-stats span{font-size:10.5px}
+}
+@media (max-width:520px){
+  .hero-stats{grid-template-columns:repeat(2,1fr)}
+  body{font-size:16px}
+}
+
+/* ---------- section ---------- */
+.section{padding:52px 0}
+.section.tight{padding:34px 0}
+.section-alt{background:var(--paper-2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.section-head{display:flex;flex-wrap:wrap;gap:18px;align-items:end;justify-content:space-between;margin-bottom:26px}
+.section-num{font-size:11.5px;font-weight:800;letter-spacing:.14em;color:var(--gold);display:block;margin-bottom:8px}
+.section-head h2{font-size:clamp(23px,3vw,31px);font-weight:800}
+.section-head p{color:var(--ink-soft);margin:10px 0 0;max-width:52em;font-size:15px}
+.note{font-size:13px;color:var(--ink-mute);line-height:1.7}
+.note strong{color:var(--ink-soft)}
+
+/* ---------- cards ---------- */
+.grid-2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.grid-3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.grid-4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+@media (max-width:960px){.grid-3,.grid-4{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:640px){.grid-2,.grid-3,.grid-4{grid-template-columns:1fr}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:22px;box-shadow:var(--shadow-soft)}
+.card h3{font-size:18px;margin-bottom:8px}
+.card p:last-child{margin-bottom:0}
+.card .kicker{font-size:11px;font-weight:800;letter-spacing:.1em;color:var(--pine);display:block;margin-bottom:8px}
+.card-quiet{background:rgba(255,253,248,.6);box-shadow:none}
+.pill{display:inline-block;font-size:11.5px;font-weight:700;padding:3px 9px;border-radius:999px;background:var(--paper-2);color:var(--ink-soft);line-height:1.6}
+.pill-pine{background:var(--pine-tint);color:var(--pine-deep)}
+.pill-gold{background:var(--gold-tint);color:#7a5717}
+.pill-coral{background:var(--coral-tint);color:#8f3620}
+
+/* ---------- calculator shell ---------- */
+.tool{display:grid;grid-template-columns:minmax(0,.92fr) minmax(0,1.08fr);gap:20px;align-items:start}
+.tool > *{min-width:0}
+@media (max-width:940px){.tool{grid-template-columns:minmax(0,1fr)}}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:22px;box-shadow:var(--shadow)}
+.panel-head{display:flex;align-items:baseline;justify-content:space-between;gap:12px;margin-bottom:16px;flex-wrap:wrap}
+.panel-head h3{font-size:17px}
+.panel-head span{font-size:12px;color:var(--ink-mute);font-weight:600}
+.field{margin-bottom:16px}
+.field:last-child{margin-bottom:0}
+.field > label,.field-label{display:flex;align-items:center;justify-content:space-between;gap:10px;font-size:13.5px;font-weight:700;color:var(--ink-soft);margin-bottom:7px}
+.field-label b{color:var(--pine-deep);font-variant-numeric:tabular-nums;font-size:14px}
+.field .hint{display:block;font-size:11.5px;color:var(--ink-mute);font-weight:600;margin-top:4px}
+input[type="range"]{-webkit-appearance:none;appearance:none;width:100%;height:34px;background:transparent;margin:0;cursor:pointer}
+input[type="range"]::-webkit-slider-runnable-track{height:6px;border-radius:999px;background:linear-gradient(90deg,var(--pine) var(--fill,40%),var(--paper-3) var(--fill,40%))}
+input[type="range"]::-moz-range-track{height:6px;border-radius:999px;background:var(--paper-3)}
+input[type="range"]::-moz-range-progress{height:6px;border-radius:999px;background:var(--pine)}
+input[type="range"]::-webkit-slider-thumb{-webkit-appearance:none;width:22px;height:22px;margin-top:-8px;border-radius:50%;background:var(--card);border:3px solid var(--pine);box-shadow:0 2px 6px rgba(18,40,43,.25)}
+input[type="range"]::-moz-range-thumb{width:18px;height:18px;border-radius:50%;background:var(--card);border:3px solid var(--pine)}
+input[type="number"],input[type="text"],select{
+  width:100%;font-family:inherit;font-size:15px;font-weight:600;color:var(--ink);
+  background:#fff;border:1px solid var(--line-strong);border-radius:10px;padding:10px 12px;min-height:44px;
+}
+input[type="number"]{font-variant-numeric:tabular-nums}
+select{appearance:none;background-image:url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M1 1l5 5 5-5' stroke='%2344585d' stroke-width='2' fill='none' stroke-linecap='round'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 13px center;padding-right:34px}
+.inline-inputs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+@media (max-width:420px){.inline-inputs{grid-template-columns:1fr}}
+.chips{display:flex;flex-wrap:wrap;gap:7px}
+.chip{font-family:inherit;font-size:13px;font-weight:700;color:var(--ink-soft);background:#fff;border:1px solid var(--line-strong);border-radius:999px;padding:8px 14px;cursor:pointer;min-height:38px;line-height:1.2}
+.chip:hover{border-color:var(--pine);color:var(--pine-deep)}
+.chip[aria-pressed="true"]{background:var(--pine);border-color:var(--pine);color:#fff}
+
+/* result */
+.result{background:linear-gradient(158deg,#0e5a54 0%,#0a3f3c 62%,#0b3a37 100%);color:#f3f7f6;border-radius:var(--radius);padding:24px;box-shadow:0 26px 54px -30px rgba(10,63,60,.85);position:relative;overflow:hidden}
+.result::after{content:"";position:absolute;width:260px;height:260px;right:-90px;top:-120px;border-radius:50%;background:radial-gradient(circle,rgba(192,140,53,.34),transparent 68%);pointer-events:none}
+.result-label{font-size:11.5px;letter-spacing:.14em;font-weight:800;color:#bcd8d3;display:block;margin-bottom:6px}
+.result-city{font-family:var(--font-display);font-size:clamp(24px,3.4vw,33px);font-weight:800;color:#fff;line-height:1.2;margin:0 0 4px}
+.result-sub{font-size:13.5px;color:#c7dcd8;margin-bottom:16px;font-weight:600}
+.result-total{font-family:var(--font-display);font-size:clamp(30px,4.4vw,42px);font-weight:800;color:#fff;line-height:1.1;font-variant-numeric:tabular-nums}
+.result-total small{font-size:14px;font-weight:700;color:#bcd8d3;margin-left:4px;font-family:var(--font-body)}
+.result-gap{display:inline-block;margin-top:10px;font-size:13px;font-weight:800;padding:5px 12px;border-radius:999px;background:rgba(255,255,255,.14);color:#fff}
+.result-gap.over{background:rgba(210,89,58,.32)}
+.result-list{list-style:none;margin:18px 0 0;padding:0;display:grid;gap:8px}
+.result-list li{display:grid;grid-template-columns:84px minmax(0,1fr) auto;gap:9px;align-items:center;font-size:13.5px;margin:0}
+.result-list .lbl{color:#d6e6e3;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.result-list .bar{height:7px;border-radius:999px;background:rgba(255,255,255,.16);overflow:hidden}
+.result-list .bar i{display:block;height:100%;border-radius:999px;background:linear-gradient(90deg,#f0c979,#e7b356)}
+.result-list .val{font-weight:800;color:#fff;font-variant-numeric:tabular-nums;white-space:nowrap}
+.result-foot{font-size:11.5px;color:#a9c7c2;margin:16px 0 0;line-height:1.6}
+
+/* tip box */
+.tip{margin-top:14px;background:rgba(255,253,248,.7);border:1px dashed var(--line-strong);border-radius:12px;padding:12px 14px;font-size:12.5px;color:var(--ink-soft);line-height:1.65}
+.tip b{color:var(--pine-deep)}
+
+.vd-col{display:flex;flex-direction:column}
+.vd-col .verdict{display:flex;flex-direction:column;justify-content:center}
+
+/* verdict box (pass calculator) */
+.verdict{background:var(--pine-tint);border:1px solid var(--pine-soft);border-radius:14px;padding:16px 18px}
+.verdict.bad{background:var(--coral-tint);border-color:rgba(210,89,58,.34)}
+.verdict .vlabel{font-size:10.5px;font-weight:800;letter-spacing:.14em;color:var(--pine);display:block;margin-bottom:5px}
+.verdict.bad .vlabel{color:#8f3620}
+.verdict .big{font-family:var(--font-display);font-size:clamp(18px,2.4vw,21px);font-weight:800;margin:0 0 5px;color:var(--pine-deep);line-height:1.4}
+.verdict.bad .big{color:#8f3620}
+.verdict .diff{font-size:13px;font-weight:700;color:var(--ink-soft);margin:0;line-height:1.65}
+
+/* ranking rows */
+.rank{list-style:none;margin:0;padding:0;display:grid;gap:9px}
+.rank li{display:grid;grid-template-columns:26px minmax(0,1fr) auto;gap:11px;align-items:center;padding:11px 13px;border:1px solid var(--line);border-radius:13px;background:#fff;transition:border-color .15s,transform .15s;margin:0}
+.rank li.best{border-color:var(--pine);box-shadow:0 2px 0 var(--pine) inset,0 10px 22px -18px rgba(14,90,84,.9);background:linear-gradient(180deg,#f7fbfa,#fff)}
+.rank .no{font-family:var(--font-display);font-size:15px;font-weight:800;color:var(--ink-mute);text-align:center}
+.rank li.best .no{color:var(--pine)}
+.rank .nm{display:flex;flex-direction:column;gap:2px;min-width:0}
+.rank .nm b{font-size:14.5px;font-weight:800;color:var(--ink)}
+.rank .nm span{font-size:11.5px;color:var(--ink-mute);font-weight:600}
+.rank .mt{text-align:right;white-space:nowrap}
+.rank .mt b{font-size:15px;font-variant-numeric:tabular-nums;display:block;color:var(--ink)}
+.rank .mt span{font-size:11px;font-weight:700;color:var(--ink-mute)}
+.rank .mt span.ok{color:var(--pine)}
+.rank .mt span.over{color:var(--coral)}
+
+/* tables */
+.tbl-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch;border:1px solid var(--line);border-radius:var(--radius-sm);background:var(--card)}
+table{width:100%;border-collapse:collapse;min-width:560px;font-size:14px}
+caption{text-align:left;font-size:12px;color:var(--ink-mute);padding:10px 14px 0;font-weight:600}
+th,td{padding:11px 13px;text-align:left;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:12px;font-weight:800;color:var(--ink-soft);background:var(--paper-2);white-space:nowrap}
+tbody tr:last-child td{border-bottom:0}
+td b{font-variant-numeric:tabular-nums}
+td .muted{color:var(--ink-mute);font-size:12.5px}
+.tbl-note{font-size:12px;color:var(--ink-mute);margin:9px 0 0}
+.good{color:var(--pine);font-weight:800}
+.bad{color:var(--coral);font-weight:800}
+
+/* compare cards */
+.compare{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+@media (max-width:960px){.compare{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:560px){.compare{grid-template-columns:1fr}}
+.compare-2{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+@media (max-width:560px){.compare-2{grid-template-columns:minmax(0,1fr)}}
+.compare-2 .cmp{padding:14px}
+.cmp{background:var(--card);border:1px solid var(--line);border-radius:var(--radius-sm);padding:16px;box-shadow:var(--shadow-soft);display:flex;flex-direction:column;gap:6px}
+.cmp.win{border-color:var(--pine);background:linear-gradient(180deg,#f4faf8,#fff)}
+.cmp h3{font-size:15.5px}
+.cmp .pill{align-self:flex-start}
+.cmp .price{font-family:var(--font-display);font-size:22px;font-weight:800;color:var(--pine-deep);font-variant-numeric:tabular-nums;line-height:1.2}
+.cmp .price small{font-size:11.5px;font-family:var(--font-body);color:var(--ink-mute);font-weight:700;display:block;margin-top:2px}
+.cmp ul{list-style:none;margin:8px 0 0;padding:0;font-size:12.5px;color:var(--ink-soft);display:grid;gap:4px}
+.cmp li{margin:0;display:flex;gap:6px}
+.cmp li::before{content:"·";color:var(--gold);font-weight:900}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;font-family:inherit;font-size:14px;font-weight:800;text-decoration:none;border-radius:11px;padding:12px 18px;min-height:46px;border:1px solid transparent;cursor:pointer;transition:transform .15s,box-shadow .15s,background .15s}
+.btn:active{transform:translateY(1px)}
+.btn-primary{background:var(--pine);color:#fff;box-shadow:0 12px 24px -16px rgba(14,90,84,.9)}
+.btn-primary:hover{background:var(--pine-deep)}
+.btn-ghost{background:#fff;color:var(--pine-deep);border-color:var(--line-strong)}
+.btn-ghost:hover{border-color:var(--pine);background:#f6fbf9}
+.btn-aff{background:var(--gold);color:#2b1e05;width:100%}
+.btn-aff:hover{background:#c99a41}
+.btn-row{display:flex;flex-wrap:wrap;gap:9px;margin-top:14px}
+.aff-box{background:linear-gradient(180deg,#fffdf8,#fdf7ea);border:1px dashed var(--gold);border-radius:var(--radius-sm);padding:15px}
+.aff-box h4{font-size:13px;font-weight:800;letter-spacing:.02em;margin-bottom:4px}
+.aff-box p{font-size:11.5px;color:var(--ink-mute);margin-bottom:0}
+.aff-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:10px}
+@media (max-width:420px){.aff-grid{grid-template-columns:1fr}}
+
+/* steps / howto */
+.steps{counter-reset:st;list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.steps li{counter-increment:st;position:relative;padding:14px 16px 14px 54px;background:var(--card);border:1px solid var(--line);border-radius:var(--radius-sm);margin:0}
+.steps li::before{content:counter(st);position:absolute;left:14px;top:14px;width:26px;height:26px;border-radius:50%;background:var(--pine);color:#fff;font-weight:800;font-size:13px;display:grid;place-items:center;font-family:var(--font-body)}
+.steps b{display:block;font-size:14.5px;margin-bottom:2px}
+.steps span{font-size:13.5px;color:var(--ink-soft)}
+
+/* checklist */
+.check{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.check li{position:relative;padding-left:26px;font-size:14px;color:var(--ink-soft);margin:0}
+.check li::before{content:"";position:absolute;left:0;top:.42em;width:16px;height:16px;border-radius:5px;border:2px solid var(--pine-soft);background:#fff}
+.check li b{color:var(--ink)}
+
+/* faq */
+.faq{display:grid;gap:9px}
+.faq details{background:var(--card);border:1px solid var(--line);border-radius:var(--radius-sm);padding:0;box-shadow:var(--shadow-soft)}
+.faq summary{cursor:pointer;list-style:none;font-weight:800;font-size:15px;padding:15px 46px 15px 17px;position:relative;color:var(--ink)}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";position:absolute;right:17px;top:12px;font-size:19px;font-weight:700;color:var(--pine);line-height:1.2}
+.faq details[open] summary::after{content:"–"}
+.faq details[open] summary{border-bottom:1px solid var(--line)}
+.faq .a{padding:13px 17px;font-size:14px;color:var(--ink-soft)}
+.faq .a p:last-child{margin-bottom:0}
+
+/* disclosure */
+.disclose{background:var(--paper-2);border:1px solid var(--line);border-radius:var(--radius);padding:22px}
+.disclose h2{font-size:19px;margin-bottom:10px}
+.disclose p{font-size:13.5px;color:var(--ink-soft)}
+.disclose .small{font-size:12px;color:var(--ink-mute)}
+.disclose ul{font-size:13px;color:var(--ink-soft)}
+
+/* related */
+.related{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px}
+.rel{display:flex;flex-direction:column;gap:5px;background:var(--card);border:1px solid var(--line);border-radius:var(--radius-sm);padding:15px;text-decoration:none;color:var(--ink);box-shadow:var(--shadow-soft)}
+.rel:hover{border-color:var(--pine);transform:translateY(-1px)}
+.rel b{font-size:14.5px;font-family:var(--font-display)}
+.rel span{font-size:12px;color:var(--ink-mute);font-weight:600}
+
+/* ad slot */
+.ad-slot{margin:26px 0;text-align:center;min-height:90px}
+
+/* footer */
+.site-footer{background:var(--pine-deep);color:#d7e5e2;padding:38px 0 26px;margin-top:10px}
+.site-footer a{color:#eaf3f1;text-decoration:none}
+.site-footer a:hover{text-decoration:underline}
+.ft-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:26px}
+@media (max-width:760px){.ft-grid{grid-template-columns:1fr}}
+.site-footer h3{font-size:13px;letter-spacing:.1em;font-weight:800;color:#9dbfba;margin-bottom:10px;font-family:var(--font-body)}
+.site-footer p{font-size:12.5px;color:#b7cfcb;line-height:1.7}
+.ft-links{list-style:none;margin:0;padding:0;display:grid;gap:6px;font-size:13px}
+.ft-links li{margin:0}
+.ft-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:26px;padding-top:16px;font-size:11.5px;color:#9dbfba;display:flex;flex-wrap:wrap;gap:8px 18px;justify-content:space-between}
+
+</style>
+</head>
+<body>
+<a class="sr-only" href="#main">본문으로 바로가기</a>
+<header class="site-header">
+  <div class="wrap hd">
+    <a class="brand" href="../../" aria-label="모두의 여행·나들이 홈">
+      <span class="brand-mark"><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false"><path d="M10 46c9-14 16-20 24-20 7 0 11 3 16 9" fill="none" stroke="#f6b95a" stroke-width="6" stroke-linecap="round"/><circle cx="47" cy="17" r="7" fill="#f7f3ea"/></svg></span>
+      <span>
+        <span class="brand-name">모두의 여행·나들이</span>
+        <span class="brand-sub">MODU TRAVEL · GUIDE</span>
+      </span>
+    </a>
+    <nav class="hd-nav" aria-label="주요 메뉴">
+      <a href="../../">여행 코스</a><a href="../../tools/budget/" aria-current="page">경비 시뮬레이터</a><a href="../../tools/pass-calculator/">패스 계산기</a><a href="../../guides/korea-esim/">한국 eSIM</a><a href="../../guides/incheon-to-seoul/">공항→서울</a><a href="../../guides/japan-esim/">일본 eSIM</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+<div class="wrap">
+  <nav class="crumb" aria-label="현재 위치">
+    <ol>
+      <li><a href="../../">홈</a></li>
+      <li>여행 도구</li>
+      <li aria-current="page">여행 경비·2인1실 시뮬레이터</li>
+    </ol>
+  </nav>
+</div>
+<section class="hero">
+  <div class="wrap hero-inner">
+    <div>
+      <span class="hero-badge"><span class="dot"></span>TRAVEL BUDGET SIMULATOR · 7 CITIES</span>
+      <h1>예산을 넣으면,<br>갈 수 있는 도시가 <em>바로</em> 나옵니다</h1>
+      <p class="lead">1인 예산·인원·박수만 정하세요. 2인 1실 숙박비를 인원수로 나눠 계산해 7개 도시의 1인 총경비를 즉시 비교하고, 돈이 어디에 얼마나 쓰이는지 항목별로 보여드립니다.</p>
+    </div>
+    <ul class="hero-stats"><li><b>7</b><span>도시 동시 비교</span></li><li><b>2인1실</b><span>숙박비 자동 분담</span></li><li><b>5</b><span>항목별 비중</span></li><li><b>즉시</b><span>입력 → 판정</span></li></ul>
+  </div>
+</section>
+<section class="section tight" id="simulator">
+  <div class="wrap">
+    <div class="tool">
+      <div class="panel">
+        <div class="panel-head">
+          <h3>조건 입력</h3>
+          <span>값을 바꾸면 즉시 다시 계산됩니다</span>
+        </div>
+
+        <div class="field">
+          <label for="budget">1인 예산 <b id="budgetOut">100만 원</b></label>
+          <input id="budget" type="range" min="30" max="300" step="5" value="100" aria-describedby="budgetHint">
+          <span class="hint" id="budgetHint">항공·숙소·식비·입장료·현지 교통을 모두 합친 1인 총액 기준입니다.</span>
+        </div>
+
+        <div class="inline-inputs">
+          <div class="field">
+            <label for="people">인원</label>
+            <input id="people" type="number" min="1" max="6" step="1" value="2" inputmode="numeric">
+            <span class="hint">최대 6명</span>
+          </div>
+          <div class="field">
+            <label for="nights">숙박</label>
+            <input id="nights" type="number" min="0" max="9" step="1" value="2" inputmode="numeric">
+            <span class="hint" id="nightsOut">2박 3일 일정</span>
+          </div>
+        </div>
+
+        <div class="field">
+          <span class="field-label" id="roomCapLabel">객실 배분 <b id="roomCapOut">2인 1실</b></span>
+          <div class="chips" role="group" aria-labelledby="roomCapLabel" id="roomChips">
+            <button type="button" class="chip" data-room="1" aria-pressed="false">1인 1실</button>
+            <button type="button" class="chip" data-room="2" aria-pressed="true">2인 1실</button>
+            <button type="button" class="chip" data-room="3" aria-pressed="false">3인 1실</button>
+            <button type="button" class="chip" data-room="4" aria-pressed="false">4인 1실</button>
+          </div>
+          <span class="hint" id="roomHint">객실 1개 · 1인당 숙박비를 인원수로 나눕니다.</span>
+        </div>
+
+        <div class="field">
+          <span class="field-label" id="styleLabel">여행 스타일</span>
+          <div class="chips" role="group" aria-labelledby="styleLabel" id="styleChips">
+            <button type="button" class="chip" data-style="0.85" aria-pressed="false">실속</button>
+            <button type="button" class="chip" data-style="1" aria-pressed="true">표준</button>
+            <button type="button" class="chip" data-style="1.3" aria-pressed="false">여유</button>
+          </div>
+          <span class="hint">숙소 등급과 식비·액티비티 지출을 함께 조정합니다.</span>
+        </div>
+
+        <div class="field">
+          <span class="field-label" id="seasonLabel">시즌</span>
+          <div class="chips" role="group" aria-labelledby="seasonLabel" id="seasonChips">
+            <button type="button" class="chip" data-season="off" aria-pressed="false">비수기</button>
+            <button type="button" class="chip" data-season="normal" aria-pressed="true">평상시</button>
+            <button type="button" class="chip" data-season="peak" aria-pressed="false">성수기</button>
+          </div>
+          <span class="hint">항공 -10~+15%, 숙소 -10~+30% 범위의 가정값입니다.</span>
+        </div>
+      </div>
+
+      <div>
+        <div class="result" id="result" aria-live="polite">
+          <span class="result-label">1순위 추천</span>
+          <p class="result-city" id="rCity">오사카·교토</p>
+          <p class="result-sub" id="rSub">2박 3일 · 2명 · 2인 1실(객실 1개) · 1인 기준 · 표준 · 평상시</p>
+          <div class="result-total" id="rTotal">97.9<small>만 원</small></div>
+          <span class="result-gap" id="rGap">예산보다 2.1만 원 여유</span>
+          <ul class="result-list" id="rList">
+            <li><span class="lbl">이동</span><span class="bar"><i style="width:43.9%"></i></span><span class="val">43만 <span style="font-weight:600;font-size:11px">(44%)</span></span></li>
+            <li><span class="lbl">숙소</span><span class="bar"><i style="width:17.4%"></i></span><span class="val">17만 <span style="font-weight:600;font-size:11px">(17%)</span></span></li>
+            <li><span class="lbl">식비</span><span class="bar"><i style="width:18.4%"></i></span><span class="val">18만 <span style="font-weight:600;font-size:11px">(18%)</span></span></li>
+            <li><span class="lbl">입장·액티비티</span><span class="bar"><i style="width:16.3%"></i></span><span class="val">16만 <span style="font-weight:600;font-size:11px">(16%)</span></span></li>
+            <li><span class="lbl">현지 교통</span><span class="bar"><i style="width:4%"></i></span><span class="val">3.9만 <span style="font-weight:600;font-size:11px">(4%)</span></span></li>
+          </ul>
+          <p class="result-foot" id="rFoot">※ 2026년 12월 기준 추정 단가로 계산한 참고값입니다. 실제 결제 금액은 예약 시점·환율·숙소 등급에 따라 달라집니다.</p>
+        </div>
+
+        <div class="panel" style="margin-top:16px">
+          <div class="panel-head">
+            <h3>7개 도시 순위</h3>
+            <span id="rankSummary">예산 안 6곳 · 초과 1곳</span>
+          </div>
+          <ul class="rank" id="rank">
+<li class="best"><span class="no">1</span><span class="nm"><b>오사카·교토</b><span>해외 · 항공 왕복 · 예산 안</span></span><span class="mt"><b>97.9만</b><span class="ok">가능</span></span></li>
+<li><span class="no">2</span><span class="nm"><b>방콕</b><span>해외 · 항공 왕복 · 예산 안</span></span><span class="mt"><b>88.6만</b><span class="ok">가능</span></span></li>
+<li><span class="no">3</span><span class="nm"><b>다낭</b><span>해외 · 항공 왕복 · 예산 안</span></span><span class="mt"><b>85.1만</b><span class="ok">가능</span></span></li>
+<li><span class="no">4</span><span class="nm"><b>제주</b><span>국내 · 항공 왕복 · 예산 안</span></span><span class="mt"><b>54.5만</b><span class="ok">가능</span></span></li>
+<li><span class="no">5</span><span class="nm"><b>부산</b><span>국내 · KTX·SRT 왕복 · 예산 안</span></span><span class="mt"><b>40만</b><span class="ok">가능</span></span></li>
+<li><span class="no">6</span><span class="nm"><b>강릉·속초</b><span>국내 · KTX 왕복 · 예산 안</span></span><span class="mt"><b>36.5만</b><span class="ok">가능</span></span></li>
+<li><span class="no">7</span><span class="nm"><b>도쿄</b><span>해외 · 항공 왕복 · 7만 원 초과</span></span><span class="mt"><b>107만</b><span class="over">초과</span></span></li>
+          </ul>
+          <p class="note" style="margin-top:12px">예산 안에 들어오는 도시를 <strong>예산을 가장 잘 쓰는 순서</strong>로 위에, 넘는 도시를 모자란 금액이 적은 순서로 아래에 놓았습니다.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="aff-box" style="margin-top:18px">
+      <h4>이 예산으로 예약처 확인하기</h4>
+      <p>가격 비교는 각 공식 사이트에서 진행됩니다. 아래 버튼은 제휴 링크이며, 사이트에 표시되는 최종 금액이 우선입니다.</p>
+      <div class="aff-grid">
+        <a class="btn btn-aff" data-aff="tripcom" href="https://www.trip.com/" target="_blank" rel="sponsored noopener noreferrer">항공+호텔 보기</a>
+        <a class="btn btn-aff" data-aff="agoda" href="https://www.agoda.com/ko-kr/" target="_blank" rel="sponsored noopener noreferrer">숙소 가격 비교</a>
+        <a class="btn btn-aff" data-aff="klook" href="https://www.klook.com/ko/" target="_blank" rel="sponsored noopener noreferrer">투어·입장권 보기</a>
+        <a class="btn btn-aff" data-aff="rentalcars" href="https://www.rentalcars.com/" target="_blank" rel="sponsored noopener noreferrer">렌터카 보기</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section section-alt" id="rates">
+  <div class="wrap">
+    <div class="section-head">
+      <div>
+        <span class="section-num">01 — BASE RATES</span>
+        <h2>계산에 쓰는 기준 단가</h2>
+        <p>모두 2026년 12월에 확인한 일반적인 시기의 값입니다. 2인 1실·평상시·표준 스타일 기준이며, 도시별 코스 페이지의 예상 경비 범위와 같은 선에서 맞췄습니다.</p>
+      </div>
+    </div>
+
+    <div class="tbl-wrap">
+      <table>
+        <caption>1인 기준 · 숙소는 객실 1박 요금</caption>
+        <thead>
+          <tr>
+            <th scope="col">도시</th>
+            <th scope="col">이동 (1인 왕복)</th>
+            <th scope="col">숙소 (1박·객실)</th>
+            <th scope="col">식비 (1일·1인)</th>
+            <th scope="col">입장·액티비티 (1인)</th>
+            <th scope="col">현지 교통 (1일)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><th scope="row">제주</th><td><b>16만 원</b><div class="muted">항공 왕복</div></td><td><b>13만 원</b></td><td><b>4.5만 원</b></td><td><b>4.5만 원</b><div class="muted">입장권 합계</div></td><td><b>2.5만 원</b><div class="muted">렌터카 분담</div></td></tr>
+          <tr><th scope="row">부산</th><td><b>12만 원</b><div class="muted">KTX·SRT 왕복</div></td><td><b>10만 원</b></td><td><b>4.2만 원</b></td><td><b>3만 원</b></td><td><b>0.8만 원</b><div class="muted">도시철도</div></td></tr>
+          <tr><th scope="row">강릉·속초</th><td><b>6.5만 원</b><div class="muted">KTX 왕복</div></td><td><b>9만 원</b></td><td><b>4만 원</b></td><td><b>3만 원</b></td><td><b>2만 원</b><div class="muted">렌터카·버스</div></td></tr>
+          <tr><th scope="row">도쿄</th><td><b>50만 원</b><div class="muted">항공 왕복</div></td><td><b>19만 원</b></td><td><b>6.5만 원</b></td><td><b>14만 원</b></td><td><b>1.5만 원</b></td></tr>
+          <tr><th scope="row">오사카·교토</th><td><b>43만 원</b><div class="muted">항공 왕복</div></td><td><b>17만 원</b></td><td><b>6만 원</b></td><td><b>16만 원</b><div class="muted">주유패스·USJ</div></td><td><b>1.3만 원</b></td></tr>
+          <tr><th scope="row">다낭</th><td><b>48만 원</b><div class="muted">항공 왕복</div></td><td><b>12만 원</b></td><td><b>4.5만 원</b></td><td><b>8만 원</b><div class="muted">바나힐 등</div></td><td><b>1.2만 원</b></td></tr>
+          <tr><th scope="row">방콕</th><td><b>52만 원</b><div class="muted">항공 왕복</div></td><td><b>11만 원</b></td><td><b>5만 원</b></td><td><b>7만 원</b></td><td><b>1.2만 원</b></td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="tbl-note">※ 항공권은 이코노미 일반석, 숙소는 3성급 이상 중급 객실 기준입니다. 렌터카는 1대 요금을 인원수로 나눈 1인 분담액입니다.</p>
+  </div>
+</section>
+
+<section class="section" id="how">
+  <div class="wrap">
+    <div class="section-head">
+      <div>
+        <span class="section-num">02 — HOW IT WORKS</span>
+        <h2>숙박비를 나누는 방식이 결과를 바꿉니다</h2>
+        <p>같은 4명이라도 2인 1실(객실 2개)과 4인 1실(객실 1개)은 1인당 숙박비가 두 배 가까이 차이 납니다. 이 계산기는 객실 수를 먼저 구하고, 객실 요금을 인원수로 나눠 1인 부담을 냅니다.</p>
+      </div>
+    </div>
+
+    <div class="grid-3">
+      <div class="card">
+        <span class="kicker">STEP 1</span>
+        <h3>객실 수 = 인원 ÷ 객실당 인원 (올림)</h3>
+        <p>3명이 2인 1실이면 객실 2개, 4명이 4인 1실이면 1개입니다. 남는 자리는 비용에 그대로 반영됩니다.</p>
+      </div>
+      <div class="card">
+        <span class="kicker">STEP 2</span>
+        <h3>1인 숙박비 = 객실 요금 × 박수 × 객실 수 ÷ 인원</h3>
+        <p>숙소는 ‘1박·객실’ 단가를 쓰므로, 인원이 늘수록 1인 부담이 줄어드는 구조를 그대로 보여줍니다.</p>
+      </div>
+      <div class="card">
+        <span class="kicker">STEP 3</span>
+        <h3>나머지는 1인 기준으로 더하기</h3>
+        <p>이동(왕복)·식비(1일)×일수·입장권(총액)·현지 교통(1일)×일수를 더해 1인 총액을 냅니다.</p>
+      </div>
+    </div>
+
+    <div class="grid-2" style="margin-top:16px">
+      <div class="card card-quiet">
+        <h3>예산을 넘을 때 먼저 볼 것</h3>
+        <ul>
+          <li><strong>이동 비중 45% 초과</strong> — 출발일을 평일·비수기로 옮기는 것이 가장 효과가 큽니다.</li>
+          <li><strong>숙소 비중 35% 초과</strong> — 같은 지역 안에서 역 1~2정거장 밖으로 옮기면 20~30% 내려갑니다.</li>
+          <li><strong>액티비티 비중 20% 초과</strong> — 유료 시설을 무료 전망대·산책 코스로 바꾸면 하루 3~5만 원이 줄어듭니다.</li>
+        </ul>
+      </div>
+      <div class="card card-quiet">
+        <h3>이 계산기가 하지 않는 것</h3>
+        <ul>
+          <li>실시간 항공 최저가·잔여석을 표시하지 않습니다. 그런 값은 예약 화면에서만 확인할 수 있습니다.</li>
+          <li>할인율을 임의로 만들지 않습니다. 모든 금액은 공개된 단가의 합입니다.</li>
+          <li>입력값을 저장하지 않습니다. 브라우저를 닫으면 사라집니다.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section section-alt" id="cities">
+  <div class="wrap">
+    <div class="section-head">
+      <div>
+        <span class="section-num">03 — PICK A CITY</span>
+        <h2>추천 도시의 일정·숙소·티켓까지</h2>
+        <p>예산에 맞는 도시를 골랐다면, 다음은 날짜별 일정과 숙소 지역입니다. 도시별 코스 페이지에서 시간 순 동선과 티켓 체크리스트를 확인하세요.</p>
+      </div>
+    </div>
+    <div class="related">
+      <a class="rel" href="../../jeju/"><b>제주 2박3일</b><span>서쪽 바다 → 한라산 → 성산</span></a>
+      <a class="rel" href="../../busan/"><b>부산 1박2일</b><span>KTX · 영도 · 광안리 야경</span></a>
+      <a class="rel" href="../../gangneung/"><b>강릉·속초 1박2일</b><span>경포 · 주문진 · 속초</span></a>
+      <a class="rel" href="../../tokyo/"><b>도쿄 3박4일</b><span>신주쿠 · 아사쿠사 · 긴자</span></a>
+      <a class="rel" href="../../osaka/"><b>오사카·교토 3박4일</b><span>난바 · 교토 당일치기</span></a>
+      <a class="rel" href="../../bangkok/"><b>방콕 4박5일</b><span>BTS · 수쿰빗 · 야시장</span></a>
+      <a class="rel" href="../../danang/"><b>다낭 4박5일</b><span>골든브릿지 · 미케비치</span></a>
+    </div>
+  </div>
+</section>
+<section class="section" id="faq">
+  <div class="wrap">
+    <div class="section-head">
+      <div>
+        <span class="section-num">04 — FAQ</span>
+        <h2>자주 묻는 질문</h2>
+        <p>계산 결과를 읽는 방법과 실제 예약 전에 확인해야 할 것들입니다.</p>
+      </div>
+    </div>
+    <div class="faq">
+      <details open>
+  <summary>2인 1실이면 숙박비는 어떻게 계산되나요?</summary>
+  <div class="a"><p>‘객실 1박 요금 × 객실 수 × 박수 ÷ 인원’으로 계산합니다. 객실 수는 인원을 ‘객실당 인원’으로 나눈 뒤 올림합니다. 예를 들어 3명이 2인 1실 기준이면 객실 2개가 되어 1인당 숙박비가 2인일 때보다 올라갑니다. 4인 2실과 4인 4실의 차이도 같은 방식으로 바로 비교할 수 있습니다.</p></div>
+</details><details>
+  <summary>예산에 맞는 도시만 보여주나요?</summary>
+  <div class="a"><p>아니요. 7개 도시 전체를 계산해 예산 안에 들어오는 곳을 위로 정렬하고, 초과하는 도시는 ‘얼마가 모자란지’를 함께 표시합니다. 예산을 조금만 올리면 어느 도시가 새로 들어오는지 보는 데 쓰시면 됩니다.</p></div>
+</details><details>
+  <summary>성수기·비수기는 얼마나 반영되나요?</summary>
+  <div class="a"><p>항공권은 비수기 -10%·성수기 +15%, 숙소는 비수기 -10%·성수기 +30% 범위의 가정값을 적용합니다. 실제 인상 폭은 노선과 날짜에 따라 크게 달라지므로, 결제 전에는 반드시 예약 화면의 최종 금액을 확인하세요.</p></div>
+</details><details>
+  <summary>항공권이 예산의 절반을 넘으면 어떻게 해야 하나요?</summary>
+  <div class="a"><p>항공 비중이 45%를 넘으면 숙소 등급을 낮추는 것보다 출발일을 옮기는 편이 효과가 큽니다. 같은 도시라도 평일 출발·비수기 출발로 20~30만 원이 줄어드는 경우가 흔합니다. 계산기에서 ‘성수기/비수기’를 바꿔 차이를 먼저 확인해 보세요.</p></div>
+</details><details>
+  <summary>계산 결과와 실제 결제 금액이 다른 이유는 무엇인가요?</summary>
+  <div class="a"><p>계산기는 2026년 12월 기준의 일반적인 단가(2인 1실 중급 숙소, 일반석 항공, 1일 3식 기준)를 쓰는 추정치입니다. 환율, 예약 시점, 숙소 등급, 좌석 등급, 성수기 여부에 따라 실제 금액은 달라집니다. 예산의 여유분 10%를 남겨 두는 것을 권합니다.</p></div>
+</details><details>
+  <summary>입력한 예산과 인원이 서버에 저장되나요?</summary>
+  <div class="a"><p>아니요. 모든 계산은 이용자의 브라우저 안에서만 이루어지며, 입력값은 서버로 전송되거나 저장되지 않습니다. 페이지를 닫으면 값도 사라집니다.</p></div>
+</details>
+    </div>
+  </div>
+</section>
+<section class="section section-alt" id="disclosure">
+  <div class="wrap">
+    <div class="disclose">
+      <h2>제휴 마케팅 수수료 고지 · 비공식 안내</h2>
+      <p>이 페이지의 <strong>‘항공+호텔 보기’, ‘숙소 가격 비교’, ‘투어·입장권 보기’, ‘렌터카 보기’</strong> 등 예약 버튼에는 제휴 마케팅 링크가 포함되어 있습니다. 이용자가 해당 링크를 통해 예약이나 구매를 완료하면 본 사이트가 파트너로부터 일정 비율의 수수료를 지급받을 수 있습니다.</p>
+      <p>수수료는 <strong>이용자가 지불하는 가격에 추가되지 않으며</strong>, 페이지에 적은 추천 기준과 순위에도 영향을 주지 않습니다. 최종 가격·예약 조건·취소 및 환불 규정은 각 파트너 사이트를 기준으로 합니다.</p>
+      <p class="small">현재 파트너 프로그램 등록 전 단계로, 각 버튼은 Trip.com·Agoda·Klook·마이리얼트립·Rentalcars의 공식 홈페이지로 연결됩니다. 파트너 ID가 등록되면 같은 버튼이 추적 파라미터가 포함된 제휴 링크로 자동 전환됩니다(<code>AFFILIATE_CONFIG</code>).</p>
+      <p class="small"><strong>비공식 안내</strong> — 본 사이트는 공항철도·서울시·각 철도 사업자·통신사·교통패스 발행처의 공식 사이트가 아닙니다. 요금, 운행 시간, 판매 기간, 이용 조건은 각 공식 홈페이지의 안내가 우선하며, 본 페이지의 수치는 작성 시점(2026년 12월 17일)에 공개된 자료를 정리한 참고값입니다. 할인율이나 잔여석을 임의로 만들어 표시하지 않으며, 숨김 텍스트나 검색어 장식도 사용하지 않습니다.</p>
+      <ul>
+        <li>계산·비교 결과는 입력값과 공개 단가에 기반한 추정치이며, 실제 결제 금액과 다를 수 있습니다.</li>
+        <li>요금·제도는 사업자 사정으로 예고 없이 바뀔 수 있습니다. 결제 전 공식 안내를 확인하세요.</li>
+        <li>문의·정정 요청: <a href="https://github.com/modu-kr/modu-kr.github.io/issues" target="_blank" rel="noopener noreferrer">GitHub 저장소 이슈</a></li>
+      </ul>
+    </div>
+  </div>
+</section>
+<section class="section" id="more">
+  <div class="wrap">
+    <div class="section-head">
+      <div>
+        <span class="section-num">05 — KEEP GOING</span>
+        <h2>이어서 보면 좋은 페이지</h2>
+        <p>예산을 정했다면 다음은 이동 수단과 데이터, 그리고 날짜별 일정입니다.</p>
+      </div>
+    </div>
+    <div class="related"><a class="rel" href="../../tools/pass-calculator/"><b>패스 계산기</b><span>교통패스·렌터카 본전 판정</span></a><a class="rel" href="../../guides/incheon-to-seoul/"><b>인천공항 → 서울</b><span>AREX·리무진·택시 1분 비교</span></a><a class="rel" href="../../guides/korea-esim/"><b>한국 eSIM 가이드</b><span>무제한 vs 종량제, QR 개통</span></a><a class="rel" href="../../guides/japan-esim/"><b>일본 eSIM·패스</b><span>도쿄·오사카 준비물</span></a><a class="rel" href="../../jeju/"><b>제주 2박3일 코스</b><span>일정·숙소·렌터카</span></a><a class="rel" href="../../tokyo/"><b>도쿄 3박4일 코스</b><span>일정·경비·티켓</span></a></div>
+  </div>
+</section>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="ft-grid">
+      <div>
+        <h3>ABOUT</h3>
+        <p><strong style="color:#fff">모두의 여행·나들이</strong> — 국내·해외 인기 여행지를 실제 동선으로 다시 정리하는 독립 여행 미디어입니다. 예상 경비와 이동 시간은 참고용 추정치이며, 최종 가격과 조건은 예약처에서 확인하세요.</p>
+        <p style="font-size:11.5px">기준일 2026년 12월 17일 · 모든 계산은 브라우저 안에서만 이루어집니다.</p>
+      </div>
+      <div>
+        <h3>TOOLS &amp; GUIDES</h3>
+        <ul class="ft-links">
+          <li><a href="../../tools/budget/">여행 경비 시뮬레이터</a></li>
+          <li><a href="../../tools/pass-calculator/">교통패스 본전 계산기</a></li>
+          <li><a href="../../guides/korea-esim/">한국 eSIM·유심 가이드</a></li>
+          <li><a href="../../guides/incheon-to-seoul/">인천공항 → 서울 이동</a></li>
+          <li><a href="../../guides/japan-esim/">일본 eSIM·교통패스</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>TRAVEL COURSES</h3>
+        <ul class="ft-links">
+          <li><a href="../../jeju/">제주 2박 3일</a></li>
+          <li><a href="../../busan/">부산 1박 2일</a></li>
+          <li><a href="../../gangneung/">강릉·속초 1박 2일</a></li>
+          <li><a href="../../tokyo/">도쿄 3박 4일</a></li>
+          <li><a href="../../osaka/">오사카·교토 3박 4일</a></li>
+          <li><a href="../../bangkok/">방콕 4박 5일</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="ft-bottom">
+      <span>© 2026 modu-kr · 모두의 여행·나들이</span>
+      <span>제휴 고지 · 비공식 안내는 페이지 하단 고지에서 확인할 수 있습니다.</span>
+    </div>
+  </div>
+</footer>
+<script>
+{/* ============================================================================
+   modu-kr · 공통 스크립트
+   1) AFFILIATE_CONFIG — 제휴 파트너 ID 자리. 지금은 비어 있어 공식 홈으로 연결.
+   2) 숫자 포맷·슬라이더 채움 등 도구 공통 유틸.
+   ========================================================================== */
+window.AFFILIATE_CONFIG = {
+  version: "2026-12",
+  // 파트너 ID가 발급되면 아래 id/params만 채우면 페이지의 모든 제휴 버튼이 자동 전환됩니다.
+  // 비어 있는 동안에는 base(공식 홈페이지)로 연결되며, 어떤 경우에도 가짜 할인·잔여석 표시는 하지 않습니다.
+  partners: {
+    klook:     { id: "", params: {}, base: "https://www.klook.com/ko/",            label: "Klook" },
+    tripcom:   { id: "", params: {}, base: "https://www.trip.com/",                label: "Trip.com" },
+    agoda:     { id: "", params: {}, base: "https://www.agoda.com/ko-kr/",         label: "Agoda" },
+    myrealtrip:{ id: "", params: {}, base: "https://www.myrealtrip.com/",          label: "마이리얼트립" },
+    rentalcars:{ id: "", params: {}, base: "https://www.rentalcars.com/",          label: "Rentalcars" }
+  }
+};
+
+(function () {
+  function affLink(key, path) {
+    var cfg = (window.AFFILIATE_CONFIG.partners || {})[key];
+    if (!cfg) return "#";
+    var url;
+    try { url = new URL(cfg.base); } catch (e) { return cfg.base; }
+    if (path) url.pathname = url.pathname.replace(/\/+$/, "") + "/" + String(path).replace(/^\/+/, "");
+    if (cfg.id) url.searchParams.set("id", cfg.id);
+    if (cfg.params) {
+      Object.keys(cfg.params).forEach(function (k) { url.searchParams.set(k, cfg.params[k]); });
+    }
+    return url.toString();
+  }
+  window.moduAffLink = affLink;
+
+  function apply() {
+    var nodes = document.querySelectorAll("[data-aff]");
+    for (var i = 0; i < nodes.length; i++) {
+      var a = nodes[i];
+      var key = a.getAttribute("data-aff");
+      var path = a.getAttribute("data-aff-path") || "";
+      a.setAttribute("href", affLink(key, path));
+      a.setAttribute("target", "_blank");
+      a.setAttribute("rel", "sponsored noopener noreferrer");
+    }
+  }
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", apply);
+  else apply();
+
+  // 슬라이더 채움 표시 + 값 동기화 유틸
+  window.moduRange = function (input, onChange) {
+    if (!input) return;
+    function paint() {
+      var min = parseFloat(input.min || "0"), max = parseFloat(input.max || "100");
+      var v = parseFloat(input.value || "0");
+      var pct = max > min ? ((v - min) / (max - min)) * 100 : 0;
+      input.style.setProperty("--fill", pct.toFixed(1) + "%");
+    }
+    input.addEventListener("input", function () { paint(); if (onChange) onChange(); });
+    paint();
+    return paint;
+  };
+
+  window.moduFmt = function (n) {
+    if (!isFinite(n)) return "0";
+    return Math.round(n).toString().replace(/\B(?=(\d{3})+(?!\d))/g, ",");
+  };
+  window.moduMan = function (n) {
+    var man = n / 10000;
+    var rounded = Math.round(man * 10) / 10;
+    return (rounded % 1 === 0 ? rounded.toFixed(0) : rounded.toFixed(1));
+  };
+})();
+}
+</script>
+<script>
+{/* 여행 경비 & 2인1실 시뮬레이터 */
+(function () {
+  "use strict";
+
+  var CITIES = [
+    { id: "jeju",     name: "제주",        region: "국내", move: 160000, moveLabel: "항공 왕복",   lodge: 130000, food: 45000, act: 45000, local: 25000, half: "54~56만 원", page: "../../jeju/" },
+    { id: "busan",    name: "부산",        region: "국내", move: 120000, moveLabel: "KTX·SRT 왕복", lodge: 100000, food: 42000, act: 30000, local: 8000,  half: "단거리 국내", page: "../../busan/" },
+    { id: "gangneung",name: "강릉·속초",   region: "국내", move: 65000,  moveLabel: "KTX 왕복",     lodge: 90000,  food: 40000, act: 30000, local: 20000, half: "단거리 국내", page: "../../gangneung/" },
+    { id: "tokyo",    name: "도쿄",        region: "해외", move: 500000, moveLabel: "항공 왕복",    lodge: 190000, food: 65000, act: 140000, local: 15000, half: "3박4일 125만 원", page: "../../tokyo/" },
+    { id: "osaka",    name: "오사카·교토", region: "해외", move: 430000, moveLabel: "항공 왕복",    lodge: 170000, food: 60000, act: 160000, local: 13000, half: "3박4일 114만 원", page: "../../osaka/" },
+    { id: "danang",   name: "다낭",        region: "해외", move: 480000, moveLabel: "항공 왕복",    lodge: 120000, food: 45000, act: 80000,  local: 12000, half: "4박5일 103만 원", page: "../../danang/" },
+    { id: "bangkok",  name: "방콕",        region: "해외", move: 520000, moveLabel: "항공 왕복",    lodge: 110000, food: 50000, act: 70000,  local: 12000, half: "4박5일 104만 원", page: "../../bangkok/" }
+  ];
+
+  var SEASON = {
+    off:    { air: 0.9,  lodge: 0.9,  label: "비수기" },
+    normal: { air: 1,    lodge: 1,    label: "평상시" },
+    peak:   { air: 1.15, lodge: 1.3,  label: "성수기" }
+  };
+
+  var state = {
+    budget: 1000000,
+    people: 2,
+    nights: 2,
+    roomCap: 2,
+    style: 1,
+    season: "normal"
+  };
+
+  var $ = function (id) { return document.getElementById(id); };
+  var fmt = window.moduFmt || function (n) { return String(Math.round(n)); };
+  function man(n) { return (Math.round(n / 10000 * 10) / 10).toFixed(1).replace(/\.0$/, ""); }
+
+  function calc(city) {
+    var days = state.nights + 1;
+    var rooms = Math.ceil(state.people / state.roomCap);
+    var s = SEASON[state.season] || SEASON.normal;
+    var move = city.move * s.air;
+    var lodge = city.lodge * state.nights * rooms / state.people * s.lodge * state.style;
+    var food = city.food * days * state.style;
+    var act = city.act * state.style;
+    var local = city.local * days;
+    var total = move + lodge + food + act + local;
+    return {
+      city: city, move: move, lodge: lodge, food: food, act: act, local: local,
+      total: total, rooms: rooms, days: days
+    };
+  }
+
+  function render() {
+    var rows = CITIES.map(calc);
+    var fits = rows.filter(function (r) { return r.total <= state.budget; })
+                   .sort(function (a, b) { return b.total - a.total; });
+    var over = rows.filter(function (r) { return r.total > state.budget; })
+                   .sort(function (a, b) { return a.total - b.total; });
+    var ordered = fits.concat(over);
+    var top = ordered[0];
+
+    // 요약 문구
+    $("budgetOut").textContent = man(state.budget) + "만 원";
+    $("nightsOut").textContent = state.nights === 0 ? "당일치기" : state.nights + "박 " + (state.nights + 1) + "일 일정";
+    $("roomCapOut").textContent = state.roomCap + "인 1실";
+    var rooms = Math.ceil(state.people / state.roomCap);
+    $("roomHint").textContent = "객실 " + rooms + "개 · 1인당 숙박비를 인원수로 나눕니다.";
+
+    // 1순위 카드
+    $("rCity").textContent = top.city.name;
+    $("rSub").textContent = (state.nights === 0 ? "당일치기" : state.nights + "박 " + (state.nights + 1) + "일") +
+      " · " + state.people + "명 · " + state.roomCap + "인 1실(객실 " + top.rooms + "개) · 1인 기준 · " +
+      (state.style === 0.85 ? "실속" : state.style === 1.3 ? "여유" : "표준") + " · " + SEASON[state.season].label;
+    $("rTotal").innerHTML = man(top.total) + "<small>만 원</small>";
+
+    var gapEl = $("rGap");
+    var diff = state.budget - top.total;
+    if (diff >= 0) {
+      gapEl.className = "result-gap";
+      gapEl.textContent = "예산보다 " + man(diff) + "만 원 여유";
+    } else {
+      gapEl.className = "result-gap over";
+      gapEl.textContent = "예산보다 " + man(-diff) + "만 원 초과";
+    }
+
+    // 항목별 비중
+    var items = [
+      ["이동", top.move, top.city.moveLabel],
+      ["숙소", top.lodge, "1인 분담"],
+      ["식비", top.food, top.days + "일"],
+      ["입장·액티비티", top.act, "1인 합계"],
+      ["현지 교통", top.local, top.days + "일"]
+    ];
+    var list = $("rList");
+    list.innerHTML = "";
+    items.forEach(function (it) {
+      var pct = top.total > 0 ? (it[1] / top.total) * 100 : 0;
+      var li = document.createElement("li");
+      li.innerHTML =
+        '<span class="lbl">' + it[0] + '</span>' +
+        '<span class="bar"><i style="width:' + pct.toFixed(1) + '%"></i></span>' +
+        '<span class="val">' + man(it[1]) + '만 <span style="font-weight:600;font-size:11px">(' + Math.round(pct) + '%)</span></span>';
+      list.appendChild(li);
+    });
+
+    $("rankSummary").textContent = "예산 안 " + fits.length + "곳 · 초과 " + over.length + "곳";
+
+    // 순위
+    var rank = $("rank");
+    rank.innerHTML = "";
+    ordered.forEach(function (r, i) {
+      var li = document.createElement("li");
+      var within = r.total <= state.budget;
+      if (i === 0) li.className = "best";
+      li.innerHTML =
+        '<span class="no">' + (i + 1) + '</span>' +
+        '<span class="nm"><b>' + r.city.name + '</b><span>' + r.city.region + ' · ' + r.city.moveLabel +
+          (within ? " · 예산 안" : " · " + man(r.total - state.budget) + "만 원 초과") + '</span></span>' +
+        '<span class="mt"><b>' + man(r.total) + '만</b><span class="' + (within ? "ok" : "over") + '">' +
+          (within ? "가능" : "초과") + '</span></span>';
+      rank.appendChild(li);
+    });
+
+    $("rFoot").textContent = "※ 예산 안 " + fits.length + "곳 / 7개 도시 · 2026년 12월 기준 추정 단가. 실제 결제 금액은 예약 시점·환율·숙소 등급에 따라 달라집니다.";
+  }
+
+  function bindRange(id, key, transform) {
+    var el = $(id);
+    if (!el) return;
+    var v = parseFloat(el.value);
+    state[key] = transform ? transform(v) : v;
+    window.moduRange(el, function () {
+      var nv = parseFloat(el.value);
+      state[key] = transform ? transform(nv) : nv;
+      render();
+    });
+  }
+
+  // 예산 슬라이더 (만 원 → 원)
+  bindRange("budget", "budget", function (v) { return v * 10000; });
+
+  ["people", "nights"].forEach(function (id) {
+    var el = $(id);
+    if (!el) return;
+    el.addEventListener("input", function () {
+      var v = parseInt(el.value, 10);
+      if (isNaN(v)) return;
+      var min = parseInt(el.min, 10), max = parseInt(el.max, 10);
+      v = Math.max(min, Math.min(max, v));
+      state[id] = v;
+      render();
+    });
+    el.addEventListener("blur", function () {
+      if (el.value === "") { el.value = state[id]; }
+    });
+  });
+
+  function chipGroup(containerId, attr, after) {
+    var box = $(containerId);
+    if (!box) return;
+    box.addEventListener("click", function (e) {
+      var btn = e.target.closest("button[data-" + attr + "]");
+      if (!btn) return;
+      var btns = box.querySelectorAll("button");
+      for (var i = 0; i < btns.length; i++) btns[i].setAttribute("aria-pressed", "false");
+      btn.setAttribute("aria-pressed", "true");
+      after(btn);
+      render();
+    });
+  }
+
+  chipGroup("roomChips", "room", function (b) { state.roomCap = parseInt(b.getAttribute("data-room"), 10); });
+  chipGroup("styleChips", "style", function (b) { state.style = parseFloat(b.getAttribute("data-style")); });
+  chipGroup("seasonChips", "season", function (b) { state.season = b.getAttribute("data-season"); });
+
+  render();
+})();
+}
+</script>
+</body>
+</html>
