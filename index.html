@@ -1415,13 +1415,6 @@
 
     function renderVariant(course, variant, index, isMulti) {
       var html = '';
-      if (isMulti) {
-        html += '<div class="variant-tabs" role="tablist" aria-label="도시 선택">';
-        course.variants.forEach(function (v, i) {
-          html += '<button type="button" class="variant-tab" role="tab" data-variant-tab="' + i + '" aria-selected="' + (i === index ? 'true' : 'false') + '" aria-controls="variant-' + v.id + '" id="vtab-' + v.id + '">' + v.label + '</button>';
-        });
-        html += '</div>';
-      }
       html += '<div class="variant-panel" role="tabpanel" id="variant-' + variant.id + '" data-variant-panel="' + index + '"' + (isMulti && index !== 0 ? ' hidden' : '') + ' aria-labelledby="vtab-' + variant.id + '">';
 
       // 일정표
@@ -1512,7 +1505,14 @@
       '</div>';
 
       if (isMulti) {
-        body += renderVariant(course, course.variants[0], 0, true) + renderVariant(course, course.variants[1], 1, true);
+        body += '<div class="variant-tabs" role="tablist" aria-label="도시 선택">';
+        course.variants.forEach(function (v, i) {
+          body += '<button type="button" class="variant-tab" role="tab" data-variant-tab="' + i + '" aria-selected="' + (i === 0 ? 'true' : 'false') + '" aria-controls="variant-' + v.id + '" id="vtab-' + v.id + '">' + v.label + '</button>';
+        });
+        body += '</div>';
+        course.variants.forEach(function (v, i) {
+          body += renderVariant(course, v, i, true);
+        });
       } else {
         body += renderVariant(course, course, 0, false);
       }
