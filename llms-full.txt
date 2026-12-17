@@ -539,6 +539,32 @@
 - [일본 면세·리펀드 가이드](https://modu-kr.github.io/guides/japan-tax-free/): 2026-11-01 시행 리펀드 방식(매장 세금 포함 결제 → 출국 세관 확인 후 환급), 세전 5,000엔 이상·같은 날 같은 매장, 구매일부터 90일 이내 반출, 일반물품·소모품 구분과 50만 엔 한도 및 특별 포장 의무 폐지, 세관 단말기 그린·레드 판정, 비짓재팬웹 온라인 수속 7개 공항, 환급 수령 3가지 경로와 180일 등록, 환급액 계산기. 기준일 2026-12-17.
 - [해외여행자보험 체크리스트](https://modu-kr.github.io/guides/travel-insurance-checklist/): 기본계약(상해사망·후유장해)+선택 특약 구조, 해외 의료비 실손 특약과 국내 실손의 관계(원칙적으로 해외 의료비 미보장, 국내 담보는 비례보상), 휴대품 1개(1조·1쌍)당 20만 원·자기부담 1만 원·분실 제외, 항공기 지연 2시간·4시간 기준과 지수형·실손형, 수하물 6시간, 가입 마감 시점 차이, 청구 서류 7종, FAQ 8문항. 특정 상품·보험사 추천 없음. 기준일 2026-12-17.
 - [인천공항 심야버스·리무진 비교](https://modu-kr.github.io/guides/seoul-airport-limousine/): 서울행 심야버스 N6000·N6002(성인 17,000원)·N6701·N6703(18,000원), 제1·2터미널 출발 시각, AREX 직통 13,000원·43분(막차 T1 22:48·T2 22:40), 일반열차 4,750원·59분(막차 T1 23:38·T2 23:32), 공항리무진 6001·6002 17,000원·6003 16,000원, 인천공항↔서울 정액 택시 구간 요금(A 70,000~E 95,000원, 통행료 포함), 도착 시각·터미널·목적지 기반 추천 계산기. 기준일 2026-12-17.
+- [가이드·도구 전체](https://modu-kr.github.io/guides/): 13개 가이드와 계산기 2개를 카테고리(일본 교통·동남아 입국·한국 도착·제주·보험)별 카드로 정리한 허브. 각 카드에 대상·핵심 수치·기준일 표기.
+- [일본 교통카드(스이카·파스모·이코카)](https://modu-kr.github.io/guides/japan-ic-card/): 애플월렛 모바일 발급과 Welcome Suica·TOURIST PASMO 실물 카드의 가격·보증금·유효기간·환불 차이, 안드로이드 제약(일본 외 발급 불가 기종), 충전·잔액 정리, 교통카드 추천 위젯. 기준일 2026-12-17.
+- [도쿄 서브웨이 티켓 24·48·72시간](https://modu-kr.github.io/guides/tokyo-subway-pass/): 1,000·1,500·2,000엔 가격, 도쿄 메트로 IC 운임 178~324엔, 하루 탑승 횟수로 계산하는 본전 계산기, QR 발권·구매처·환불 조건, JR이 적용되지 않는 이유. 기준일 2026-12-17.
+- [오사카 USJ 입장권·익스프레스 패스](https://modu-kr.github.io/guides/osaka-usj-express/): 1데이 스튜디오 패스 8,400엔~, 유니버설 익스프레스 패스 4 6,800엔~·7 14,100엔~, 슈퍼 닌텐도 월드 입장 확약·정리권·추첨권 규칙, 예약 시기와 예산 계산기. 기준일 2026-12-17.
+- [제주 렌터카 자차보험](https://modu-kr.github.io/guides/jeju-rental-car/): 2026-09-16 시행 제주특별자치도 자동차 대여약관 규칙 — 일반·고급·완전면책의 자기부담금(50만·100만·0원)과 보장 한도(500만·1,500만·전액), 단독사고·휴차료 차이, 만 21·26세 자격, 겨울 1100도로 통제와 우도 반입 제한, 자차 부담 계산기. 기준일 2026-12-17.
+- [태국 TDAC·무비자 90일](https://modu-kr.github.io/guides/thailand-tdac/): 무료 TDAC(도착 3일 이내 제출) D-3 계산기, 한국 여권 협정 90일 무비자, 여권 6개월·현금 2만 바트 기준, 450바트 관광세 승인 현황, 수완나품 공항철도 45바트, 그랩·환전·결제. 기준일 2026-12-17.
+- [베트남 입국·e비자(다낭)](https://modu-kr.github.io/guides/vietnam-entry/): 2028-03까지 45일 무비자 판정 계산기, 46일 이상 90일 e비자(단수 25달러·복수 50달러), 다낭공항 버스·택시·그랩 요금, 환전·유심, 여권 6개월 규칙. 기준일 2026-12-17.
+
+## 다국어 가이드 16편 (English · 日本語 · 中文 · ไทย)
+
+- [Korea eSIM &amp; SIM guide (2026) — unlimited vs metered](https://modu-kr.github.io/en/guides/korea-esim/): Korea eSIM and SIM cards compared: SKT, KT and LG U+ prices, unlimited vs daily vs total-data plans, airport pickup vs QR, and what to check before you install.
+- [Incheon Airport to Seoul (2026) — AREX, limousine, taxi](https://modu-kr.github.io/en/guides/incheon-to-seoul/): Incheon Airport to Seoul compared: AREX express ₩13,000 in 43 min, all-stop ₩4,750, limousine ₩17,000, flat-fare taxi ₩70,000–95,000, with an instant pick for your group.
+- [Visit Japan Web (2026) — one QR for immigration and customs](https://modu-kr.github.io/en/guides/visit-japan-web/): Register on Visit Japan Web before you fly: account, passport scan, arrival plans, immigration and customs, then one QR for the airport — plus the seven common mistakes.
+- [Japan tax-free 2026 — refund at the airport, step by step](https://modu-kr.github.io/en/guides/japan-tax-free/): Japan moved to a refund-on-departure system on 1 November 2026. What changed, the customs check, the ¥5,000 pre-tax rule, the 90-day deadline and how the money comes back.
+- [韓国eSIM・SIM完全ガイド（2026）— 無制限と従量制、空港受取とQR即開通](https://modu-kr.github.io/ja/guides/korea-esim/): 韓国のeSIM・SIMカードを実用目線で整理。SKT・KT・LG U+の料金、無制限・デイリー・総量制の違い、空港受取とQR即開通、搭乗前に確認すべき点まで1ページに。
+- [仁川空港からソウルへ（2026）— AREX直通・一般・リムジン・定額タクシー比較](https://modu-kr.github.io/ja/guides/incheon-to-seoul/): 仁川空港からソウルまでの移動を所要時間・料金・荷物で比較。AREX直通43分13,000ウォン、一般列車4,750ウォン、空港リムジン17,000ウォン、定額タクシー70,000〜95,000ウォン。人数・荷物・到着時間を入れるとすぐにおすすめが出ます。
+- [Visit Japan Web 登録ガイド（2026）— 入国審査と税関申告のQRを1つに](https://modu-kr.github.io/ja/guides/visit-japan-web/): 日本渡航前にVisit Japan Webで登録する手順を画面順に整理。アカウント作成、パスポート読み取り、入国・帰国予定、入国審査・税関申告、QR表示まで。空港での使い方とよくある7つの失敗も。
+- [日本免税 2026 — 出国時のリファンド方式・5,000円基準・手続きの順番](https://modu-kr.github.io/ja/guides/japan-tax-free/): 2026年11月1日から日本は出国時還付（リファンド）方式に変わりました。何が変わったか、税関確認のしかた、税抜5,000円の基準、90日の期限、還付の受け取り方まで整理します。
+- [韩国 eSIM·SIM 卡指南（2026）— 无限量 vs 计量制，机场领取 vs 扫码即开通](https://modu-kr.github.io/zh/guides/korea-esim/): 韩国 eSIM 与 SIM 卡的实用整理：SKT、KT、LG U+ 价格，无限量、每日与总量套餐的差别，机场领取与 QR 即开通，以及安装前必须确认的事项。
+- [仁川机场到首尔（2026）— AREX 直达、普通列车、机场大巴与定额出租车对比](https://modu-kr.github.io/zh/guides/incheon-to-seoul/): 按耗时、票价与行李比较仁川机场到首尔的所有方式：AREX 直达 43 分钟 ₩13,000、普通列车 ₩4,750、机场大巴 ₩17,000、定额出租车 ₩70,000~95,000。输入人数、行李与到达时段即可得到推荐。
+- [Visit Japan Web 指南（2026）— 入境审查与海关申报一个 QR 搞定](https://modu-kr.github.io/zh/guides/visit-japan-web/): 出发前用 Visit Japan Web 登记的完整步骤：注册账号、扫描护照、填写出入境计划、入境审查与海关申报，最后出示 QR。附机场使用顺序与七个常见错误。
+- [日本免税 2026 — 出境退税方式、¥5,000 门槛、办理顺序](https://modu-kr.github.io/zh/guides/japan-tax-free/): 日本自 2026 年 11 月 1 日起改为出境时退税（refund）方式。这里整理了变化内容、海关确认方式、税前 ¥5,000 的门槛、90 天期限和退税领取方法。
+- [คู่มือ eSIM·ซิมการ์ดเกาหลี (2026) — ไม่จำกัด vs แพ็กเกจจำกัดข้อมูล รับที่สนามบิน vs สแกน QR](https://modu-kr.github.io/th/guides/korea-esim/): สรุป eSIM และซิมการ์ดเกาหลีแบบใช้งานจริง ราคา SKT·KT·LG U+ ความต่างของแพ็กเกจไม่จำกัด รายวัน และจำกัดปริมาณ รับที่สนามบินกับการเปิดใช้ด้วย QR และสิ่งที่ต้องเช็กก่อนติดตั้ง
+- [สนามบินอินชอนไปโซล (2026) — เทียบ AREX ด่วน ธรรมดา ลิมูซีน และแท็กซี่ราคาเหมา](https://modu-kr.github.io/th/guides/incheon-to-seoul/): เทียบทุกวิธีจากสนามบินอินชอนเข้าโซลตามเวลา ค่าโดยสาร และสัมภาระ AREX ด่วน 43 นาที ₩13,000 รถธรรมดา ₩4,750 ลิมูซีนสนามบิน ₩17,000 แท็กซี่เหมา ₩70,000–95,000 กรอกจำนวนคน สัมภาระ และเวลาถึง แล้วได้คำแนะนำทันที
+- [คู่มือ Visit Japan Web (2026) — QR เดียวใช้ทั้งตรวจคนเข้าเมืองและศุลกากร](https://modu-kr.github.io/th/guides/visit-japan-web/): ขั้นตอนลงทะเบียน Visit Japan Web ก่อนเดินทางไปญี่ปุ่นตามลำดับหน้าจอ: สมัครบัญชี สแกนหนังสือเดินทาง กรอกแผนเข้าออก ตรวจคนเข้าเมืองและศุลกากร แล้วแสดง QR พร้อมวิธีใช้ที่สนามบินและข้อผิดพลาดที่พบบ่อย 7 ข้อ
+- [ยกเว้นภาษีญี่ปุ่น 2026 — ขอคืนตอนออกประเทศ เกณฑ์ ¥5,000 และลำดับขั้นตอน](https://modu-kr.github.io/th/guides/japan-tax-free/): ญี่ปุ่นเปลี่ยนเป็นระบบขอคืนภาษีตอนออกประเทศ (refund) ตั้งแต่วันที่ 1 พฤศจิกายน 2026 สรุปสิ่งที่เปลี่ยน วิธีตรวจศุลกากร เกณฑ์ก่อนภาษี ¥5,000 กำหนด 90 วัน และวิธีรับเงินคืน
 
 ## 법적·안내 페이지
 - [ko 소개](https://modu-kr.github.io/about/): What the site is and how we estimate

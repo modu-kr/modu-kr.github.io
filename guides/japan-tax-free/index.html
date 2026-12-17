@@ -12,6 +12,10 @@
 <link rel="canonical" href="https://modu-kr.github.io/guides/japan-tax-free/">
 <link rel="alternate" hreflang="ko" href="https://modu-kr.github.io/guides/japan-tax-free/">
 <link rel="alternate" hreflang="x-default" href="https://modu-kr.github.io/guides/japan-tax-free/">
+<link rel="alternate" hreflang="en" href="https://modu-kr.github.io/en/guides/japan-tax-free/">
+<link rel="alternate" hreflang="ja" href="https://modu-kr.github.io/ja/guides/japan-tax-free/">
+<link rel="alternate" hreflang="zh-Hans" href="https://modu-kr.github.io/zh/guides/japan-tax-free/">
+<link rel="alternate" hreflang="th" href="https://modu-kr.github.io/th/guides/japan-tax-free/">
 
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="모두의 여행·나들이">
@@ -536,6 +540,18 @@ td .muted{color:var(--ink-mute);font-size:12.5px}
 .rec b{display:block;font-size:14px;color:var(--ink);margin-bottom:2px}
 .rec span{font-size:12.5px;color:var(--ink-mute);font-weight:600;line-height:1.6}
 
+
+/* ---------- v5 i18n: 언어 스위처 · 언어별 폰트 ---------- */
+.hd-nav .lang-mini{display:flex;gap:1px;border:1px solid var(--line);border-radius:9px;padding:2px;margin-left:6px;flex:none}
+.hd-nav .lang-mini a,.hd-nav .lang-mini span{font-family:var(--font-body);font-size:11px;font-weight:800;letter-spacing:.04em;padding:5px 7px;border-radius:6px;line-height:1.1;text-decoration:none;color:var(--ink-mute);white-space:nowrap}
+.hd-nav .lang-mini a:hover{background:var(--paper-2);color:var(--pine-deep);text-decoration:none}
+.hd-nav .lang-mini span[aria-current="true"]{background:var(--pine);color:#fff}
+@media (max-width:760px){
+  .hd-nav .lang-mini{margin-left:auto;order:0}
+}
+/* 그리드 자식이 표(min-width) 때문에 트랙을 밀어내지 않도록 */
+.grid-2>*,.grid-3>*,.grid-4>*{min-width:0}
+.card .tbl-wrap{max-width:100%}
 </style>
 </head>
 <body>
@@ -551,6 +567,9 @@ td .muted{color:var(--ink-mute);font-size:12.5px}
     </a>
     <nav class="hd-nav" aria-label="주요 메뉴">
       <a href="../../">여행 코스</a><a href="../../tools/budget/">경비 시뮬레이터</a><a href="../../tools/pass-calculator/">패스 계산기</a><a href="../../guides/korea-esim/">한국 eSIM</a><a href="../../guides/incheon-to-seoul/">공항→서울</a><a href="../../guides/japan-esim/">일본 eSIM</a>
+    <span class="lang-mini" aria-label="언어">
+        <span aria-current="true">KO</span><a href="../../en/guides/japan-tax-free/" hreflang="en" lang="en">EN</a><a href="../../ja/guides/japan-tax-free/" hreflang="ja" lang="ja">JA</a><a href="../../zh/guides/japan-tax-free/" hreflang="zh-Hans" lang="zh-Hans">ZH</a><a href="../../th/guides/japan-tax-free/" hreflang="th" lang="th">TH</a>
+      </span>
     </nav>
   </div>
 </header>
@@ -808,7 +827,7 @@ td .muted{color:var(--ink-mute);font-size:12.5px}
         <h3>TOOLS &amp; GUIDES</h3>
         <ul class="ft-links">
           <li><a href="../../tools/budget/">여행 경비 시뮬레이터</a></li><li><a href="../../tools/pass-calculator/">교통패스 본전 계산기</a></li><li><a href="../../guides/korea-esim/">한국 eSIM·유심 가이드</a></li><li><a href="../../guides/japan-esim/">일본 eSIM·교통패스</a></li><li><a href="../../guides/incheon-to-seoul/">인천공항 → 서울 이동</a></li><li><a href="../../guides/visit-japan-web/">비짓재팬웹 등록 가이드</a></li><li><a href="../../guides/japan-tax-free/">일본 면세·리펀드 가이드</a></li><li><a href="../../guides/travel-insurance-checklist/">해외여행자보험 체크리스트</a></li><li><a href="../../guides/seoul-airport-limousine/">공항 심야버스·리무진</a></li>
-        </ul>
+        <li><a href="../../guides/">가이드·도구 전체</a></li><li><a href="../../guides/japan-ic-card/">일본 교통카드</a></li><li><a href="../../guides/tokyo-subway-pass/">도쿄 서브웨이 티켓</a></li><li><a href="../../guides/osaka-usj-express/">오사카 USJ 티켓</a></li><li><a href="../../guides/jeju-rental-car/">제주 렌터카 자차</a></li><li><a href="../../guides/thailand-tdac/">태국 TDAC</a></li><li><a href="../../guides/vietnam-entry/">베트남 입국·e비자</a></li></ul>
       </div>
       <div>
         <h3>TRAVEL COURSES</h3>
