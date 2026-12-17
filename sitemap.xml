@@ -559,6 +559,54 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://modu-kr.github.io/en/guides/osaka-usj-express/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://modu-kr.github.io/en/guides/tokyo-subway-pass/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://modu-kr.github.io/ja/guides/osaka-usj-express/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://modu-kr.github.io/ja/guides/tokyo-subway-pass/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://modu-kr.github.io/zh/guides/osaka-usj-express/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://modu-kr.github.io/zh/guides/tokyo-subway-pass/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://modu-kr.github.io/th/guides/osaka-usj-express/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://modu-kr.github.io/th/guides/tokyo-subway-pass/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://modu-kr.github.io/about/</loc>
     <lastmod>2026-12-17</lastmod>
     <changefreq>yearly</changefreq>

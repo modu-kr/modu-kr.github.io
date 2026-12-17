@@ -547,7 +547,7 @@
 - [태국 TDAC·무비자 90일](https://modu-kr.github.io/guides/thailand-tdac/): 무료 TDAC(도착 3일 이내 제출) D-3 계산기, 한국 여권 협정 90일 무비자, 여권 6개월·현금 2만 바트 기준, 450바트 관광세 승인 현황, 수완나품 공항철도 45바트, 그랩·환전·결제. 기준일 2026-12-17.
 - [베트남 입국·e비자(다낭)](https://modu-kr.github.io/guides/vietnam-entry/): 2028-03까지 45일 무비자 판정 계산기, 46일 이상 90일 e비자(단수 25달러·복수 50달러), 다낭공항 버스·택시·그랩 요금, 환전·유심, 여권 6개월 규칙. 기준일 2026-12-17.
 
-## 다국어 가이드 16편 (English · 日本語 · 中文 · ไทย)
+## 다국어 가이드 24편 (English · 日本語 · 中文 · ไทย)
 
 - [Korea eSIM &amp; SIM guide (2026) — unlimited vs metered](https://modu-kr.github.io/en/guides/korea-esim/): Korea eSIM and SIM cards compared: SKT, KT and LG U+ prices, unlimited vs daily vs total-data plans, airport pickup vs QR, and what to check before you install.
 - [Incheon Airport to Seoul (2026) — AREX, limousine, taxi](https://modu-kr.github.io/en/guides/incheon-to-seoul/): Incheon Airport to Seoul compared: AREX express ₩13,000 in 43 min, all-stop ₩4,750, limousine ₩17,000, flat-fare taxi ₩70,000–95,000, with an instant pick for your group.
@@ -565,6 +565,14 @@
 - [สนามบินอินชอนไปโซล (2026) — เทียบ AREX ด่วน ธรรมดา ลิมูซีน และแท็กซี่ราคาเหมา](https://modu-kr.github.io/th/guides/incheon-to-seoul/): เทียบทุกวิธีจากสนามบินอินชอนเข้าโซลตามเวลา ค่าโดยสาร และสัมภาระ AREX ด่วน 43 นาที ₩13,000 รถธรรมดา ₩4,750 ลิมูซีนสนามบิน ₩17,000 แท็กซี่เหมา ₩70,000–95,000 กรอกจำนวนคน สัมภาระ และเวลาถึง แล้วได้คำแนะนำทันที
 - [คู่มือ Visit Japan Web (2026) — QR เดียวใช้ทั้งตรวจคนเข้าเมืองและศุลกากร](https://modu-kr.github.io/th/guides/visit-japan-web/): ขั้นตอนลงทะเบียน Visit Japan Web ก่อนเดินทางไปญี่ปุ่นตามลำดับหน้าจอ: สมัครบัญชี สแกนหนังสือเดินทาง กรอกแผนเข้าออก ตรวจคนเข้าเมืองและศุลกากร แล้วแสดง QR พร้อมวิธีใช้ที่สนามบินและข้อผิดพลาดที่พบบ่อย 7 ข้อ
 - [ยกเว้นภาษีญี่ปุ่น 2026 — ขอคืนตอนออกประเทศ เกณฑ์ ¥5,000 และลำดับขั้นตอน](https://modu-kr.github.io/th/guides/japan-tax-free/): ญี่ปุ่นเปลี่ยนเป็นระบบขอคืนภาษีตอนออกประเทศ (refund) ตั้งแต่วันที่ 1 พฤศจิกายน 2026 สรุปสิ่งที่เปลี่ยน วิธีตรวจศุลกากร เกณฑ์ก่อนภาษี ¥5,000 กำหนด 90 วัน และวิธีรับเงินคืน
+- [USJ tickets &amp; Express Pass guide (2026) — Nintendo World entry rules](https://modu-kr.github.io/en/guides/osaka-usj-express/): Universal Studios Japan: the 1-Day Studio Pass from ¥8,400 and Universal Express Pass (4 from ¥6,800, 7 from ¥14,100) compared, Super Nintendo World area-entry guarantee, timed ticket and lottery rules, when tickets go on sale and a budget calculator.
+- [Tokyo Subway Ticket 24/48/72 hours (2026) — break-even calculator](https://modu-kr.github.io/en/guides/tokyo-subway-pass/): Tokyo Subway Ticket at ¥1,000 / ¥1,500 / ¥2,000 for 24, 48 and 72 hours: Tokyo Metro and Toei fares from ¥178, how many rides a day break even, QR tickets, where to buy and refunds — with a calculator.
+- [USJ 入場券・エクスプレス・パス完全ガイド（2026）— ニンテンドー・ワールド入場の仕組み](https://modu-kr.github.io/ja/guides/osaka-usj-express/): ユニバーサル・スタジオ・ジャパンの1デイ・スタジオ・パス8,400円〜とユニバーサル・エクスプレス・パス（4は6,800円〜・7は14,100円〜）の違い、スーパー・ニンテンドー・ワールドのエリア入場確約・整理券・抽選券のルール、販売開始時期と予算計算を2026年12月の公式案内で整理しました。
+- [Tokyo Subway Ticket 24・48・72時間（2026）— 元が取れる回数と計算](https://modu-kr.github.io/ja/guides/tokyo-subway-pass/): Tokyo Subway Ticketは24時間1,000円・48時間1,500円・72時間2,000円。東京メトロ・都営の運賃178円からの区間、1日何回で元が取れるか、QR発券・購入場所・払い戻しまでを計算機つきで整理しました。
+- [大阪 USJ 门票与快速通行券指南（2026）— 任天堂世界入园规则](https://modu-kr.github.io/zh/guides/osaka-usj-express/): 日本环球影城 1 日影城通行券 8,400 日元起与环球快速通行券（4 项 6,800 日元起、7 项 14,100 日元起）的区别，超级任天堂世界的区域入场保证、整理券与抽签券规则，开售时间与预算计算，按 2026 年 12 月官方公告整理。
+- [东京地铁通票 24/48/72 小时（2026）— 回本计算](https://modu-kr.github.io/zh/guides/tokyo-subway-pass/): Tokyo Subway Ticket 为 24 小时 ¥1,000、48 小时 ¥1,500、72 小时 ¥2,000。东京 Metro 与都营票价 ¥178 起，一天坐几次回本、QR 领票、购买地点与退款，附计算器。
+- [คู่มือตั๋ว USJ และ Express Pass (2026) — กติกาเข้าพื้นที่ Nintendo World](https://modu-kr.github.io/th/guides/osaka-usj-express/): Universal Studios Japan: เทียบ Studio Pass 1 วัน เริ่ม 8,400 เยน กับ Universal Express Pass (4 เริ่ม 6,800 เยน, 7 เริ่ม 14,100 เยน) กติกาการรับประกันเข้าพื้นที่ Super Nintendo World คิวอัจฉริยะและลอตเตอรี ช่วงเวลาเปิดขาย และเครื่องคิดงบ
+- [ตั๋วรถไฟใต้ดินโตเกียว 24/48/72 ชั่วโมง (2026) — คำนวณความคุ้ม](https://modu-kr.github.io/th/guides/tokyo-subway-pass/): Tokyo Subway Ticket ราคา 1,000 / 1,500 / 2,000 เยน สำหรับ 24, 48, 72 ชั่วโมง ค่าโดยสาร Tokyo Metro และ Toei เริ่ม 178 เยน นั่งวันละกี่ครั้งจึงคุ้ม ตั๋ว QR จุดซื้อและเงื่อนไขคืนเงิน พร้อมเครื่องคิดเลข
 
 ## 법적·안내 페이지
 - [ko 소개](https://modu-kr.github.io/about/): What the site is and how we estimate
