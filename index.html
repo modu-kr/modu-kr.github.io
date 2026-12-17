@@ -1812,6 +1812,19 @@ body.ads-on .ad-slot{display:block}
       }
     };
 
+    /* 도시별 클룩 목적지 페이지 — 버튼이 클룩 홈이 아니라 해당 도시 상품으로 연결됩니다(aid=148742 유지) */
+    const KLOOK_CITY = {"jeju":"c20544-jeju","busan":"c46-busan","gyeongju":"c8928-gyeongju","yeosu":"c703649-yeosu","gangneung":"c156-gangwon-do","tokyo":"c28-tokyo","osaka":"c29-osaka","fukuoka":"c5209-fukuoka","sapporo":"c133938-sapporo","danang":"c74-da-nang","bangkok":"c4-bangkok","taipei":"c19-taipei"};
+    const KLOOK_PREFIX = { ko: 'ko', en: 'en-US', ja: 'ja', 'zh-Hans': 'zh-CN', zh: 'zh-CN', th: 'th' };
+    let klookLang = KLOOK_PREFIX[(document.documentElement.lang || 'ko')] || 'ko';
+    document.addEventListener('modu:langchange', function (e) {
+      klookLang = KLOOK_PREFIX[(e && e.detail && e.detail.lang) || 'ko'] || 'ko';
+    });
+    function klookCityUrl(id) {
+      const p = KLOOK_CITY[id];
+      if (!p) return affiliateUrl('klook');
+      return 'https://www.klook.com/' + klookLang + '/destination/' + p + '/?aid=148742';
+    }
+
     function affiliateUrl(key) {
       const cfg = AFFILIATE_CONFIG[key];
       if (!cfg) return '#';
@@ -1827,9 +1840,9 @@ body.ads-on .ad-slot{display:block}
       return url.toString();
     }
 
-    function affiliateAnchor(key, extraClass, innerHtml, label) {
+    function affiliateAnchor(key, extraClass, innerHtml, label, url) {
       const cfg = AFFILIATE_CONFIG[key] || { name: key };
-      return '<a class="' + (extraClass || '') + '" href="' + affiliateUrl(key) + '" target="_blank" rel="sponsored noopener noreferrer" data-affiliate="' + key + '"' + (label ? ' aria-label="' + label + '"' : '') + '>' + innerHtml + '</a>';
+      return '<a class="' + (extraClass || '') + '" href="' + (url || affiliateUrl(key)) + '" target="_blank" rel="sponsored noopener noreferrer" data-affiliate="' + key + '"' + (label ? ' aria-label="' + label + '"' : '') + '>' + innerHtml + '</a>';
     }
 
     /* ============================================================
@@ -2068,7 +2081,7 @@ body.ads-on .ad-slot{display:block}
               '<button type="button" class="btn btn-primary btn-sm" data-open="' + c.id + '">' + ui('find.detail') + '</button>' +
               '<a class="btn btn-line btn-sm" href="' + localizedPath(c.id + '/') + '">' + ui('find.guide') + '</a>' +
               affiliateAnchor('agoda', 'btn btn-line btn-sm', ui('find.stay')) +
-              affiliateAnchor('klook', 'btn btn-line btn-sm', ui('find.tickets')) +
+              affiliateAnchor('klook', 'btn btn-line btn-sm', ui('find.tickets'), null, klookCityUrl(c.id)) +
             '</div>' +
           '</div>' +
         '</article>';
@@ -2277,7 +2290,7 @@ body.ads-on .ad-slot{display:block}
         var cid = course.id + '-ticket-' + i;
         html += '<div class="check-item"><input type="checkbox" id="' + cid + '" data-check-course="' + course.id + '" data-check-index="' + i + '"><label for="' + cid + '"><span class="ci-name">' + t.name + '</span><span class="ci-note">' + t.note + '</span></label>';
         if (t.partner && AFFILIATE_CONFIG[t.partner]) {
-          html += '<a class="ticket-link" href="' + affiliateUrl(t.partner) + '" target="_blank" rel="sponsored noopener noreferrer" data-affiliate="' + t.partner + '">' + AFFILIATE_CONFIG[t.partner].name + '에서 보기 →</a>';
+          html += '<a class="ticket-link" href="' + (t.partner === 'klook' ? klookCityUrl(course.id) : affiliateUrl(t.partner)) + '" target="_blank" rel="sponsored noopener noreferrer" data-affiliate="' + t.partner + '">' + AFFILIATE_CONFIG[t.partner].name + '에서 보기 →</a>';
         }
         html += '</div>';
       });
@@ -2326,7 +2339,7 @@ body.ads-on .ad-slot{display:block}
         '<div class="cta-grid">' +
           affiliateAnchor('agoda', 'cta-btn primary', '<span class="cta-kicker">숙소</span><strong>숙소 가격 비교하기</strong><span class="cta-partner">Agoda</span>') +
           affiliateAnchor('myrealtrip', 'cta-btn', '<span class="cta-kicker">숙소·투어</span><strong>숙소·투어 보기</strong><span class="cta-partner">MyRealTrip</span>') +
-          affiliateAnchor('klook', 'cta-btn', '<span class="cta-kicker">액티비티</span><strong>투어·티켓 보기</strong><span class="cta-partner">Klook</span>') +
+          affiliateAnchor('klook', 'cta-btn', '<span class="cta-kicker">액티비티</span><strong>투어·티켓 보기</strong><span class="cta-partner">Klook</span>', null, klookCityUrl(course.id)) +
           affiliateAnchor('trip', 'cta-btn', '<span class="cta-kicker">항공·교통</span><strong>항공·호텔 보기</strong><span class="cta-partner">Trip.com</span>') +
         '</div>' +
         '<p class="mini-disclosure">제휴 수수료 고지: 본 사이트는 위 링크를 통한 예약·구매에 대해 파트너로부터 일정 비율의 수수료를 받을 수 있으며, 이용자에게 추가 비용은 발생하지 않습니다.</p>' +
@@ -2340,7 +2353,7 @@ body.ads-on .ad-slot{display:block}
         '<div class="m-bar-price"><span class="bp-k">1인 예상</span><strong id="mBarPrice">' + course.budgetRange + '</strong></div>' +
         '<div class="m-bar-actions">' +
           affiliateAnchor('agoda', 'btn btn-line btn-sm', '숙소 비교', course.name + ' 숙소 가격 비교 (Agoda)') +
-          affiliateAnchor('klook', 'btn btn-brand btn-sm', '투어·티켓', course.name + ' 투어·티켓 보기 (Klook)') +
+          affiliateAnchor('klook', 'btn btn-brand btn-sm', '투어·티켓', course.name + ' 투어·티켓 보기 (Klook)', klookCityUrl(course.id)) +
         '</div>' +
       '</div>';
 

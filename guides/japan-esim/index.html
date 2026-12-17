@@ -711,11 +711,13 @@ td .muted{color:var(--ink-mute);font-size:12.5px}
 
     <div class="aff-box" style="margin-top:16px">
       <h4>eSIM·교통패스 예약</h4>
-      <p>같은 상품도 판매처별 가격과 교환 방식이 다릅니다. 아래 버튼은 제휴 링크입니다.</p>
+      <p>같은 상품도 판매처별 가격과 교환 방식이 다릅니다. 아래 버튼은 제휴 추적 링크(Airalo·Saily·KKday·Tiqets)입니다.</p>
       <div class="aff-grid">
-        <a class="btn btn-aff" data-aff="klook" href="https://www.klook.com/ko/" target="_blank" rel="sponsored noopener noreferrer">일본 eSIM·패스 보기</a>
+        <a class="btn btn-aff" data-aff="airalo" href="https://airalo.tpx.lu/lxT88e6N" target="_blank" rel="sponsored noopener noreferrer">Airalo 일본 eSIM</a>
+        <a class="btn btn-aff" data-aff="saily" href="https://saily.tpx.lu/HZyaUcDA" target="_blank" rel="sponsored noopener noreferrer">Saily 일본 eSIM</a>
+        <a class="btn btn-aff" data-aff="kkday" href="https://kkday.tpx.lu/kqixgVzL" target="_blank" rel="sponsored noopener noreferrer">KKday 도쿄 투어·티켓</a>
+        <a class="btn btn-aff" data-aff="tiqets" href="https://tiqets.tpx.lu/xKFxtIVv" target="_blank" rel="sponsored noopener noreferrer">Tiqets 도쿄 입장권</a>
         <a class="btn btn-aff" data-aff="agoda" href="https://www.agoda.com/ko-kr/" target="_blank" rel="sponsored noopener noreferrer">도쿄·오사카 숙소</a>
-        <a class="btn btn-aff" data-aff="myrealtrip" href="https://www.myrealtrip.com/" target="_blank" rel="sponsored noopener noreferrer">항공+숙소 보기</a>
         <a class="btn btn-aff" data-aff="tripcom" href="https://www.trip.com/" target="_blank" rel="sponsored noopener noreferrer">공항열차·티켓</a>
       </div>
     </div>
@@ -762,7 +764,7 @@ td .muted{color:var(--ink-mute);font-size:12.5px}
       <h2>제휴 마케팅 수수료 고지 · 비공식 안내</h2>
       <p>이 페이지의 <strong>‘항공+호텔 보기’, ‘숙소 가격 비교’, ‘투어·입장권 보기’, ‘렌터카 보기’</strong> 등 예약 버튼에는 제휴 마케팅 링크가 포함되어 있습니다. 이용자가 해당 링크를 통해 예약이나 구매를 완료하면 본 사이트가 파트너로부터 일정 비율의 수수료를 지급받을 수 있습니다.</p>
       <p>수수료는 <strong>이용자가 지불하는 가격에 추가되지 않으며</strong>, 페이지에 적은 추천 기준과 순위에도 영향을 주지 않습니다. 최종 가격·예약 조건·취소 및 환불 규정은 각 파트너 사이트를 기준으로 합니다.</p>
-      <p class="small">현재 파트너 프로그램 등록 전 단계로, 각 버튼은 Trip.com·Agoda·Klook·마이리얼트립·Rentalcars의 공식 홈페이지로 연결됩니다. 사진 출처·라이선스와 AI 생성 이미지 사용 사실은 <a href=&quot;../../disclosure/&quot;>제휴·광고·사진 출처</a> 페이지에 정리했습니다. 파트너 ID가 등록되면 같은 버튼이 추적 파라미터가 포함된 제휴 링크로 자동 전환됩니다(<code>AFFILIATE_CONFIG</code>).</p>
+      <p class="small">이 페이지의 예약 버튼에는 제휴 추적 링크가 포함되어 있습니다. 클룩(Klook)·Airalo·Saily·KKday·Tiqets는 제휴 파트너로 등록되어 추적 링크로 연결되며, Trip.com·Agoda·마이리얼트립·Rentalcars는 등록이 완료되는 대로 추적 링크로 전환됩니다. 사진 출처·라이선스와 AI 생성 이미지 사용 사실은 <a href=&quot;../../disclosure/&quot;>제휴·광고·사진 출처</a> 페이지에 정리했습니다. 어떤 경우에도 가짜 할인·잔여석 표시는 하지 않습니다.</p>
       <p class="small"><strong>비공식 안내</strong> — 본 사이트는 공항철도·서울시·각 철도 사업자·통신사·교통패스 발행처의 공식 사이트가 아닙니다. 요금, 운행 시간, 판매 기간, 이용 조건은 각 공식 홈페이지의 안내가 우선하며, 본 페이지의 수치는 작성 시점(2026년 12월 17일)에 공개된 자료를 정리한 참고값입니다. 할인율이나 잔여석을 임의로 만들어 표시하지 않으며, 숨김 텍스트나 검색어 장식도 사용하지 않습니다.</p>
       <ul>
         <li>계산·비교 결과는 입력값과 공개 단가에 기반한 추정치이며, 실제 결제 금액과 다를 수 있습니다.</li>
@@ -851,6 +853,10 @@ window.AFFILIATE_CONFIG = {
   // 비어 있는 동안에는 base(공식 홈페이지)로 연결되며, 어떤 경우에도 가짜 할인·잔여석 표시는 하지 않습니다.
   partners: {
     klook:     { id: "", params: {aid: "148742"}, base: "https://www.klook.com/ko/",            label: "Klook" },
+    airalo:    { id: "", params: {}, base: "https://airalo.tpx.lu/lxT88e6N", label: "Airalo" },
+    saily:     { id: "", params: {}, base: "https://saily.tpx.lu/HZyaUcDA", label: "Saily" },
+    kkday:     { id: "", params: {}, base: "https://kkday.tpx.lu/kqixgVzL", label: "KKday" },
+    tiqets:    { id: "", params: {}, base: "https://tiqets.tpx.lu/xKFxtIVv", label: "Tiqets" },
     tripcom:   { id: "", params: {}, base: "https://www.trip.com/",                label: "Trip.com" },
     agoda:     { id: "", params: {}, base: "https://www.agoda.com/ko-kr/",         label: "Agoda" },
     myrealtrip:{ id: "", params: {}, base: "https://www.myrealtrip.com/",          label: "마이리얼트립" },
