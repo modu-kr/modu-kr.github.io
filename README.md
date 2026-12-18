@@ -26,7 +26,7 @@
 
 ## 운영 메모
 
-- **제휴 링크**: `index.html`의 `AFFILIATE_CONFIG`, 도구·가이드 페이지의 `window.AFFILIATE_CONFIG`에서 파트너 ID를 채우면 모든 버튼에 반영됩니다(Trip.com · Klook · Agoda · 마이리얼트립). 현재 ID는 비어 있어 각 파트너 공식 홈으로 연결됩니다.
+- **제휴 링크**: 도시 페이지의 Klook(`aid=148742`)·Trip.com(`Allianceid=11761380`, `SID=338677410`) 버튼과 `index.html` 여행 검색 섹션의 공식 위젯(Klook·Aviasales·Airalo·Trip.com 호텔 검색)이 추적 링크로 연결됩니다. 도구·가이드 페이지는 `window.AFFILIATE_CONFIG`의 파트너 ID로 버튼 링크를 만듭니다. 116개 페이지 `<head>`에 Travelpayouts Drive 소유 확인 스크립트(`emrldtp.com/NjE5MTY1.js?t=619165`)가 들어 있습니다.
 - **광고**: 모든 페이지 `<head>`의 AdSense 스크립트와 `ads.txt` 유지.
 - **사진**: 신규 5개 도시(경주·여수·후쿠오카·삿포로·타이베이)는 AI 생성 이미지이며, 사진 캡션과 `/disclosure/`에 AI 사용 사실을 표기합니다. 실존 인물·타사 로고·상표·워터마크·문자는 넣지 않았습니다.
 - **생성기**:
