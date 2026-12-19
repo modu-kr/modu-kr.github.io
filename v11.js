@@ -135,7 +135,7 @@
   function klookToursSrc(slot) {
     return 'https://tpwdg.com/content?currency=' + (slot.getAttribute('data-currency') || 'KRW')
       + '&trs=619165&shmarker=824226&locale=' + (slot.getAttribute('data-locale') || 'ko')
-      + '&city_id=' + (slot.getAttribute('data-city') || '20544')
+      + '&city_id=' + (slot.getAttribute('data-city') || '')
       + '&category=4&amount=3&powered_by=true&campaign_id=137&promo_id=4497';
   }
   function loadTours(slot) {
@@ -178,8 +178,9 @@
   }
   function wfLoadSlot(slot) {
     if (!slot || slot.getAttribute('data-loaded') === '1') return;
-    slot.setAttribute('data-loaded', '1');
     var kind = slot.getAttribute('data-wf-kind');
+    if (kind === 'klook-tours' && !slot.getAttribute('data-city')) return;
+    slot.setAttribute('data-loaded', '1');
     if (kind === 'klook-tours') loadTours(slot);
     else if (kind === 'trip-iframe') loadTrip(slot);
     else if (kind === 'tp-widget') loadTp(slot);
@@ -198,7 +199,7 @@
       var slot = document.querySelector('[data-wf-kind="klook-tours"]');
       if (!slot) return;
       slot.setAttribute('data-city', cityId);
-      slot.setAttribute('data-loaded', '0');
+      slot.setAttribute('data-loaded', '1');
       var body = slot.closest('.wf-body'); if (body) { body.classList.add('is-loaded'); body.classList.remove('is-failed'); }
       loadTours(slot);
     },

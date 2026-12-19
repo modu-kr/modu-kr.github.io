@@ -760,7 +760,7 @@
       </div>
       <button type="button" class="hs-arrow hs-prev" data-hs-prev aria-label="이전 슬라이드"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M15 5l-7 7 7 7" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
       <button type="button" class="hs-arrow hs-next" data-hs-next aria-label="다음 슬라이드"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M9 5l7 7-7 7" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
-      <div class="hs-dots" role="group" aria-label="슬라이드 선택"><button type="button" class="hs-dot" data-hs-dot="0" aria-label="1번 슬라이드" aria-current="true"></button><button type="button" class="hs-dot" data-hs-dot="1" aria-label="2번 슬라이드" aria-current="false"></button><button type="button" class="hs-dot" data-hs-dot="2" aria-label="3번 슬라이드" aria-current="false"></button><button type="button" class="hs-dot" data-hs-dot="3" aria-label="4번 슬라이드" aria-current="false"></button><button type="button" class="hs-dot" data-hs-dot="4" aria-label="5번 슬라이드" aria-current="false"></button><button type="button" class="hs-dot" data-hs-dot="5" aria-label="6번 슬라이드" aria-current="false"></button><button type="button" class="hs-dot" data-hs-dot="6" aria-label="7번 슬라이드" aria-current="false"></button><button type="button" class="hs-dot" data-hs-dot="7" aria-label="8번 슬라이드" aria-current="false"></button><button type="button" class="hs-dot" data-hs-dot="8" aria-label="9번 슬라이드" aria-current="false"></button><button type="button" class="hs-dot" data-hs-dot="9" aria-label="10번 슬라이드" aria-current="false"></button><button type="button" class="hs-dot" data-hs-dot="10" aria-label="11번 슬라이드" aria-current="false"></button><button type="button" class="hs-dot" data-hs-dot="11" aria-label="12번 슬라이드" aria-current="false"></button><button type="button" class="hs-dot" data-hs-dot="12" aria-label="13번 슬라이드" aria-current="false"></button><button type="button" class="hs-dot" data-hs-dot="13" aria-label="14번 슬라이드" aria-current="false"></button><button type="button" class="hs-dot" data-hs-dot="14" aria-label="15번 슬라이드" aria-current="false"></button></div>
+      <div class="hs-dots" role="group" aria-label="슬라이드 선택" data-hs-dot-tpl="{n}번 슬라이드"><button type="button" class="hs-dot" data-hs-dot="0" aria-label="1번 슬라이드" aria-current="true"></button><button type="button" class="hs-dot" data-hs-dot="1" aria-label="2번 슬라이드" aria-current="false"></button><button type="button" class="hs-dot" data-hs-dot="2" aria-label="3번 슬라이드" aria-current="false"></button><button type="button" class="hs-dot" data-hs-dot="3" aria-label="4번 슬라이드" aria-current="false"></button><button type="button" class="hs-dot" data-hs-dot="4" aria-label="5번 슬라이드" aria-current="false"></button><button type="button" class="hs-dot" data-hs-dot="5" aria-label="6번 슬라이드" aria-current="false"></button><button type="button" class="hs-dot" data-hs-dot="6" aria-label="7번 슬라이드" aria-current="false"></button><button type="button" class="hs-dot" data-hs-dot="7" aria-label="8번 슬라이드" aria-current="false"></button><button type="button" class="hs-dot" data-hs-dot="8" aria-label="9번 슬라이드" aria-current="false"></button><button type="button" class="hs-dot" data-hs-dot="9" aria-label="10번 슬라이드" aria-current="false"></button><button type="button" class="hs-dot" data-hs-dot="10" aria-label="11번 슬라이드" aria-current="false"></button><button type="button" class="hs-dot" data-hs-dot="11" aria-label="12번 슬라이드" aria-current="false"></button><button type="button" class="hs-dot" data-hs-dot="12" aria-label="13번 슬라이드" aria-current="false"></button><button type="button" class="hs-dot" data-hs-dot="13" aria-label="14번 슬라이드" aria-current="false"></button><button type="button" class="hs-dot" data-hs-dot="14" aria-label="15번 슬라이드" aria-current="false"></button></div>
     </section>
 
     <!-- ================= SEARCH CARD (AskBar + TrendChips + TrustStrip) ================= -->
@@ -813,7 +813,7 @@
           </div>
           <div class="wf-body is-tall">
             <div class="wf-skeleton">위젯을 불러오는 중…</div>
-            <div id="klookTours" data-wf-slot data-wf-kind="klook-tours" data-city="20544" data-locale="ko" data-currency="KRW" data-wf-inner></div>
+            <div id="klookTours" data-wf-slot data-wf-kind="klook-tours" data-city="" data-locale="ko" data-currency="KRW" data-wf-inner></div>
             <div class="wf-fallback"><a id="klookFallbackLink" href="https://www.klook.com/ko/destination/c20544-jeju/?aid=148742" target="_blank" rel="sponsored noopener">Klook에서 이 도시 투어 보기 →</a></div>
           </div>
           <p class="wf-cap">가격·평점·예약 가능 여부는 공식 파트너 위젯에서 실시간으로 표시됩니다.</p>
@@ -1098,20 +1098,53 @@
       ask.addEventListener('input', function () { if (!paused()) start(); });
     }
     document.addEventListener('visibilitychange', function () { if (!document.hidden) start(); });
-    /* 시작 슬라이드: 봇·모션 최소화 사용자는 0번(제주, <h1>) 그대로, 일반 사용자는 무작위.
-       직전에 보여준 슬라이드는 sessionStorage 로 피해 새로고침할 때마다 바뀌게 한다. */
+    /* 일반 사용자: 15개 슬라이드 DOM 순서 자체를 Fisher-Yates 로 셔플하고 인디케이터 점도
+       같은 순서로 재배치한다(점 클릭·화살표·스와이프·자동 전환이 셔플된 순서와 100% 일치).
+       봇·모션 최소화 사용자는 초기 HTML 정적 순서(0번 제주 <h1>) 그대로 둔다. */
     if (!isBot && !reduce) {
+      /* 직전 새로고침과 같은 순서가 나오지 않게 한 번 더 섞는다(sessionStorage modu_hs_order). */
+      var prevOrder = '';
+      try { prevOrder = sessionStorage.getItem('modu_hs_order') || ''; } catch (e) {}
+      var order = [], osig = '';
+      for (var hr = 0; hr < 6; hr++) {
+        order = [];
+        for (var oi = 0; oi < n; oi++) order.push(oi);
+        for (var si = n - 1; si > 0; si--) {
+          var sj = Math.floor(Math.random() * (si + 1));
+          var st = order[si]; order[si] = order[sj]; order[sj] = st;
+        }
+        osig = order.map(function (k) { return slides[k].getAttribute('data-hs-id') || k; }).join(',');
+        if (osig !== prevOrder) break;
+      }
+      try { sessionStorage.setItem('modu_hs_order', osig); } catch (e) {}
+      var track = root.querySelector('.hs-track');
+      var dotsBox = root.querySelector('.hs-dots');
+      var dotTpl = dotsBox ? (dotsBox.getAttribute('data-hs-dot-tpl') || '{n}') : '{n}';
+      var ns = [], nd = [];
+      for (var pi = 0; pi < n; pi++) { ns.push(slides[order[pi]]); nd.push(dots[order[pi]]); }
+      if (track) for (var ti = 0; ti < n; ti++) track.appendChild(ns[ti]);
+      if (dotsBox) for (var di = 0; di < n; di++) dotsBox.appendChild(nd[di]);
+      slides = ns; dots = nd;
+      for (var ai = 0; ai < n; ai++) {
+        slides[ai].setAttribute('aria-label', (ai + 1) + ' / ' + n);
+        dots[ai].setAttribute('data-hs-dot', String(ai));
+        dots[ai].setAttribute('aria-label', dotTpl.replace('{n}', String(ai + 1)));
+      }
+      /* 시작 슬라이드: 무작위 인덱스, 직전에 보여준 슬라이드(sessionStorage modu_hs_last_id)는 피한다. */
       var startIdx = Math.floor(Math.random() * n);
       try {
-        var lastIdx = sessionStorage.getItem('modu_hs_last');
-        if (lastIdx !== null && parseInt(lastIdx, 10) === startIdx && n > 1) {
+        var lastId = sessionStorage.getItem('modu_hs_last_id');
+        if (lastId && n > 1 && slides[startIdx].getAttribute('data-hs-id') === lastId) {
           startIdx = (startIdx + 1 + Math.floor(Math.random() * (n - 1))) % n;
         }
+        sessionStorage.setItem('modu_hs_last_id', slides[startIdx].getAttribute('data-hs-id') || '');
         sessionStorage.setItem('modu_hs_last', String(startIdx));
       } catch (e) {}
       cur = startIdx;
     }
     if (isBot) { for (var bi = 0; bi < n; bi++) ensureImg(bi); }
+    window.__moduHsStartIdx = cur;
+    window.__moduHsStartId = slides[cur].getAttribute('data-hs-id') || '';
     window.__moduHsId = slides[cur].getAttribute('data-hs-id') || '';
     var firstImg = ensureImg(cur);
     if (firstImg) firstImg.setAttribute('fetchpriority', 'high');
@@ -1123,7 +1156,7 @@
     } catch (e) { root.removeAttribute('data-hs-boot'); }
   })();
   </script>
-  <script>
+  <script data-modu-picker="1">
   (function () {
     'use strict';
     var CITIES = [{"id": "jeju", "klook": 20544, "kpath": "c20544-jeju", "name": "제주", "tag": "바다 카페거리와 한라산, 렌터카로 도는 섬", "dur": "2박 3일"}, {"id": "busan", "klook": 46, "kpath": "c46-busan", "name": "부산", "tag": "해변 도시, 야경과 미식", "dur": "1박 2일"}, {"id": "gangneung", "klook": 16157, "kpath": "c156-gangwon-do", "name": "강릉·속초", "tag": "동해 바다와 카페, 속초까지 이어지는 휴식", "dur": "1박 2일"}, {"id": "gyeongju", "klook": 8928, "kpath": "c8928-gyeongju", "name": "경주", "tag": "한옥과 첨성대, 밤이 더 아름다운 역사 도시", "dur": "1박 2일"}, {"id": "yeosu", "klook": 703649, "kpath": "c703649-yeosu", "name": "여수", "tag": "밤바다와 케이블카, 미식이 있는 남해", "dur": "2박 3일"}, {"id": "tokyo", "klook": 28, "kpath": "c28-tokyo", "name": "도쿄", "tag": "트렌드와 야경, 고층 전망대까지", "dur": "3박 4일"}, {"id": "osaka", "klook": 29, "kpath": "c29-osaka", "name": "오사카·교토", "tag": "먹거리와 교토 고도까지 함께", "dur": "3박 4일"}, {"id": "fukuoka", "klook": 23442, "kpath": "c5209-fukuoka", "name": "후쿠오카", "tag": "온천과 라멘, 부담 없는 2박 3일", "dur": "2박 3일"}, {"id": "sapporo", "klook": 133938, "kpath": "c133938-sapporo", "name": "삿포로", "tag": "겨울 설경과 자연, 미식", "dur": "3박 4일"}, {"id": "danang", "klook": 74, "kpath": "c74-da-nang", "name": "다낭", "tag": "해변 휴양과 가성비 4박 5일", "dur": "4박 5일"}, {"id": "bangkok", "klook": 4, "kpath": "c4-bangkok", "name": "방콕", "tag": "사원과 야시장, 에너지 가득한 도시", "dur": "4박 5일"}, {"id": "taipei", "klook": 19, "kpath": "c19-taipei", "name": "타이베이", "tag": "야시장 미식과 도심 산책", "dur": "3박 4일"}];
@@ -1133,6 +1166,13 @@
     var isBot = BOT_RE.test(navigator.userAgent || '');
     var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
     var city = CITIES[0];
+    function shuffle(a) {
+      for (var i = a.length - 1; i > 0; i--) {
+        var j = Math.floor(Math.random() * (i + 1));
+        var t = a[i]; a[i] = a[j]; a[j] = t;
+      }
+      return a;
+    }
     function klookCityUrl(c) { return 'https://www.klook.com/' + KLOOK_PREFIX + '/destination/' + c.kpath + '/?aid=148742'; }
     function paintCity() {
       var chips = document.querySelectorAll('#cityChips .chip');
@@ -1152,36 +1192,179 @@
       for (var i = 0; i < CITIES.length; i++) if (CITIES[i].id === id) city = CITIES[i];
       paintCity();
       var slot = document.querySelector('[data-wf-kind="klook-tours"]');
-      if (slot && slot.getAttribute('data-loaded') === '1' && window.v11) window.v11.loadTours(city.klook);
-      else if (slot) slot.setAttribute('data-city', city.klook);
+      if (!slot) return;
+      if (slot.getAttribute('data-loaded') === '1' && window.v11 && typeof window.v11.loadTours === 'function') window.v11.loadTours(city.klook);
+      else slot.setAttribute('data-city', city.klook);
     }
-    document.getElementById('cityChips').addEventListener('click', function (ev) {
+    var chipsBox = document.getElementById('cityChips');
+    if (chipsBox) chipsBox.addEventListener('click', function (ev) {
       var b = ev.target.closest ? ev.target.closest('.chip') : null;
       if (!b) return;
       setCity(b.getAttribute('data-city'));
     });
-    /* 기본 도시: 봇·모션 최소화 사용자는 제주(0), 일반 사용자는 12개 도시 중 무작위.
-       상단 히어로 슬라이드의 도시(같은 도시면)와 직전에 고른 도시는 피한다. */
+    /* 일반 사용자: 도시 칩 12개 순서를 Fisher-Yates 로 셔플하고 기본 도시를 무작위로 고른다.
+       직전 도시(sessionStorage modu_pick_last)·히어로 시작 도시·제주('제주 고정' 방지)는 피한다.
+       봇·모션 최소화 사용자는 초기 HTML 정적 순서(제주 0)를 그대로 유지한다. */
     if (!isBot && !reduce) {
+      if (chipsBox) {
+        var chipList = [].slice.call(chipsBox.querySelectorAll('.chip'));
+        var prevChipOrder = '';
+        try { prevChipOrder = sessionStorage.getItem('modu_chip_order') || ''; } catch (e) {}
+        var cSig = '';
+        for (var cr = 0; cr < 6; cr++) {
+          shuffle(chipList);
+          cSig = chipList.map(function (el) { return el.getAttribute('data-city') || ''; }).join(',');
+          if (cSig !== prevChipOrder) break;
+        }
+        try { sessionStorage.setItem('modu_chip_order', cSig); } catch (e) {}
+        for (var ci = 0; ci < chipList.length; ci++) chipsBox.appendChild(chipList[ci]);
+      }
       var heroId = window.__moduHsId || '';
       var lastCity = null;
       try { lastCity = sessionStorage.getItem('modu_pick_last'); } catch (e) {}
-      var startC = Math.floor(Math.random() * CITIES.length);
+      var pool = [];
       for (var k = 0; k < CITIES.length; k++) {
-        var cand = CITIES[(startC + k) % CITIES.length];
-        if (CITIES.length > 1 && cand.id === heroId) continue;
-        if (CITIES.length > 2 && cand.id === lastCity) continue;
-        city = cand; break;
+        var cand = CITIES[k];
+        if (cand.id === 'jeju') continue;
+        if (cand.id === heroId) continue;
+        if (cand.id === lastCity) continue;
+        pool.push(cand);
       }
+      if (!pool.length) {
+        for (var k2 = 1; k2 < CITIES.length; k2++) pool.push(CITIES[k2]);
+      }
+      city = pool[Math.floor(Math.random() * pool.length)];
       try { sessionStorage.setItem('modu_pick_last', city.id); } catch (e) {}
     }
     paintCity();
     var slot0 = document.querySelector('[data-wf-kind="klook-tours"]');
-    if (slot0) slot0.setAttribute('data-city', city.klook);
+    if (slot0) {
+      slot0.setAttribute('data-city', city.klook);
+      if (window.v11 && typeof window.v11.loadTours === 'function') window.v11.loadTours(city.klook);
+    }
+  })();
+  </script>
+  <script data-modu-shuffle="1">
+  (function () {
+    'use strict';
+    var PHOTO_PREFIX = "photos/";
+    var CITY_PHOTOS = {"jeju": ["jeju-1-640w.jpg", "jeju-2-640w.jpg", "jeju-3-640w.jpg", "jeju-alt-1-640w.jpg", "jeju-alt-2-640w.jpg"], "busan": ["busan-1-640w.jpg", "busan-2-640w.jpg", "busan-3-640w.jpg", "busan-4-640w.jpg"], "gangneung": ["gangneung-1-640w.jpg", "gangneung-2-640w.jpg", "gangneung-3-640w.jpg"], "gyeongju": ["gyeongju-1-640w.jpg", "gyeongju-2-640w.jpg", "gyeongju-3-640w.jpg", "gyeongju-4-640w.jpg"], "yeosu": ["yeosu-1-640w.jpg", "yeosu-2-640w.jpg", "yeosu-3-640w.jpg", "yeosu-4-640w.jpg"], "tokyo": ["tokyo-1-640w.jpg", "tokyo-2-640w.jpg", "tokyo-3-640w.jpg", "tokyo-5-640w.jpg"], "osaka": ["osaka-1-640w.jpg", "osaka-2-640w.jpg", "osaka-3-640w.jpg"], "fukuoka": ["fukuoka-1-640w.jpg", "fukuoka-2-640w.jpg", "fukuoka-3-640w.jpg", "fukuoka-4-640w.jpg"], "sapporo": ["sapporo-1-640w.jpg", "sapporo-2-640w.jpg", "sapporo-3-640w.jpg", "sapporo-4-640w.jpg"], "danang": ["danang-1-640w.jpg", "danang-2-640w.jpg", "danang-3-640w.jpg", "danang-5-640w.jpg"], "bangkok": ["bangkok-1-640w.jpg", "bangkok-2-640w.jpg", "bangkok-3-640w.jpg"], "taipei": ["taipei-1-640w.jpg", "taipei-2-640w.jpg", "taipei-3-640w.jpg", "taipei-4-640w.jpg"]};
+    var GUIDES_POOL = [{"slug": "korea-esim", "h1": "한국 도착 3분, 데이터 연결 끝내기", "desc": "방한 외국인과 게스트를 맞는 내국인을 위한 한국 eSIM·유심 정리."}, {"slug": "incheon-to-seoul", "h1": "인천공항에서 서울까지, 1분이면 결정됩니다", "desc": "인천공항에서 서울까지 이동 수단을 소요시간·요금·짐 편의로 비교합니다."}, {"slug": "japan-esim", "h1": "도쿄·오사카, 데이터와 교통을 한 번에", "desc": "도쿄·오사카 여행 전 데이터와 교통을 한 번에 정리."}, {"slug": "visit-japan-web", "h1": "일본 입국 수속, 비짓재팬웹에서 미리 끝냅니다", "desc": "비짓재팬웹 계정 만들기부터 여권 등록, 입국·귀국 예정, 입국심사·세관신고 통합 QR까지 순서대로 정리했습니다."}, {"slug": "travel-insurance-checklist", "h1": "여행자보험은 보험료가 아니라 특약으로 갈립니다", "desc": "여행자보험은 보험료가 아니라 특약으로 갈립니다."}, {"slug": "japan-tax-free", "h1": "2026년 11월부터 일본 면세는 공항에서 돌려받습니다", "desc": "2026년 11월 1일부터 일본 면세는 매장 즉시 면제에서 출국 시 환급으로 바뀌었습니다."}, {"slug": "seoul-airport-limousine", "h1": "새벽에 도착했다면 무엇이 아직 남아 있나", "desc": "인천공항 도착 시각과 목적지로 이동 수단을 고르는 가이드."}, {"slug": "japan-ic-card", "h1": "스이카, 폰에 넣을까 카드로 살까", "desc": "2026년 12월 기준 스이카·파스모·이코카 선택 기준."}, {"slug": "tokyo-subway-pass", "h1": "도쿄 지하철, 패스로 얼마나 이득일까", "desc": "Tokyo Subway Ticket 24·48·72시간 가격(1,000·1,500·2,000엔)과 도쿄 메트로 IC 운임 178~324엔을 기준으로, 스이카로 그냥 타는 것과 얼마나 차이 나는지 계산합니다."}, {"slug": "osaka-usj-express", "h1": "USJ, 입장권과 익스프레스는 다릅니다", "desc": "유니버설 스튜디오 재팬 입장권(1데이 스튜디오 패스 8,400엔~)과 유니버설 익스프레스 패스(4 6,800엔~, 7 14,100엔~)의 차이, 슈퍼 닌텐도 월드 입장 확약·정리권·추첨권 규칙, 예약 시기와 예산 계"}, {"slug": "jeju-rental-car", "h1": "제주 렌터카, ‘완전자차’의 진짜 범위", "desc": "2026년 9월 16일 시행된 제주특별자치도 자동차 대여약관 규칙 기준."}, {"slug": "thailand-tdac", "h1": "태국 입국, TDAC 하나만 기억하면 됩니다", "desc": "2026년 12월 기준 태국 입국 정리."}, {"slug": "vietnam-entry", "h1": "다낭 입국, 45일이면 비자가 없습니다", "desc": "2026년 12월 기준 베트남 입국 정리."}, {"slug": "tokyo-osaka-hotel-area", "h1": "도쿄·오사카 숙소, 어느 지역에 잡을까", "desc": "도쿄 5개 지역(신주쿠·시부야·도쿄역·우에노·이케부쿠로)과 오사카 4개 지역(난바·우메다·신오사카·덴노지)의 1박 호텔 시세, 공항 접근, 여행 동선을 한 표로 비교했습니다."}, {"slug": "esim-comparison", "h1": "일본·동남아 eSIM, 3사 중 뭘 살까", "desc": "일본·태국·베트남 여행용 eSIM을 Airalo·Saily·Yesim 3사로 비교했습니다."}, {"slug": "bangkok-danang-airport-transfer", "h1": "방콕·다낭 공항, 어떻게 들어갈까", "desc": "방콕 수완나품·돈무앙 공항과 다낭 공항에서 시내·호이안까지 가는 방법을 비교합니다."}, {"slug": "tokyo-airport-transfer", "h1": "도쿄 공항에서 시내까지, 무엇을 탈까", "desc": "나리타공항(NRT)과 하네다공항(HND)에서 도쿄 시내로 가는 방법을 비교합니다."}, {"slug": "osaka-kansai-airport-transfer", "h1": "간사이공항에서 난바·우메다·교토까지, 무엇을 탈까", "desc": "간사이국제공항(KIX)에서 난바·우메다·신오사카·교토로 가는 방법을 비교합니다."}, {"slug": "jeju-3days-itinerary", "h1": "제주 2박 3일, 하루에 한 권역만", "desc": "제주도 2박 3일 여행 일정을 하루 1권역 원칙으로 정리했습니다."}, {"slug": "fukuoka-sapporo-hotel-area", "h1": "후쿠오카·삿포로 숙소, 어느 동네에 잡을까", "desc": "후쿠오카 4개 지역(하카타역·텐진·나카스·기온/캐널시티)과 삿포로 4개 지역(삿포로역·오도리·스스키노·나카지마공원)의 1박 호텔 시세, 공항 접근, 겨울 여행 팁을 비교했습니다."}];
+    var BOT_RE = /bot|crawl|spider|slurp|yeti|bingpreview|google-extended|gptbot|oai-searchbot|chatgpt-user|claude|anthropic|perplexity|ccbot|facebookexternalhit|twitterbot|linkedinbot|applebot|discordbot|telegrambot|whatsapp|embedly/i;
+    if (BOT_RE.test(navigator.userAgent || '')) return;
+    if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    function shuffle(a) {
+      for (var i = a.length - 1; i > 0; i--) {
+        var j = Math.floor(Math.random() * (i + 1));
+        var t = a[i]; a[i] = a[j]; a[j] = t;
+      }
+      return a;
+    }
+    function shuffleChildren(parent) {
+      if (!parent) return;
+      var kids = [].slice.call(parent.children);
+      if (kids.length < 2) return;
+      shuffle(kids);
+      for (var i = 0; i < kids.length; i++) parent.appendChild(kids[i]);
+    }
+    /* 직전 새로고침과 같은 순서가 나오지 않게 섞는다(sessionStorage storeKey). */
+    function shuffleAvoid(list, keyFn, storeKey) {
+      var prev = '';
+      try { prev = sessionStorage.getItem(storeKey) || ''; } catch (e) {}
+      var sig = '';
+      for (var tr = 0; tr < 6; tr++) {
+        shuffle(list);
+        sig = list.map(keyFn).join('|');
+        if (sig !== prev) break;
+      }
+      try { sessionStorage.setItem(storeKey, sig); } catch (e) {}
+      return list;
+    }
+    function shuffleChildrenAvoid(parent, keyFn, storeKey) {
+      if (!parent) return;
+      var kids = [].slice.call(parent.children);
+      if (kids.length < 2) return;
+      shuffleAvoid(kids, keyFn, storeKey);
+      for (var i = 0; i < kids.length; i++) parent.appendChild(kids[i]);
+    }
+    function byHref(el) { return el.getAttribute('href') || ''; }
+    function byId(el) { return el.id || ''; }
+    function byCity(el) { return el.getAttribute('data-city-link') || ''; }
+    function byWidget(el) { var s = el.querySelector('.w-slot'); return (s && s.id) || el.id || ''; }
+    /* 1) 트렌드 칩('지금 많이 찾는:') — 라벨은 그대로, 링크만 셔플 */
+    var trends = [].slice.call(document.querySelectorAll('.v11-trend'));
+    for (var t = 0; t < trends.length; t++) {
+      var tl = [].slice.call(trends[t].querySelectorAll('a'));
+      if (tl.length < 2) continue;
+      shuffleAvoid(tl, byHref, 'modu_trend_order');
+      for (var t2 = 0; t2 < tl.length; t2++) trends[t].appendChild(tl[t2]);
+    }
+    /* 2) 공식 검색 위젯 3카드(항공권·eSIM·호텔) 순서 */
+    shuffleChildrenAvoid(document.querySelector('#search .tools-grid'), byWidget, 'modu_widget_order');
+    /* 3) 도시별 가이드 12카드 순서 + 카드 사진을 그 도시의 실제 사진 중 무작위로 */
+    var cityGrid = document.getElementById('cityGrid');
+    if (cityGrid) {
+      var cards = [].slice.call(cityGrid.querySelectorAll('.city-card'));
+      shuffleAvoid(cards, byCity, 'modu_city_order');
+      for (var ci = 0; ci < cards.length; ci++) {
+        var card = cards[ci];
+        var img = card.querySelector('img');
+        if (img) {
+          if (ci < 4) img.removeAttribute('loading'); else img.setAttribute('loading', 'lazy');
+          var cid = card.getAttribute('data-city-link') || '';
+          var pool = CITY_PHOTOS[cid] || [];
+          if (pool.length) img.setAttribute('src', PHOTO_PREFIX + pool[Math.floor(Math.random() * pool.length)]);
+        }
+        cityGrid.appendChild(card);
+      }
+    }
+    /* 4) 인기 가이드: 실제 존재하는 가이드 풀에서 무작위 3개 */
+    var gx = document.querySelector('#guides .gx-grid');
+    if (gx && GUIDES_POOL.length >= 3) {
+      var prev = '';
+      try { prev = sessionStorage.getItem('modu_gx_last') || ''; } catch (e) {}
+      var picks = [], sig = '';
+      for (var tr = 0; tr < 8; tr++) {
+        var idx = [];
+        for (var gi = 0; gi < GUIDES_POOL.length; gi++) idx.push(gi);
+        shuffle(idx);
+        picks = idx.slice(0, 3);
+        sig = picks.slice().sort(function (a, b) { return a - b; }).join(',');
+        if (sig !== prev) break;
+      }
+      gx.innerHTML = '';
+      for (var pk = 0; pk < picks.length; pk++) {
+        var g = GUIDES_POOL[picks[pk]];
+        var ga = document.createElement('a');
+        ga.className = 'link-card';
+        ga.setAttribute('href', 'guides/' + g.slug + '/');
+        var gb = document.createElement('b'); gb.textContent = g.h1;
+        var gs = document.createElement('span'); gs.textContent = g.desc;
+        var gi2 = document.createElement('i'); gi2.textContent = '→';
+        ga.appendChild(gb); ga.appendChild(gs); ga.appendChild(gi2);
+        gx.appendChild(ga);
+      }
+      try { sessionStorage.setItem('modu_gx_last', sig); } catch (e) {}
+    }
+    /* 5) 도구 & 가이드 카드 순서 */
+    shuffleChildrenAvoid(document.querySelector('#tools .link-grid'), byHref, 'modu_tool_order');
+    /* 6) 메인 5개 섹션(#tours #search #cities #guides #tools) 순서 — #faq 앞에 재배치, 배경 교차 유지 */
+    var main = document.getElementById('main');
+    var faq = document.getElementById('faq');
+    var ids = ['tours', 'search', 'cities', 'guides', 'tools'];
+    var secs = [];
+    for (var si = 0; si < ids.length; si++) { var el = document.getElementById(ids[si]); if (el) secs.push(el); }
+    if (main && faq && secs.length === ids.length) {
+      shuffleAvoid(secs, byId, 'modu_sec_order');
+      for (var sk = 0; sk < secs.length; sk++) {
+        secs[sk].classList.toggle('sec-soft', sk % 2 === 1);
+        main.insertBefore(secs[sk], faq);
+      }
+    }
   })();
   </script>
 
 <script data-modu-langstore="1">(function(){try{document.addEventListener("click",function(e){var a=e.target&&e.target.closest?e.target.closest(".lang a"):null;if(!a)return;var c="";var h=(a.getAttribute("hreflang")||"").toLowerCase();if(h)c=h.split("-")[0];if(["ko","en","ja","zh","th"].indexOf(c)>=0&&window.localStorage)window.localStorage.setItem("modu_lang",c);},true);}catch(err){}})();</script>
-  <script src="v11.js" defer></script>
+  <script src="v11.js?v=14" defer></script>
 </body>
 </html>
