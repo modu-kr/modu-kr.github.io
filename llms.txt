@@ -10,9 +10,9 @@
 - 1인 예상 경비: 제주 47만 원 / 부산 31만 원 / 강릉·속초 23.6만 원 / 도쿄 122만 원 / 오사카·교토 106.5만 원 / 다낭 102.5만 원 / 방콕 106만 원 / 경주 26만 원 / 여수 42.1만 원 / 후쿠오카 68.5만 원 / 삿포로 117만 원 / 타이베이 73.5만 원
 - 공식 파트너 위젯(홈): Klook 도시별 실시간 투어·티켓 상품 카드(12개 도시 선택), Klook 통합 검색(투어·철도패스·eSIM·교통), Aviasales 항공권 검색, Airalo eSIM 검색, Trip.com 호텔 검색(5개 언어 전환)
 - 무료 도구: 경비 시뮬레이터(항목별), 공항↔시내 비교, 교통패스 본전 계산기, 준비물 6종 체크리스트
-- 롱테일 가이드 16종: 한국 eSIM, 인천공항→서울, 일본 eSIM, 비짓재팬웹, 일본 면세(리펀드), 여행자보험, 공항 심야버스·리무진, 일본 교통카드, 도쿄 서브웨이 티켓, 오사카 USJ, 제주 렌터카 자차, 태국 TDAC, 베트남 입국, 도쿄·오사카 숙소 지역·호텔 가격대, 일본·동남아 eSIM 3사 비교(Airalo·Saily·Yesim), 방콕·다낭 공항 픽업·이동 비교
-- 다국어 가이드 39편: 한국 eSIM·인천공항→서울·비짓재팬웹·일본 면세·오사카 USJ·도쿄 서브웨이 티켓 + 도쿄·오사카 숙소 지역·일본·동남아 eSIM 3사 비교·방콕·다낭 공항 픽업·이동을 English/日本語/中文/ไทย로 각각
-- 언어: 한국어 / English / 日本語 / 中文(간체) / ไทย (언어별 정적 페이지 96개, 언어당 24개)
+- 롱테일 가이드 20종: 한국 eSIM, 인천공항→서울, 일본 eSIM, 비짓재팬웹, 일본 면세(리펀드), 여행자보험, 공항 심야버스·리무진, 일본 교통카드, 도쿄 서브웨이 티켓, 오사카 USJ, 제주 렌터카 자차, 태국 TDAC, 베트남 입국, 도쿄·오사카 숙소 지역·호텔 가격대, 일본·동남아 eSIM 3사 비교(Airalo·Saily·Yesim), 방콕·다낭 공항 픽업·이동 비교, 도쿄 공항→시내 이동 비교, 간사이공항→난바·우메다·교토 이동 비교, 제주 2박 3일 코스, 후쿠오카·삿포로 숙소 지역
+- 다국어 가이드 59편: 한국 eSIM·인천공항→서울·비짓재팬웹·일본 면세·오사카 USJ·도쿄 서브웨이 티켓 + 도쿄·오사카 숙소 지역·일본·동남아 eSIM 3사 비교·방콕·다낭 공항 픽업·이동·도쿄 공항 이동·간사이공항 이동·제주 2박3일·후쿠오카·삿포로 숙소 지역을 English/日本語/中文/ไทย로 각각
+- 언어: 한국어 / English / 日本語 / 中文(간체) / ไทย (언어별 정적 페이지 112개, 언어당 28개)
 - 사진: 기존 7개 도시는 Wikimedia Commons(CC0·PD·CC BY·CC BY-SA), 신규 5개 도시는 이미지 생성 AI (실존 인물·타사 로고 없음)
 
 ## 페이지
@@ -31,7 +31,7 @@
 - [일본 면세·리펀드 가이드](https://modu-kr.github.io/guides/japan-tax-free/): 2026-11-01 시행 출국 환급 방식, 세전 5,000엔 기준, 90일 반출, 세관 그린·레드 판정, 환급 계산기
 - [해외여행자보험 체크리스트](https://modu-kr.github.io/guides/travel-insurance-checklist/): 해외 의료비·실손 관계, 휴대품 1개당 20만 원 한도, 항공기 지연 2·4시간 기준, 청구 서류
 - [인천공항 심야버스·리무진 비교](https://modu-kr.github.io/guides/seoul-airport-limousine/): N6000·N6002·N6701·N6703 요금과 터미널별 시각, AREX 첫차·막차, 정액 택시 구간 요금
-- [가이드·도구 전체](https://modu-kr.github.io/guides/): 16개 가이드와 계산기 2개를 카테고리별로 정리한 허브
+- [가이드·도구 전체](https://modu-kr.github.io/guides/): 20개 가이드와 계산기 2개를 카테고리별로 정리한 허브
 - [일본 교통카드(스이카·파스모·이코카)](https://modu-kr.github.io/guides/japan-ic-card/): 애플월렛 모바일 vs Welcome Suica·TOURIST PASMO 실물, 보증금·유효기간·환불 차이 (2026-12 기준)
 - [도쿄 서브웨이 티켓 24·48·72시간](https://modu-kr.github.io/guides/tokyo-subway-pass/): 1,000·1,500·2,000엔, IC 178~324엔과 본전 계산기, QR 발권
 - [오사카 USJ 입장권·익스프레스 패스](https://modu-kr.github.io/guides/osaka-usj-express/): 스튜디오 패스 8,400엔~, 익스프레스 4 6,800엔~, 닌텐도월드 확약·정리권 규칙
@@ -41,6 +41,10 @@
 - [도쿄·오사카 숙소 지역 추천](https://modu-kr.github.io/guides/tokyo-osaka-hotel-area/): 도쿄 5개·오사카 4개 지역 1박 시세, 공항 접근, 동선, Trip.com 호텔 검색
 - [일본·동남아 eSIM 3사 비교](https://modu-kr.github.io/guides/esim-comparison/): Airalo·Saily·Yesim 일본·태국·베트남 요금·통신망·무제한 조건
 - [방콕·다낭 공항 픽업·이동 비교](https://modu-kr.github.io/guides/bangkok-danang-airport-transfer/): 수완나품·돈무앙·다낭 공항 철도·버스·택시·그랩·사전 픽업 요금과 시간
+- [도쿄 공항→시내 이동 비교](https://modu-kr.github.io/guides/tokyo-airport-transfer/): 나리타 N'EX·스카이라이너·리무진버스·TYO-NRT, 하네다 게이큐·모노레일·택시 요금과 시간, 막차·심야 대안, 사전 예약 픽업 4종 (2026-12-19 기준)
+- [간사이공항→난바·우메다·교토 이동 비교](https://modu-kr.github.io/guides/osaka-kansai-airport-transfer/): 난카이 공항급행 970엔·라피트 1,410엔~·JR 하루카 할인권 1,900·2,700엔·리무진버스·MK 정액, 종별 막차와 택시 요금
+- [제주 2박 3일 코스](https://modu-kr.github.io/guides/jeju-3days-itinerary/): 하루 1권역 일정표(제주시→서부→남부), 4대 권역 숙소·1박 시세, 렌터카·버스 1,150원·리무진 600번, 예약 순서
+- [후쿠오카·삿포로 숙소 지역](https://modu-kr.github.io/guides/fukuoka-sapporo-hotel-area/): 하카타역·텐진·나카스·기온, 삿포로역·오도리·스스키노·나카지마공원 8개 지역 1박 시세, 공항 접근, 숙박세, 겨울 이동 팁
 
 ## 도시별 개별 가이드 (독립 페이지)
 - [제주 2박3일](https://modu-kr.github.io/jeju/): 힐링 · 자연 · 드라이브 · 1인 45~75만 원 · 렌터카 또는 광역버스
@@ -152,6 +156,23 @@
 - [ที่พักโตเกียว·โอซาก้า แนะนำย่านและช่วงราคาโรงแรม (ธันวาคม 2026)](https://modu-kr.github.io/th/guides/tokyo-osaka-hotel-area/): เทียบ 5 ย่านโตเกียวและ 4 ย่านโอซาก้า ทั้งราคาต่อคืน การเดินทางจากสนามบิน และเส้นทางเที่ยว พร้อมลิงก์ Trip.com
 - [เทียบ eSIM ญี่ปุ่น·เอเชียตะวันออกเฉียงใต้ 3 เจ้า — Airalo·Saily·Yesim (ธันวาคม 2026)](https://modu-kr.github.io/th/guides/esim-comparison/): เทียบราคา eSIM ญี่ปุ่น ไทย เวียดนาม เครือข่าย ฮอตสปอต ระยะเปิดใช้งาน และการเติมเงิน
 - [เทียบการเดินทางจากสนามบินกรุงเทพฯ·ดานัง — สุวรรณภูมิ·ดอนเมือง·ดานัง (ธันวาคม 2026)](https://modu-kr.github.io/th/guides/bangkok-danang-airport-transfer/): เทียบรถไฟฟ้า รถเมล์ แท็กซี่ Grab และรถรับส่งล่วงหน้าจากสนามบินสุวรรณภูมิ ดอนเมือง ดานัง
+- [Tokyo Airport Transfer Guide — Narita N'EX, Skyliner, Limousine Bus, Haneda Keikyu &amp; Monorail Fares (Dec 2026)](https://modu-kr.github.io/en/guides/tokyo-airport-transfer/): Narita (NRT) and Haneda (HND) to central Tokyo compared: Skyliner, N'EX, Airport Limousine Bus, TYO-NRT, Keikyu, Tokyo Monorail, taxi, last trains and booked pickups (Klook, Welcome Pickups, Kiwitaxi).
+- [Kansai Airport to Namba, Umeda &amp; Kyoto — Rapi:t, Airport Express, Haruka, Limousine Bus Fares (Dec 2026)](https://modu-kr.github.io/en/guides/osaka-kansai-airport-transfer/): KIX to Namba, Umeda, Shin-Osaka and Kyoto compared: Nankai Airport Express ¥970, Rapi:t from ¥1,410, JR Haruka visitor discount ¥1,900/¥2,700, limousine bus, MK flat fare, last trains and taxis.
+- [Jeju Island 3-Day Itinerary (2 Nights) — Route, Hotel Areas, Rental Car &amp; Bus Fares (Dec 2026)](https://modu-kr.github.io/en/guides/jeju-3days-itinerary/): One district a day: Jeju City, West (Aewol, Hallim, Hyeopjae), South (Jungmun, Seogwipo) and East (Hamdeok, Seongsan, Udo); hotel areas and prices, rental car and 1,150 KRW bus fares, airport limousine 600.
+- [Fukuoka &amp; Sapporo Hotel Areas — Hakata, Tenjin, Sapporo Station, Odori, Susukino Nightly Prices and Airport Access (Dec 2026)](https://modu-kr.github.io/en/guides/fukuoka-sapporo-hotel-area/): Eight hotel areas across two cities compared: nightly prices, airport subway (¥260) and JR Rapid (¥1,230) access, accommodation taxes, winter tips, Trip.com hotel search.
+- [東京 空港→市内アクセス比較 — 成田 N'EX・スカイライナー・リムジンバス・羽田 京急・モノレールの料金と時間（2026年12月）](https://modu-kr.github.io/ja/guides/tokyo-airport-transfer/): 成田(NRT)・羽田(HND)から東京市内へ。スカイライナー・N'EX・リムジンバス・TYO-NRT・京急・東京モノレール・タクシーの料金と所要時間、終電と深夜の代替手段、事前予約送迎（Klook・Welcome Pickups・Kiwitaxi）。
+- [関西空港→難波・梅田・京都アクセス比較 — 南海ラピート・空港急行・はるか・リムジンバスの料金と時間（2026年12月）](https://modu-kr.github.io/ja/guides/osaka-kansai-airport-transfer/): 関西国際空港(KIX)から難波・梅田・新大阪・京都へ。南海空港急行970円、ラピート1,410円〜、JRはるか割引きっぷ1,900・2,700円、リムジンバス、MK定額、終電、タクシーを比較。
+- [済州島 2泊3日モデルコース — 日程・宿泊エリア・レンタカー・バス・ツアー比較（2026年12月）](https://modu-kr.github.io/ja/guides/jeju-3days-itinerary/): 1日1エリアの原則で済州市→西部→南部（中文・西帰浦）。4エリアの宿泊相場、レンタカー・バス1,150ウォン・リムジン600番、予約の順番。
+- [福岡・札幌 宿泊エリアおすすめ — 博多・天神・札幌駅・大通・すすきの 1泊相場と空港アクセス（2026年12月）](https://modu-kr.github.io/ja/guides/fukuoka-sapporo-hotel-area/): 福岡4エリア・札幌4エリアの1泊相場、空港アクセス（地下鉄260円・JR快速1,230円）、宿泊税、冬の移動のコツ、Trip.comホテル検索。
+- [东京机场到市区交通对比 — 成田 N'EX·Skyliner·利木津巴士·羽田京急·单轨电车票价与时间（2026年12月）](https://modu-kr.github.io/zh/guides/tokyo-airport-transfer/): 成田(NRT)·羽田(HND)到东京市区：Skyliner、N'EX、利木津巴士、TYO-NRT、京急、东京单轨电车、出租车票价与用时，末班车、深夜替代方案与预约接送（Klook·Welcome Pickups·Kiwitaxi）。
+- [关西机场到难波·梅田·京都交通对比 — 南海 Rapi:t·机场急行·Haruka·利木津巴士票价与时间（2026年12月）](https://modu-kr.github.io/zh/guides/osaka-kansai-airport-transfer/): 关西国际机场(KIX)到难波、梅田、新大阪、京都：南海机场急行970日元、Rapi:t 1,410日元起、JR Haruka 优惠票1,900·2,700日元、利木津巴士、MK 固定价、末班车与出租车。
+- [济州岛3天2晚旅游行程 — 路线·住宿区域·租车·公交·门票对比（2026年12月）](https://modu-kr.github.io/zh/guides/jeju-3days-itinerary/): 一天一区域：济州市→西部→南部（中文·西归浦）。四大区域住宿价位、租车·公交1,150韩元·机场巴士600路、预订顺序。
+- [福冈·札幌住宿区域推荐 — 博多·天神·札幌站·大通·薄野每晚价位与机场交通（2026年12月）](https://modu-kr.github.io/zh/guides/fukuoka-sapporo-hotel-area/): 福冈4区·札幌4区每晚价位、机场交通（地铁260日元·JR 快速1,230日元）、住宿税、冬季出行要点与 Trip.com 酒店搜索。
+- [เทียบการเดินทางจากสนามบินโตเกียวเข้าเมือง — Narita N'EX·Skyliner·รถบัส Limousine·Keikyu·Monorail ราคาและเวลา (ธันวาคม 2026)](https://modu-kr.github.io/th/guides/tokyo-airport-transfer/): สนามบินนาริตะ(NRT)·ฮาเนดะ(HND) เข้ากรุงโตเกียว: Skyliner, N'EX, รถบัส Limousine, TYO-NRT, Keikyu, Tokyo Monorail, แท็กซี่ ราคาและเวลา เที่ยวสุดท้าย และรถรับส่งจองล่วงหน้า (Klook·Welcome Pickups·Kiwitaxi)
+- [เทียบการเดินทางจากสนามบินคันไซไปนัมบะ·อุมเอดะ·เกียวโต — Rapi:t·รถด่วนสนามบิน·Haruka·รถบัส ราคาและเวลา (ธันวาคม 2026)](https://modu-kr.github.io/th/guides/osaka-kansai-airport-transfer/): สนามบินนานาชาติคันไซ(KIX) ไปนัมบะ อุมเอดะ ชินโอซาก้า เกียวโต: Nankai รถด่วน 970 เยน, Rapi:t 1,410 เยน~, JR Haruka ลด 1,900/2,700 เยน, รถบัส MK ราคาคงที่ เที่ยวสุดท้ายและแท็กซี่
+- [เที่ยวเกาะเชจู 3 วัน 2 คืน — แผนเที่ยว·ย่านที่พัก·รถเช่า·รถเมล์·ตั๋ว (ธันวาคม 2026)](https://modu-kr.github.io/th/guides/jeju-3days-itinerary/): วันละหนึ่งโซน: เมืองเชจู → ตะวันตก → ใต้ (จุงมุน·ซอกวิโพ) ที่พัก 4 โซน รถเช่า รถเมล์ 1,150 วอน รถบัส 600 และลำดับการจอง
+- [เที่ยวย่านพักฟุกุโอกะ·ซัปโปโร — ฮากาตะ·เท็นจิน·สถานีซัปโปโร·โอโดริ·ซูซูกิโนะ ราคาต่อคืนและทางจากสนามบิน (ธันวาคม 2026)](https://modu-kr.github.io/th/guides/fukuoka-sapporo-hotel-area/): 8 ย่านสองเมือง: ราคาต่อคืน ทางจากสนามบิน (ใต้ดิน 260 เยน·JR Rapid 1,230 เยน) ภาษีที่พัก เคล็ดลับฤดูหนาว และค้นหาโรงแรม Trip.com
+
 ## 코스별 요약
 ### 제주 (1인 약 47만 원)
 - Day 1 (도착 · 서부 해안): 제주공항 도착 → 렌터카 수령 또는 버스 탑승 → 애월 해안도로 드라이브, 바다 뷰 카페에서 여유 한 잔 → 한림읍 저녁 — 고등어구이 또는 흑돼지 → 애월·한림 숙소 체크인 후 노을 산책

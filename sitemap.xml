@@ -1,789 +1,1775 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://modu-kr.github.io/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://modu-kr.github.io/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://modu-kr.github.io/?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://modu-kr.github.io/?lang=ja"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://modu-kr.github.io/?lang=zh"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://modu-kr.github.io/?lang=th"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://modu-kr.github.io/"/>
   </url>
   <url>
     <loc>https://modu-kr.github.io/jeju/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://modu-kr.github.io/jeju/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://modu-kr.github.io/en/jeju/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://modu-kr.github.io/ja/jeju/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://modu-kr.github.io/zh/jeju/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://modu-kr.github.io/th/jeju/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://modu-kr.github.io/jeju/"/>
   </url>
   <url>
     <loc>https://modu-kr.github.io/busan/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://modu-kr.github.io/busan/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://modu-kr.github.io/en/busan/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://modu-kr.github.io/ja/busan/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://modu-kr.github.io/zh/busan/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://modu-kr.github.io/th/busan/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://modu-kr.github.io/busan/"/>
   </url>
   <url>
     <loc>https://modu-kr.github.io/gangneung/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://modu-kr.github.io/gangneung/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://modu-kr.github.io/en/gangneung/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://modu-kr.github.io/ja/gangneung/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://modu-kr.github.io/zh/gangneung/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://modu-kr.github.io/th/gangneung/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://modu-kr.github.io/gangneung/"/>
   </url>
   <url>
     <loc>https://modu-kr.github.io/tokyo/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://modu-kr.github.io/tokyo/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://modu-kr.github.io/en/tokyo/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://modu-kr.github.io/ja/tokyo/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://modu-kr.github.io/zh/tokyo/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://modu-kr.github.io/th/tokyo/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://modu-kr.github.io/tokyo/"/>
   </url>
   <url>
     <loc>https://modu-kr.github.io/osaka/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://modu-kr.github.io/osaka/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://modu-kr.github.io/en/osaka/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://modu-kr.github.io/ja/osaka/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://modu-kr.github.io/zh/osaka/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://modu-kr.github.io/th/osaka/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://modu-kr.github.io/osaka/"/>
   </url>
   <url>
     <loc>https://modu-kr.github.io/danang/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://modu-kr.github.io/danang/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://modu-kr.github.io/en/danang/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://modu-kr.github.io/ja/danang/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://modu-kr.github.io/zh/danang/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://modu-kr.github.io/th/danang/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://modu-kr.github.io/danang/"/>
   </url>
   <url>
     <loc>https://modu-kr.github.io/bangkok/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://modu-kr.github.io/bangkok/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://modu-kr.github.io/en/bangkok/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://modu-kr.github.io/ja/bangkok/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://modu-kr.github.io/zh/bangkok/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://modu-kr.github.io/th/bangkok/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://modu-kr.github.io/bangkok/"/>
   </url>
   <url>
     <loc>https://modu-kr.github.io/gyeongju/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://modu-kr.github.io/gyeongju/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://modu-kr.github.io/en/gyeongju/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://modu-kr.github.io/ja/gyeongju/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://modu-kr.github.io/zh/gyeongju/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://modu-kr.github.io/th/gyeongju/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://modu-kr.github.io/gyeongju/"/>
   </url>
   <url>
     <loc>https://modu-kr.github.io/yeosu/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://modu-kr.github.io/yeosu/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://modu-kr.github.io/en/yeosu/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://modu-kr.github.io/ja/yeosu/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://modu-kr.github.io/zh/yeosu/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://modu-kr.github.io/th/yeosu/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://modu-kr.github.io/yeosu/"/>
   </url>
   <url>
     <loc>https://modu-kr.github.io/fukuoka/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://modu-kr.github.io/fukuoka/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://modu-kr.github.io/en/fukuoka/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://modu-kr.github.io/ja/fukuoka/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://modu-kr.github.io/zh/fukuoka/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://modu-kr.github.io/th/fukuoka/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://modu-kr.github.io/fukuoka/"/>
   </url>
   <url>
     <loc>https://modu-kr.github.io/sapporo/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://modu-kr.github.io/sapporo/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://modu-kr.github.io/en/sapporo/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://modu-kr.github.io/ja/sapporo/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://modu-kr.github.io/zh/sapporo/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://modu-kr.github.io/th/sapporo/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://modu-kr.github.io/sapporo/"/>
   </url>
   <url>
     <loc>https://modu-kr.github.io/taipei/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://modu-kr.github.io/en/jeju/</loc>
-    <lastmod>2026-12-17</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://modu-kr.github.io/en/busan/</loc>
-    <lastmod>2026-12-17</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://modu-kr.github.io/en/gangneung/</loc>
-    <lastmod>2026-12-17</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://modu-kr.github.io/en/tokyo/</loc>
-    <lastmod>2026-12-17</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://modu-kr.github.io/en/osaka/</loc>
-    <lastmod>2026-12-17</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://modu-kr.github.io/en/danang/</loc>
-    <lastmod>2026-12-17</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://modu-kr.github.io/en/bangkok/</loc>
-    <lastmod>2026-12-17</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://modu-kr.github.io/en/gyeongju/</loc>
-    <lastmod>2026-12-17</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://modu-kr.github.io/en/yeosu/</loc>
-    <lastmod>2026-12-17</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://modu-kr.github.io/en/fukuoka/</loc>
-    <lastmod>2026-12-17</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://modu-kr.github.io/en/sapporo/</loc>
-    <lastmod>2026-12-17</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://modu-kr.github.io/en/taipei/</loc>
-    <lastmod>2026-12-17</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://modu-kr.github.io/ja/jeju/</loc>
-    <lastmod>2026-12-17</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://modu-kr.github.io/ja/busan/</loc>
-    <lastmod>2026-12-17</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://modu-kr.github.io/ja/gangneung/</loc>
-    <lastmod>2026-12-17</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://modu-kr.github.io/ja/tokyo/</loc>
-    <lastmod>2026-12-17</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://modu-kr.github.io/ja/osaka/</loc>
-    <lastmod>2026-12-17</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://modu-kr.github.io/ja/danang/</loc>
-    <lastmod>2026-12-17</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://modu-kr.github.io/ja/bangkok/</loc>
-    <lastmod>2026-12-17</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://modu-kr.github.io/ja/gyeongju/</loc>
-    <lastmod>2026-12-17</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://modu-kr.github.io/ja/yeosu/</loc>
-    <lastmod>2026-12-17</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://modu-kr.github.io/ja/fukuoka/</loc>
-    <lastmod>2026-12-17</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://modu-kr.github.io/ja/sapporo/</loc>
-    <lastmod>2026-12-17</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://modu-kr.github.io/ja/taipei/</loc>
-    <lastmod>2026-12-17</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://modu-kr.github.io/zh/jeju/</loc>
-    <lastmod>2026-12-17</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://modu-kr.github.io/zh/busan/</loc>
-    <lastmod>2026-12-17</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://modu-kr.github.io/zh/gangneung/</loc>
-    <lastmod>2026-12-17</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://modu-kr.github.io/zh/tokyo/</loc>
-    <lastmod>2026-12-17</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://modu-kr.github.io/zh/osaka/</loc>
-    <lastmod>2026-12-17</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://modu-kr.github.io/zh/danang/</loc>
-    <lastmod>2026-12-17</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://modu-kr.github.io/zh/bangkok/</loc>
-    <lastmod>2026-12-17</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://modu-kr.github.io/zh/gyeongju/</loc>
-    <lastmod>2026-12-17</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://modu-kr.github.io/zh/yeosu/</loc>
-    <lastmod>2026-12-17</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://modu-kr.github.io/zh/fukuoka/</loc>
-    <lastmod>2026-12-17</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://modu-kr.github.io/zh/sapporo/</loc>
-    <lastmod>2026-12-17</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://modu-kr.github.io/zh/taipei/</loc>
-    <lastmod>2026-12-17</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://modu-kr.github.io/th/jeju/</loc>
-    <lastmod>2026-12-17</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://modu-kr.github.io/th/busan/</loc>
-    <lastmod>2026-12-17</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://modu-kr.github.io/th/gangneung/</loc>
-    <lastmod>2026-12-17</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://modu-kr.github.io/th/tokyo/</loc>
-    <lastmod>2026-12-17</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://modu-kr.github.io/th/osaka/</loc>
-    <lastmod>2026-12-17</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://modu-kr.github.io/th/danang/</loc>
-    <lastmod>2026-12-17</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://modu-kr.github.io/th/bangkok/</loc>
-    <lastmod>2026-12-17</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://modu-kr.github.io/th/gyeongju/</loc>
-    <lastmod>2026-12-17</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://modu-kr.github.io/th/yeosu/</loc>
-    <lastmod>2026-12-17</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://modu-kr.github.io/th/fukuoka/</loc>
-    <lastmod>2026-12-17</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://modu-kr.github.io/th/sapporo/</loc>
-    <lastmod>2026-12-17</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://modu-kr.github.io/th/taipei/</loc>
-    <lastmod>2026-12-17</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://modu-kr.github.io/taipei/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://modu-kr.github.io/en/taipei/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://modu-kr.github.io/ja/taipei/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://modu-kr.github.io/zh/taipei/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://modu-kr.github.io/th/taipei/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://modu-kr.github.io/taipei/"/>
   </url>
   <url>
     <loc>https://modu-kr.github.io/tools/budget/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://modu-kr.github.io/tools/budget/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://modu-kr.github.io/tools/budget/"/>
   </url>
   <url>
     <loc>https://modu-kr.github.io/tools/pass-calculator/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://modu-kr.github.io/tools/pass-calculator/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://modu-kr.github.io/tools/pass-calculator/"/>
   </url>
   <url>
     <loc>https://modu-kr.github.io/guides/korea-esim/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://modu-kr.github.io/guides/korea-esim/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://modu-kr.github.io/en/guides/korea-esim/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://modu-kr.github.io/ja/guides/korea-esim/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://modu-kr.github.io/zh/guides/korea-esim/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://modu-kr.github.io/th/guides/korea-esim/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://modu-kr.github.io/guides/korea-esim/"/>
   </url>
   <url>
     <loc>https://modu-kr.github.io/guides/incheon-to-seoul/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://modu-kr.github.io/guides/incheon-to-seoul/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://modu-kr.github.io/en/guides/incheon-to-seoul/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://modu-kr.github.io/ja/guides/incheon-to-seoul/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://modu-kr.github.io/zh/guides/incheon-to-seoul/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://modu-kr.github.io/th/guides/incheon-to-seoul/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://modu-kr.github.io/guides/incheon-to-seoul/"/>
   </url>
   <url>
     <loc>https://modu-kr.github.io/guides/japan-esim/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://modu-kr.github.io/guides/japan-esim/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://modu-kr.github.io/guides/japan-esim/"/>
   </url>
   <url>
     <loc>https://modu-kr.github.io/guides/visit-japan-web/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://modu-kr.github.io/guides/visit-japan-web/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://modu-kr.github.io/en/guides/visit-japan-web/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://modu-kr.github.io/ja/guides/visit-japan-web/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://modu-kr.github.io/zh/guides/visit-japan-web/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://modu-kr.github.io/th/guides/visit-japan-web/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://modu-kr.github.io/guides/visit-japan-web/"/>
   </url>
   <url>
     <loc>https://modu-kr.github.io/guides/travel-insurance-checklist/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://modu-kr.github.io/guides/travel-insurance-checklist/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://modu-kr.github.io/guides/travel-insurance-checklist/"/>
   </url>
   <url>
     <loc>https://modu-kr.github.io/guides/japan-tax-free/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://modu-kr.github.io/guides/japan-tax-free/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://modu-kr.github.io/en/guides/japan-tax-free/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://modu-kr.github.io/ja/guides/japan-tax-free/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://modu-kr.github.io/zh/guides/japan-tax-free/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://modu-kr.github.io/th/guides/japan-tax-free/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://modu-kr.github.io/guides/japan-tax-free/"/>
   </url>
   <url>
     <loc>https://modu-kr.github.io/guides/seoul-airport-limousine/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://modu-kr.github.io/guides/seoul-airport-limousine/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://modu-kr.github.io/guides/seoul-airport-limousine/"/>
   </url>
   <url>
     <loc>https://modu-kr.github.io/guides/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://modu-kr.github.io/guides/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://modu-kr.github.io/guides/"/>
   </url>
   <url>
     <loc>https://modu-kr.github.io/guides/japan-ic-card/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://modu-kr.github.io/guides/japan-ic-card/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://modu-kr.github.io/guides/japan-ic-card/"/>
   </url>
   <url>
     <loc>https://modu-kr.github.io/guides/tokyo-subway-pass/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://modu-kr.github.io/guides/tokyo-subway-pass/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://modu-kr.github.io/en/guides/tokyo-subway-pass/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://modu-kr.github.io/ja/guides/tokyo-subway-pass/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://modu-kr.github.io/zh/guides/tokyo-subway-pass/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://modu-kr.github.io/th/guides/tokyo-subway-pass/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://modu-kr.github.io/guides/tokyo-subway-pass/"/>
   </url>
   <url>
     <loc>https://modu-kr.github.io/guides/osaka-usj-express/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://modu-kr.github.io/guides/osaka-usj-express/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://modu-kr.github.io/en/guides/osaka-usj-express/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://modu-kr.github.io/ja/guides/osaka-usj-express/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://modu-kr.github.io/zh/guides/osaka-usj-express/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://modu-kr.github.io/th/guides/osaka-usj-express/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://modu-kr.github.io/guides/osaka-usj-express/"/>
   </url>
   <url>
     <loc>https://modu-kr.github.io/guides/jeju-rental-car/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://modu-kr.github.io/guides/jeju-rental-car/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://modu-kr.github.io/guides/jeju-rental-car/"/>
   </url>
   <url>
     <loc>https://modu-kr.github.io/guides/thailand-tdac/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://modu-kr.github.io/guides/thailand-tdac/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://modu-kr.github.io/guides/thailand-tdac/"/>
   </url>
   <url>
     <loc>https://modu-kr.github.io/guides/vietnam-entry/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://modu-kr.github.io/en/guides/korea-esim/</loc>
-    <lastmod>2026-12-17</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://modu-kr.github.io/en/guides/incheon-to-seoul/</loc>
-    <lastmod>2026-12-17</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://modu-kr.github.io/en/guides/visit-japan-web/</loc>
-    <lastmod>2026-12-17</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://modu-kr.github.io/en/guides/japan-tax-free/</loc>
-    <lastmod>2026-12-17</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://modu-kr.github.io/ja/guides/korea-esim/</loc>
-    <lastmod>2026-12-17</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://modu-kr.github.io/ja/guides/incheon-to-seoul/</loc>
-    <lastmod>2026-12-17</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://modu-kr.github.io/ja/guides/visit-japan-web/</loc>
-    <lastmod>2026-12-17</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://modu-kr.github.io/ja/guides/japan-tax-free/</loc>
-    <lastmod>2026-12-17</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://modu-kr.github.io/zh/guides/korea-esim/</loc>
-    <lastmod>2026-12-17</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://modu-kr.github.io/zh/guides/incheon-to-seoul/</loc>
-    <lastmod>2026-12-17</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://modu-kr.github.io/zh/guides/visit-japan-web/</loc>
-    <lastmod>2026-12-17</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://modu-kr.github.io/zh/guides/japan-tax-free/</loc>
-    <lastmod>2026-12-17</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://modu-kr.github.io/th/guides/korea-esim/</loc>
-    <lastmod>2026-12-17</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://modu-kr.github.io/th/guides/incheon-to-seoul/</loc>
-    <lastmod>2026-12-17</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://modu-kr.github.io/th/guides/visit-japan-web/</loc>
-    <lastmod>2026-12-17</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://modu-kr.github.io/th/guides/japan-tax-free/</loc>
-    <lastmod>2026-12-17</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://modu-kr.github.io/en/guides/osaka-usj-express/</loc>
-    <lastmod>2026-12-18</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://modu-kr.github.io/en/guides/tokyo-subway-pass/</loc>
-    <lastmod>2026-12-18</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://modu-kr.github.io/ja/guides/osaka-usj-express/</loc>
-    <lastmod>2026-12-18</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://modu-kr.github.io/ja/guides/tokyo-subway-pass/</loc>
-    <lastmod>2026-12-18</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://modu-kr.github.io/zh/guides/osaka-usj-express/</loc>
-    <lastmod>2026-12-18</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://modu-kr.github.io/zh/guides/tokyo-subway-pass/</loc>
-    <lastmod>2026-12-18</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://modu-kr.github.io/th/guides/osaka-usj-express/</loc>
-    <lastmod>2026-12-18</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://modu-kr.github.io/th/guides/tokyo-subway-pass/</loc>
-    <lastmod>2026-12-18</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://modu-kr.github.io/guides/vietnam-entry/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://modu-kr.github.io/guides/vietnam-entry/"/>
   </url>
   <url>
     <loc>https://modu-kr.github.io/about/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
-  </url>
-  <url>
-    <loc>https://modu-kr.github.io/en/about/</loc>
-    <lastmod>2026-12-17</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  <url>
-    <loc>https://modu-kr.github.io/ja/about/</loc>
-    <lastmod>2026-12-17</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  <url>
-    <loc>https://modu-kr.github.io/zh/about/</loc>
-    <lastmod>2026-12-17</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  <url>
-    <loc>https://modu-kr.github.io/th/about/</loc>
-    <lastmod>2026-12-17</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.2</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://modu-kr.github.io/about/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://modu-kr.github.io/en/about/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://modu-kr.github.io/ja/about/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://modu-kr.github.io/zh/about/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://modu-kr.github.io/th/about/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://modu-kr.github.io/about/"/>
   </url>
   <url>
     <loc>https://modu-kr.github.io/privacy/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
-  </url>
-  <url>
-    <loc>https://modu-kr.github.io/en/privacy/</loc>
-    <lastmod>2026-12-17</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  <url>
-    <loc>https://modu-kr.github.io/ja/privacy/</loc>
-    <lastmod>2026-12-17</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  <url>
-    <loc>https://modu-kr.github.io/zh/privacy/</loc>
-    <lastmod>2026-12-17</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  <url>
-    <loc>https://modu-kr.github.io/th/privacy/</loc>
-    <lastmod>2026-12-17</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.2</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://modu-kr.github.io/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://modu-kr.github.io/en/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://modu-kr.github.io/ja/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://modu-kr.github.io/zh/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://modu-kr.github.io/th/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://modu-kr.github.io/privacy/"/>
   </url>
   <url>
     <loc>https://modu-kr.github.io/disclosure/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
-  </url>
-  <url>
-    <loc>https://modu-kr.github.io/en/disclosure/</loc>
-    <lastmod>2026-12-17</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  <url>
-    <loc>https://modu-kr.github.io/ja/disclosure/</loc>
-    <lastmod>2026-12-17</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  <url>
-    <loc>https://modu-kr.github.io/zh/disclosure/</loc>
-    <lastmod>2026-12-17</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  <url>
-    <loc>https://modu-kr.github.io/th/disclosure/</loc>
-    <lastmod>2026-12-17</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.2</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://modu-kr.github.io/disclosure/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://modu-kr.github.io/en/disclosure/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://modu-kr.github.io/ja/disclosure/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://modu-kr.github.io/zh/disclosure/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://modu-kr.github.io/th/disclosure/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://modu-kr.github.io/disclosure/"/>
   </url>
   <url>
     <loc>https://modu-kr.github.io/guides/tokyo-osaka-hotel-area/</loc>
     <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://modu-kr.github.io/guides/tokyo-osaka-hotel-area/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://modu-kr.github.io/en/guides/tokyo-osaka-hotel-area/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://modu-kr.github.io/ja/guides/tokyo-osaka-hotel-area/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://modu-kr.github.io/zh/guides/tokyo-osaka-hotel-area/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://modu-kr.github.io/th/guides/tokyo-osaka-hotel-area/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://modu-kr.github.io/guides/tokyo-osaka-hotel-area/"/>
   </url>
   <url>
     <loc>https://modu-kr.github.io/guides/esim-comparison/</loc>
     <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://modu-kr.github.io/guides/esim-comparison/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://modu-kr.github.io/en/guides/esim-comparison/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://modu-kr.github.io/ja/guides/esim-comparison/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://modu-kr.github.io/zh/guides/esim-comparison/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://modu-kr.github.io/th/guides/esim-comparison/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://modu-kr.github.io/guides/esim-comparison/"/>
   </url>
   <url>
     <loc>https://modu-kr.github.io/guides/bangkok-danang-airport-transfer/</loc>
     <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://modu-kr.github.io/guides/bangkok-danang-airport-transfer/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://modu-kr.github.io/en/guides/bangkok-danang-airport-transfer/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://modu-kr.github.io/ja/guides/bangkok-danang-airport-transfer/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://modu-kr.github.io/zh/guides/bangkok-danang-airport-transfer/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://modu-kr.github.io/th/guides/bangkok-danang-airport-transfer/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://modu-kr.github.io/guides/bangkok-danang-airport-transfer/"/>
   </url>
   <url>
-    <loc>https://modu-kr.github.io/en/guides/tokyo-osaka-hotel-area/</loc>
+    <loc>https://modu-kr.github.io/guides/fukuoka-sapporo-hotel-area/</loc>
+    <lastmod>2026-12-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://modu-kr.github.io/guides/fukuoka-sapporo-hotel-area/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://modu-kr.github.io/en/guides/fukuoka-sapporo-hotel-area/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://modu-kr.github.io/ja/guides/fukuoka-sapporo-hotel-area/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://modu-kr.github.io/zh/guides/fukuoka-sapporo-hotel-area/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://modu-kr.github.io/th/guides/fukuoka-sapporo-hotel-area/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://modu-kr.github.io/guides/fukuoka-sapporo-hotel-area/"/>
+  </url>
+  <url>
+    <loc>https://modu-kr.github.io/guides/jeju-3days-itinerary/</loc>
+    <lastmod>2026-12-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://modu-kr.github.io/guides/jeju-3days-itinerary/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://modu-kr.github.io/en/guides/jeju-3days-itinerary/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://modu-kr.github.io/ja/guides/jeju-3days-itinerary/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://modu-kr.github.io/zh/guides/jeju-3days-itinerary/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://modu-kr.github.io/th/guides/jeju-3days-itinerary/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://modu-kr.github.io/guides/jeju-3days-itinerary/"/>
+  </url>
+  <url>
+    <loc>https://modu-kr.github.io/guides/osaka-kansai-airport-transfer/</loc>
+    <lastmod>2026-12-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://modu-kr.github.io/guides/osaka-kansai-airport-transfer/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://modu-kr.github.io/en/guides/osaka-kansai-airport-transfer/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://modu-kr.github.io/ja/guides/osaka-kansai-airport-transfer/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://modu-kr.github.io/zh/guides/osaka-kansai-airport-transfer/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://modu-kr.github.io/th/guides/osaka-kansai-airport-transfer/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://modu-kr.github.io/guides/osaka-kansai-airport-transfer/"/>
+  </url>
+  <url>
+    <loc>https://modu-kr.github.io/guides/tokyo-airport-transfer/</loc>
+    <lastmod>2026-12-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://modu-kr.github.io/guides/tokyo-airport-transfer/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://modu-kr.github.io/en/guides/tokyo-airport-transfer/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://modu-kr.github.io/ja/guides/tokyo-airport-transfer/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://modu-kr.github.io/zh/guides/tokyo-airport-transfer/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://modu-kr.github.io/th/guides/tokyo-airport-transfer/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://modu-kr.github.io/guides/tokyo-airport-transfer/"/>
+  </url>
+  <url>
+    <loc>https://modu-kr.github.io/en/about/</loc>
     <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://modu-kr.github.io/about/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://modu-kr.github.io/en/about/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://modu-kr.github.io/ja/about/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://modu-kr.github.io/zh/about/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://modu-kr.github.io/th/about/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://modu-kr.github.io/about/"/>
   </url>
   <url>
-    <loc>https://modu-kr.github.io/en/guides/esim-comparison/</loc>
+    <loc>https://modu-kr.github.io/en/bangkok/</loc>
     <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://modu-kr.github.io/bangkok/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://modu-kr.github.io/en/bangkok/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://modu-kr.github.io/ja/bangkok/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://modu-kr.github.io/zh/bangkok/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://modu-kr.github.io/th/bangkok/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://modu-kr.github.io/bangkok/"/>
+  </url>
+  <url>
+    <loc>https://modu-kr.github.io/en/busan/</loc>
+    <lastmod>2026-12-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://modu-kr.github.io/busan/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://modu-kr.github.io/en/busan/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://modu-kr.github.io/ja/busan/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://modu-kr.github.io/zh/busan/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://modu-kr.github.io/th/busan/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://modu-kr.github.io/busan/"/>
+  </url>
+  <url>
+    <loc>https://modu-kr.github.io/en/danang/</loc>
+    <lastmod>2026-12-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://modu-kr.github.io/danang/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://modu-kr.github.io/en/danang/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://modu-kr.github.io/ja/danang/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://modu-kr.github.io/zh/danang/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://modu-kr.github.io/th/danang/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://modu-kr.github.io/danang/"/>
+  </url>
+  <url>
+    <loc>https://modu-kr.github.io/en/disclosure/</loc>
+    <lastmod>2026-12-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://modu-kr.github.io/disclosure/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://modu-kr.github.io/en/disclosure/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://modu-kr.github.io/ja/disclosure/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://modu-kr.github.io/zh/disclosure/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://modu-kr.github.io/th/disclosure/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://modu-kr.github.io/disclosure/"/>
+  </url>
+  <url>
+    <loc>https://modu-kr.github.io/en/fukuoka/</loc>
+    <lastmod>2026-12-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://modu-kr.github.io/fukuoka/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://modu-kr.github.io/en/fukuoka/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://modu-kr.github.io/ja/fukuoka/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://modu-kr.github.io/zh/fukuoka/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://modu-kr.github.io/th/fukuoka/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://modu-kr.github.io/fukuoka/"/>
+  </url>
+  <url>
+    <loc>https://modu-kr.github.io/en/gangneung/</loc>
+    <lastmod>2026-12-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://modu-kr.github.io/gangneung/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://modu-kr.github.io/en/gangneung/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://modu-kr.github.io/ja/gangneung/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://modu-kr.github.io/zh/gangneung/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://modu-kr.github.io/th/gangneung/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://modu-kr.github.io/gangneung/"/>
   </url>
   <url>
     <loc>https://modu-kr.github.io/en/guides/bangkok-danang-airport-transfer/</loc>
     <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://modu-kr.github.io/guides/bangkok-danang-airport-transfer/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://modu-kr.github.io/en/guides/bangkok-danang-airport-transfer/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://modu-kr.github.io/ja/guides/bangkok-danang-airport-transfer/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://modu-kr.github.io/zh/guides/bangkok-danang-airport-transfer/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://modu-kr.github.io/th/guides/bangkok-danang-airport-transfer/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://modu-kr.github.io/guides/bangkok-danang-airport-transfer/"/>
   </url>
   <url>
-    <loc>https://modu-kr.github.io/ja/guides/tokyo-osaka-hotel-area/</loc>
+    <loc>https://modu-kr.github.io/en/guides/esim-comparison/</loc>
     <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://modu-kr.github.io/guides/esim-comparison/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://modu-kr.github.io/en/guides/esim-comparison/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://modu-kr.github.io/ja/guides/esim-comparison/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://modu-kr.github.io/zh/guides/esim-comparison/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://modu-kr.github.io/th/guides/esim-comparison/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://modu-kr.github.io/guides/esim-comparison/"/>
   </url>
   <url>
-    <loc>https://modu-kr.github.io/ja/guides/esim-comparison/</loc>
+    <loc>https://modu-kr.github.io/en/guides/fukuoka-sapporo-hotel-area/</loc>
     <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://modu-kr.github.io/guides/fukuoka-sapporo-hotel-area/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://modu-kr.github.io/en/guides/fukuoka-sapporo-hotel-area/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://modu-kr.github.io/ja/guides/fukuoka-sapporo-hotel-area/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://modu-kr.github.io/zh/guides/fukuoka-sapporo-hotel-area/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://modu-kr.github.io/th/guides/fukuoka-sapporo-hotel-area/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://modu-kr.github.io/guides/fukuoka-sapporo-hotel-area/"/>
+  </url>
+  <url>
+    <loc>https://modu-kr.github.io/en/guides/incheon-to-seoul/</loc>
+    <lastmod>2026-12-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://modu-kr.github.io/guides/incheon-to-seoul/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://modu-kr.github.io/en/guides/incheon-to-seoul/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://modu-kr.github.io/ja/guides/incheon-to-seoul/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://modu-kr.github.io/zh/guides/incheon-to-seoul/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://modu-kr.github.io/th/guides/incheon-to-seoul/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://modu-kr.github.io/guides/incheon-to-seoul/"/>
+  </url>
+  <url>
+    <loc>https://modu-kr.github.io/en/guides/japan-tax-free/</loc>
+    <lastmod>2026-12-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://modu-kr.github.io/guides/japan-tax-free/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://modu-kr.github.io/en/guides/japan-tax-free/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://modu-kr.github.io/ja/guides/japan-tax-free/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://modu-kr.github.io/zh/guides/japan-tax-free/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://modu-kr.github.io/th/guides/japan-tax-free/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://modu-kr.github.io/guides/japan-tax-free/"/>
+  </url>
+  <url>
+    <loc>https://modu-kr.github.io/en/guides/jeju-3days-itinerary/</loc>
+    <lastmod>2026-12-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://modu-kr.github.io/guides/jeju-3days-itinerary/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://modu-kr.github.io/en/guides/jeju-3days-itinerary/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://modu-kr.github.io/ja/guides/jeju-3days-itinerary/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://modu-kr.github.io/zh/guides/jeju-3days-itinerary/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://modu-kr.github.io/th/guides/jeju-3days-itinerary/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://modu-kr.github.io/guides/jeju-3days-itinerary/"/>
+  </url>
+  <url>
+    <loc>https://modu-kr.github.io/en/guides/korea-esim/</loc>
+    <lastmod>2026-12-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://modu-kr.github.io/guides/korea-esim/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://modu-kr.github.io/en/guides/korea-esim/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://modu-kr.github.io/ja/guides/korea-esim/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://modu-kr.github.io/zh/guides/korea-esim/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://modu-kr.github.io/th/guides/korea-esim/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://modu-kr.github.io/guides/korea-esim/"/>
+  </url>
+  <url>
+    <loc>https://modu-kr.github.io/en/guides/osaka-kansai-airport-transfer/</loc>
+    <lastmod>2026-12-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://modu-kr.github.io/guides/osaka-kansai-airport-transfer/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://modu-kr.github.io/en/guides/osaka-kansai-airport-transfer/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://modu-kr.github.io/ja/guides/osaka-kansai-airport-transfer/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://modu-kr.github.io/zh/guides/osaka-kansai-airport-transfer/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://modu-kr.github.io/th/guides/osaka-kansai-airport-transfer/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://modu-kr.github.io/guides/osaka-kansai-airport-transfer/"/>
+  </url>
+  <url>
+    <loc>https://modu-kr.github.io/en/guides/osaka-usj-express/</loc>
+    <lastmod>2026-12-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://modu-kr.github.io/guides/osaka-usj-express/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://modu-kr.github.io/en/guides/osaka-usj-express/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://modu-kr.github.io/ja/guides/osaka-usj-express/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://modu-kr.github.io/zh/guides/osaka-usj-express/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://modu-kr.github.io/th/guides/osaka-usj-express/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://modu-kr.github.io/guides/osaka-usj-express/"/>
+  </url>
+  <url>
+    <loc>https://modu-kr.github.io/en/guides/tokyo-airport-transfer/</loc>
+    <lastmod>2026-12-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://modu-kr.github.io/guides/tokyo-airport-transfer/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://modu-kr.github.io/en/guides/tokyo-airport-transfer/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://modu-kr.github.io/ja/guides/tokyo-airport-transfer/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://modu-kr.github.io/zh/guides/tokyo-airport-transfer/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://modu-kr.github.io/th/guides/tokyo-airport-transfer/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://modu-kr.github.io/guides/tokyo-airport-transfer/"/>
+  </url>
+  <url>
+    <loc>https://modu-kr.github.io/en/guides/tokyo-osaka-hotel-area/</loc>
+    <lastmod>2026-12-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://modu-kr.github.io/guides/tokyo-osaka-hotel-area/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://modu-kr.github.io/en/guides/tokyo-osaka-hotel-area/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://modu-kr.github.io/ja/guides/tokyo-osaka-hotel-area/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://modu-kr.github.io/zh/guides/tokyo-osaka-hotel-area/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://modu-kr.github.io/th/guides/tokyo-osaka-hotel-area/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://modu-kr.github.io/guides/tokyo-osaka-hotel-area/"/>
+  </url>
+  <url>
+    <loc>https://modu-kr.github.io/en/guides/tokyo-subway-pass/</loc>
+    <lastmod>2026-12-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://modu-kr.github.io/guides/tokyo-subway-pass/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://modu-kr.github.io/en/guides/tokyo-subway-pass/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://modu-kr.github.io/ja/guides/tokyo-subway-pass/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://modu-kr.github.io/zh/guides/tokyo-subway-pass/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://modu-kr.github.io/th/guides/tokyo-subway-pass/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://modu-kr.github.io/guides/tokyo-subway-pass/"/>
+  </url>
+  <url>
+    <loc>https://modu-kr.github.io/en/guides/visit-japan-web/</loc>
+    <lastmod>2026-12-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://modu-kr.github.io/guides/visit-japan-web/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://modu-kr.github.io/en/guides/visit-japan-web/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://modu-kr.github.io/ja/guides/visit-japan-web/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://modu-kr.github.io/zh/guides/visit-japan-web/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://modu-kr.github.io/th/guides/visit-japan-web/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://modu-kr.github.io/guides/visit-japan-web/"/>
+  </url>
+  <url>
+    <loc>https://modu-kr.github.io/en/gyeongju/</loc>
+    <lastmod>2026-12-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://modu-kr.github.io/gyeongju/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://modu-kr.github.io/en/gyeongju/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://modu-kr.github.io/ja/gyeongju/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://modu-kr.github.io/zh/gyeongju/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://modu-kr.github.io/th/gyeongju/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://modu-kr.github.io/gyeongju/"/>
+  </url>
+  <url>
+    <loc>https://modu-kr.github.io/en/jeju/</loc>
+    <lastmod>2026-12-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://modu-kr.github.io/jeju/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://modu-kr.github.io/en/jeju/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://modu-kr.github.io/ja/jeju/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://modu-kr.github.io/zh/jeju/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://modu-kr.github.io/th/jeju/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://modu-kr.github.io/jeju/"/>
+  </url>
+  <url>
+    <loc>https://modu-kr.github.io/en/osaka/</loc>
+    <lastmod>2026-12-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://modu-kr.github.io/osaka/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://modu-kr.github.io/en/osaka/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://modu-kr.github.io/ja/osaka/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://modu-kr.github.io/zh/osaka/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://modu-kr.github.io/th/osaka/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://modu-kr.github.io/osaka/"/>
+  </url>
+  <url>
+    <loc>https://modu-kr.github.io/en/privacy/</loc>
+    <lastmod>2026-12-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://modu-kr.github.io/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://modu-kr.github.io/en/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://modu-kr.github.io/ja/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://modu-kr.github.io/zh/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://modu-kr.github.io/th/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://modu-kr.github.io/privacy/"/>
+  </url>
+  <url>
+    <loc>https://modu-kr.github.io/en/sapporo/</loc>
+    <lastmod>2026-12-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://modu-kr.github.io/sapporo/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://modu-kr.github.io/en/sapporo/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://modu-kr.github.io/ja/sapporo/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://modu-kr.github.io/zh/sapporo/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://modu-kr.github.io/th/sapporo/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://modu-kr.github.io/sapporo/"/>
+  </url>
+  <url>
+    <loc>https://modu-kr.github.io/en/taipei/</loc>
+    <lastmod>2026-12-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://modu-kr.github.io/taipei/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://modu-kr.github.io/en/taipei/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://modu-kr.github.io/ja/taipei/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://modu-kr.github.io/zh/taipei/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://modu-kr.github.io/th/taipei/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://modu-kr.github.io/taipei/"/>
+  </url>
+  <url>
+    <loc>https://modu-kr.github.io/en/tokyo/</loc>
+    <lastmod>2026-12-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://modu-kr.github.io/tokyo/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://modu-kr.github.io/en/tokyo/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://modu-kr.github.io/ja/tokyo/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://modu-kr.github.io/zh/tokyo/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://modu-kr.github.io/th/tokyo/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://modu-kr.github.io/tokyo/"/>
+  </url>
+  <url>
+    <loc>https://modu-kr.github.io/en/yeosu/</loc>
+    <lastmod>2026-12-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://modu-kr.github.io/yeosu/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://modu-kr.github.io/en/yeosu/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://modu-kr.github.io/ja/yeosu/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://modu-kr.github.io/zh/yeosu/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://modu-kr.github.io/th/yeosu/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://modu-kr.github.io/yeosu/"/>
+  </url>
+  <url>
+    <loc>https://modu-kr.github.io/ja/about/</loc>
+    <lastmod>2026-12-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://modu-kr.github.io/about/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://modu-kr.github.io/en/about/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://modu-kr.github.io/ja/about/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://modu-kr.github.io/zh/about/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://modu-kr.github.io/th/about/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://modu-kr.github.io/about/"/>
+  </url>
+  <url>
+    <loc>https://modu-kr.github.io/ja/bangkok/</loc>
+    <lastmod>2026-12-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://modu-kr.github.io/bangkok/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://modu-kr.github.io/en/bangkok/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://modu-kr.github.io/ja/bangkok/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://modu-kr.github.io/zh/bangkok/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://modu-kr.github.io/th/bangkok/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://modu-kr.github.io/bangkok/"/>
+  </url>
+  <url>
+    <loc>https://modu-kr.github.io/ja/busan/</loc>
+    <lastmod>2026-12-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://modu-kr.github.io/busan/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://modu-kr.github.io/en/busan/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://modu-kr.github.io/ja/busan/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://modu-kr.github.io/zh/busan/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://modu-kr.github.io/th/busan/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://modu-kr.github.io/busan/"/>
+  </url>
+  <url>
+    <loc>https://modu-kr.github.io/ja/danang/</loc>
+    <lastmod>2026-12-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://modu-kr.github.io/danang/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://modu-kr.github.io/en/danang/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://modu-kr.github.io/ja/danang/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://modu-kr.github.io/zh/danang/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://modu-kr.github.io/th/danang/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://modu-kr.github.io/danang/"/>
+  </url>
+  <url>
+    <loc>https://modu-kr.github.io/ja/disclosure/</loc>
+    <lastmod>2026-12-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://modu-kr.github.io/disclosure/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://modu-kr.github.io/en/disclosure/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://modu-kr.github.io/ja/disclosure/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://modu-kr.github.io/zh/disclosure/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://modu-kr.github.io/th/disclosure/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://modu-kr.github.io/disclosure/"/>
+  </url>
+  <url>
+    <loc>https://modu-kr.github.io/ja/fukuoka/</loc>
+    <lastmod>2026-12-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://modu-kr.github.io/fukuoka/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://modu-kr.github.io/en/fukuoka/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://modu-kr.github.io/ja/fukuoka/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://modu-kr.github.io/zh/fukuoka/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://modu-kr.github.io/th/fukuoka/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://modu-kr.github.io/fukuoka/"/>
+  </url>
+  <url>
+    <loc>https://modu-kr.github.io/ja/gangneung/</loc>
+    <lastmod>2026-12-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://modu-kr.github.io/gangneung/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://modu-kr.github.io/en/gangneung/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://modu-kr.github.io/ja/gangneung/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://modu-kr.github.io/zh/gangneung/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://modu-kr.github.io/th/gangneung/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://modu-kr.github.io/gangneung/"/>
   </url>
   <url>
     <loc>https://modu-kr.github.io/ja/guides/bangkok-danang-airport-transfer/</loc>
     <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://modu-kr.github.io/guides/bangkok-danang-airport-transfer/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://modu-kr.github.io/en/guides/bangkok-danang-airport-transfer/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://modu-kr.github.io/ja/guides/bangkok-danang-airport-transfer/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://modu-kr.github.io/zh/guides/bangkok-danang-airport-transfer/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://modu-kr.github.io/th/guides/bangkok-danang-airport-transfer/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://modu-kr.github.io/guides/bangkok-danang-airport-transfer/"/>
   </url>
   <url>
-    <loc>https://modu-kr.github.io/zh/guides/tokyo-osaka-hotel-area/</loc>
+    <loc>https://modu-kr.github.io/ja/guides/esim-comparison/</loc>
     <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://modu-kr.github.io/guides/esim-comparison/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://modu-kr.github.io/en/guides/esim-comparison/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://modu-kr.github.io/ja/guides/esim-comparison/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://modu-kr.github.io/zh/guides/esim-comparison/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://modu-kr.github.io/th/guides/esim-comparison/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://modu-kr.github.io/guides/esim-comparison/"/>
   </url>
   <url>
-    <loc>https://modu-kr.github.io/zh/guides/esim-comparison/</loc>
+    <loc>https://modu-kr.github.io/ja/guides/fukuoka-sapporo-hotel-area/</loc>
     <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://modu-kr.github.io/guides/fukuoka-sapporo-hotel-area/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://modu-kr.github.io/en/guides/fukuoka-sapporo-hotel-area/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://modu-kr.github.io/ja/guides/fukuoka-sapporo-hotel-area/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://modu-kr.github.io/zh/guides/fukuoka-sapporo-hotel-area/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://modu-kr.github.io/th/guides/fukuoka-sapporo-hotel-area/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://modu-kr.github.io/guides/fukuoka-sapporo-hotel-area/"/>
   </url>
   <url>
-    <loc>https://modu-kr.github.io/zh/guides/bangkok-danang-airport-transfer/</loc>
+    <loc>https://modu-kr.github.io/ja/guides/incheon-to-seoul/</loc>
     <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://modu-kr.github.io/guides/incheon-to-seoul/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://modu-kr.github.io/en/guides/incheon-to-seoul/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://modu-kr.github.io/ja/guides/incheon-to-seoul/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://modu-kr.github.io/zh/guides/incheon-to-seoul/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://modu-kr.github.io/th/guides/incheon-to-seoul/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://modu-kr.github.io/guides/incheon-to-seoul/"/>
   </url>
   <url>
-    <loc>https://modu-kr.github.io/th/guides/tokyo-osaka-hotel-area/</loc>
+    <loc>https://modu-kr.github.io/ja/guides/japan-tax-free/</loc>
     <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://modu-kr.github.io/guides/japan-tax-free/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://modu-kr.github.io/en/guides/japan-tax-free/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://modu-kr.github.io/ja/guides/japan-tax-free/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://modu-kr.github.io/zh/guides/japan-tax-free/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://modu-kr.github.io/th/guides/japan-tax-free/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://modu-kr.github.io/guides/japan-tax-free/"/>
   </url>
   <url>
-    <loc>https://modu-kr.github.io/th/guides/esim-comparison/</loc>
+    <loc>https://modu-kr.github.io/ja/guides/jeju-3days-itinerary/</loc>
     <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://modu-kr.github.io/guides/jeju-3days-itinerary/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://modu-kr.github.io/en/guides/jeju-3days-itinerary/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://modu-kr.github.io/ja/guides/jeju-3days-itinerary/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://modu-kr.github.io/zh/guides/jeju-3days-itinerary/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://modu-kr.github.io/th/guides/jeju-3days-itinerary/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://modu-kr.github.io/guides/jeju-3days-itinerary/"/>
+  </url>
+  <url>
+    <loc>https://modu-kr.github.io/ja/guides/korea-esim/</loc>
+    <lastmod>2026-12-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://modu-kr.github.io/guides/korea-esim/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://modu-kr.github.io/en/guides/korea-esim/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://modu-kr.github.io/ja/guides/korea-esim/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://modu-kr.github.io/zh/guides/korea-esim/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://modu-kr.github.io/th/guides/korea-esim/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://modu-kr.github.io/guides/korea-esim/"/>
+  </url>
+  <url>
+    <loc>https://modu-kr.github.io/ja/guides/osaka-kansai-airport-transfer/</loc>
+    <lastmod>2026-12-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://modu-kr.github.io/guides/osaka-kansai-airport-transfer/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://modu-kr.github.io/en/guides/osaka-kansai-airport-transfer/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://modu-kr.github.io/ja/guides/osaka-kansai-airport-transfer/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://modu-kr.github.io/zh/guides/osaka-kansai-airport-transfer/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://modu-kr.github.io/th/guides/osaka-kansai-airport-transfer/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://modu-kr.github.io/guides/osaka-kansai-airport-transfer/"/>
+  </url>
+  <url>
+    <loc>https://modu-kr.github.io/ja/guides/osaka-usj-express/</loc>
+    <lastmod>2026-12-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://modu-kr.github.io/guides/osaka-usj-express/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://modu-kr.github.io/en/guides/osaka-usj-express/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://modu-kr.github.io/ja/guides/osaka-usj-express/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://modu-kr.github.io/zh/guides/osaka-usj-express/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://modu-kr.github.io/th/guides/osaka-usj-express/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://modu-kr.github.io/guides/osaka-usj-express/"/>
+  </url>
+  <url>
+    <loc>https://modu-kr.github.io/ja/guides/tokyo-airport-transfer/</loc>
+    <lastmod>2026-12-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://modu-kr.github.io/guides/tokyo-airport-transfer/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://modu-kr.github.io/en/guides/tokyo-airport-transfer/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://modu-kr.github.io/ja/guides/tokyo-airport-transfer/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://modu-kr.github.io/zh/guides/tokyo-airport-transfer/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://modu-kr.github.io/th/guides/tokyo-airport-transfer/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://modu-kr.github.io/guides/tokyo-airport-transfer/"/>
+  </url>
+  <url>
+    <loc>https://modu-kr.github.io/ja/guides/tokyo-osaka-hotel-area/</loc>
+    <lastmod>2026-12-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://modu-kr.github.io/guides/tokyo-osaka-hotel-area/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://modu-kr.github.io/en/guides/tokyo-osaka-hotel-area/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://modu-kr.github.io/ja/guides/tokyo-osaka-hotel-area/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://modu-kr.github.io/zh/guides/tokyo-osaka-hotel-area/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://modu-kr.github.io/th/guides/tokyo-osaka-hotel-area/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://modu-kr.github.io/guides/tokyo-osaka-hotel-area/"/>
+  </url>
+  <url>
+    <loc>https://modu-kr.github.io/ja/guides/tokyo-subway-pass/</loc>
+    <lastmod>2026-12-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://modu-kr.github.io/guides/tokyo-subway-pass/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://modu-kr.github.io/en/guides/tokyo-subway-pass/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://modu-kr.github.io/ja/guides/tokyo-subway-pass/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://modu-kr.github.io/zh/guides/tokyo-subway-pass/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://modu-kr.github.io/th/guides/tokyo-subway-pass/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://modu-kr.github.io/guides/tokyo-subway-pass/"/>
+  </url>
+  <url>
+    <loc>https://modu-kr.github.io/ja/guides/visit-japan-web/</loc>
+    <lastmod>2026-12-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://modu-kr.github.io/guides/visit-japan-web/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://modu-kr.github.io/en/guides/visit-japan-web/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://modu-kr.github.io/ja/guides/visit-japan-web/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://modu-kr.github.io/zh/guides/visit-japan-web/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://modu-kr.github.io/th/guides/visit-japan-web/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://modu-kr.github.io/guides/visit-japan-web/"/>
+  </url>
+  <url>
+    <loc>https://modu-kr.github.io/ja/gyeongju/</loc>
+    <lastmod>2026-12-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://modu-kr.github.io/gyeongju/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://modu-kr.github.io/en/gyeongju/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://modu-kr.github.io/ja/gyeongju/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://modu-kr.github.io/zh/gyeongju/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://modu-kr.github.io/th/gyeongju/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://modu-kr.github.io/gyeongju/"/>
+  </url>
+  <url>
+    <loc>https://modu-kr.github.io/ja/jeju/</loc>
+    <lastmod>2026-12-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://modu-kr.github.io/jeju/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://modu-kr.github.io/en/jeju/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://modu-kr.github.io/ja/jeju/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://modu-kr.github.io/zh/jeju/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://modu-kr.github.io/th/jeju/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://modu-kr.github.io/jeju/"/>
+  </url>
+  <url>
+    <loc>https://modu-kr.github.io/ja/osaka/</loc>
+    <lastmod>2026-12-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://modu-kr.github.io/osaka/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://modu-kr.github.io/en/osaka/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://modu-kr.github.io/ja/osaka/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://modu-kr.github.io/zh/osaka/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://modu-kr.github.io/th/osaka/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://modu-kr.github.io/osaka/"/>
+  </url>
+  <url>
+    <loc>https://modu-kr.github.io/ja/privacy/</loc>
+    <lastmod>2026-12-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://modu-kr.github.io/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://modu-kr.github.io/en/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://modu-kr.github.io/ja/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://modu-kr.github.io/zh/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://modu-kr.github.io/th/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://modu-kr.github.io/privacy/"/>
+  </url>
+  <url>
+    <loc>https://modu-kr.github.io/ja/sapporo/</loc>
+    <lastmod>2026-12-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://modu-kr.github.io/sapporo/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://modu-kr.github.io/en/sapporo/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://modu-kr.github.io/ja/sapporo/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://modu-kr.github.io/zh/sapporo/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://modu-kr.github.io/th/sapporo/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://modu-kr.github.io/sapporo/"/>
+  </url>
+  <url>
+    <loc>https://modu-kr.github.io/ja/taipei/</loc>
+    <lastmod>2026-12-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://modu-kr.github.io/taipei/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://modu-kr.github.io/en/taipei/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://modu-kr.github.io/ja/taipei/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://modu-kr.github.io/zh/taipei/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://modu-kr.github.io/th/taipei/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://modu-kr.github.io/taipei/"/>
+  </url>
+  <url>
+    <loc>https://modu-kr.github.io/ja/tokyo/</loc>
+    <lastmod>2026-12-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://modu-kr.github.io/tokyo/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://modu-kr.github.io/en/tokyo/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://modu-kr.github.io/ja/tokyo/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://modu-kr.github.io/zh/tokyo/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://modu-kr.github.io/th/tokyo/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://modu-kr.github.io/tokyo/"/>
+  </url>
+  <url>
+    <loc>https://modu-kr.github.io/ja/yeosu/</loc>
+    <lastmod>2026-12-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://modu-kr.github.io/yeosu/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://modu-kr.github.io/en/yeosu/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://modu-kr.github.io/ja/yeosu/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://modu-kr.github.io/zh/yeosu/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://modu-kr.github.io/th/yeosu/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://modu-kr.github.io/yeosu/"/>
+  </url>
+  <url>
+    <loc>https://modu-kr.github.io/th/about/</loc>
+    <lastmod>2026-12-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://modu-kr.github.io/about/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://modu-kr.github.io/en/about/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://modu-kr.github.io/ja/about/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://modu-kr.github.io/zh/about/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://modu-kr.github.io/th/about/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://modu-kr.github.io/about/"/>
+  </url>
+  <url>
+    <loc>https://modu-kr.github.io/th/bangkok/</loc>
+    <lastmod>2026-12-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://modu-kr.github.io/bangkok/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://modu-kr.github.io/en/bangkok/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://modu-kr.github.io/ja/bangkok/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://modu-kr.github.io/zh/bangkok/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://modu-kr.github.io/th/bangkok/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://modu-kr.github.io/bangkok/"/>
+  </url>
+  <url>
+    <loc>https://modu-kr.github.io/th/busan/</loc>
+    <lastmod>2026-12-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://modu-kr.github.io/busan/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://modu-kr.github.io/en/busan/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://modu-kr.github.io/ja/busan/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://modu-kr.github.io/zh/busan/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://modu-kr.github.io/th/busan/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://modu-kr.github.io/busan/"/>
+  </url>
+  <url>
+    <loc>https://modu-kr.github.io/th/danang/</loc>
+    <lastmod>2026-12-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://modu-kr.github.io/danang/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://modu-kr.github.io/en/danang/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://modu-kr.github.io/ja/danang/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://modu-kr.github.io/zh/danang/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://modu-kr.github.io/th/danang/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://modu-kr.github.io/danang/"/>
+  </url>
+  <url>
+    <loc>https://modu-kr.github.io/th/disclosure/</loc>
+    <lastmod>2026-12-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://modu-kr.github.io/disclosure/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://modu-kr.github.io/en/disclosure/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://modu-kr.github.io/ja/disclosure/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://modu-kr.github.io/zh/disclosure/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://modu-kr.github.io/th/disclosure/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://modu-kr.github.io/disclosure/"/>
+  </url>
+  <url>
+    <loc>https://modu-kr.github.io/th/fukuoka/</loc>
+    <lastmod>2026-12-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://modu-kr.github.io/fukuoka/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://modu-kr.github.io/en/fukuoka/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://modu-kr.github.io/ja/fukuoka/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://modu-kr.github.io/zh/fukuoka/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://modu-kr.github.io/th/fukuoka/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://modu-kr.github.io/fukuoka/"/>
+  </url>
+  <url>
+    <loc>https://modu-kr.github.io/th/gangneung/</loc>
+    <lastmod>2026-12-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://modu-kr.github.io/gangneung/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://modu-kr.github.io/en/gangneung/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://modu-kr.github.io/ja/gangneung/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://modu-kr.github.io/zh/gangneung/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://modu-kr.github.io/th/gangneung/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://modu-kr.github.io/gangneung/"/>
   </url>
   <url>
     <loc>https://modu-kr.github.io/th/guides/bangkok-danang-airport-transfer/</loc>
     <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://modu-kr.github.io/guides/bangkok-danang-airport-transfer/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://modu-kr.github.io/en/guides/bangkok-danang-airport-transfer/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://modu-kr.github.io/ja/guides/bangkok-danang-airport-transfer/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://modu-kr.github.io/zh/guides/bangkok-danang-airport-transfer/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://modu-kr.github.io/th/guides/bangkok-danang-airport-transfer/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://modu-kr.github.io/guides/bangkok-danang-airport-transfer/"/>
+  </url>
+  <url>
+    <loc>https://modu-kr.github.io/th/guides/esim-comparison/</loc>
+    <lastmod>2026-12-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://modu-kr.github.io/guides/esim-comparison/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://modu-kr.github.io/en/guides/esim-comparison/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://modu-kr.github.io/ja/guides/esim-comparison/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://modu-kr.github.io/zh/guides/esim-comparison/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://modu-kr.github.io/th/guides/esim-comparison/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://modu-kr.github.io/guides/esim-comparison/"/>
+  </url>
+  <url>
+    <loc>https://modu-kr.github.io/th/guides/fukuoka-sapporo-hotel-area/</loc>
+    <lastmod>2026-12-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://modu-kr.github.io/guides/fukuoka-sapporo-hotel-area/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://modu-kr.github.io/en/guides/fukuoka-sapporo-hotel-area/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://modu-kr.github.io/ja/guides/fukuoka-sapporo-hotel-area/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://modu-kr.github.io/zh/guides/fukuoka-sapporo-hotel-area/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://modu-kr.github.io/th/guides/fukuoka-sapporo-hotel-area/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://modu-kr.github.io/guides/fukuoka-sapporo-hotel-area/"/>
+  </url>
+  <url>
+    <loc>https://modu-kr.github.io/th/guides/incheon-to-seoul/</loc>
+    <lastmod>2026-12-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://modu-kr.github.io/guides/incheon-to-seoul/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://modu-kr.github.io/en/guides/incheon-to-seoul/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://modu-kr.github.io/ja/guides/incheon-to-seoul/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://modu-kr.github.io/zh/guides/incheon-to-seoul/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://modu-kr.github.io/th/guides/incheon-to-seoul/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://modu-kr.github.io/guides/incheon-to-seoul/"/>
+  </url>
+  <url>
+    <loc>https://modu-kr.github.io/th/guides/japan-tax-free/</loc>
+    <lastmod>2026-12-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://modu-kr.github.io/guides/japan-tax-free/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://modu-kr.github.io/en/guides/japan-tax-free/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://modu-kr.github.io/ja/guides/japan-tax-free/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://modu-kr.github.io/zh/guides/japan-tax-free/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://modu-kr.github.io/th/guides/japan-tax-free/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://modu-kr.github.io/guides/japan-tax-free/"/>
+  </url>
+  <url>
+    <loc>https://modu-kr.github.io/th/guides/jeju-3days-itinerary/</loc>
+    <lastmod>2026-12-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://modu-kr.github.io/guides/jeju-3days-itinerary/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://modu-kr.github.io/en/guides/jeju-3days-itinerary/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://modu-kr.github.io/ja/guides/jeju-3days-itinerary/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://modu-kr.github.io/zh/guides/jeju-3days-itinerary/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://modu-kr.github.io/th/guides/jeju-3days-itinerary/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://modu-kr.github.io/guides/jeju-3days-itinerary/"/>
+  </url>
+  <url>
+    <loc>https://modu-kr.github.io/th/guides/korea-esim/</loc>
+    <lastmod>2026-12-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://modu-kr.github.io/guides/korea-esim/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://modu-kr.github.io/en/guides/korea-esim/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://modu-kr.github.io/ja/guides/korea-esim/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://modu-kr.github.io/zh/guides/korea-esim/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://modu-kr.github.io/th/guides/korea-esim/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://modu-kr.github.io/guides/korea-esim/"/>
+  </url>
+  <url>
+    <loc>https://modu-kr.github.io/th/guides/osaka-kansai-airport-transfer/</loc>
+    <lastmod>2026-12-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://modu-kr.github.io/guides/osaka-kansai-airport-transfer/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://modu-kr.github.io/en/guides/osaka-kansai-airport-transfer/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://modu-kr.github.io/ja/guides/osaka-kansai-airport-transfer/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://modu-kr.github.io/zh/guides/osaka-kansai-airport-transfer/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://modu-kr.github.io/th/guides/osaka-kansai-airport-transfer/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://modu-kr.github.io/guides/osaka-kansai-airport-transfer/"/>
+  </url>
+  <url>
+    <loc>https://modu-kr.github.io/th/guides/osaka-usj-express/</loc>
+    <lastmod>2026-12-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://modu-kr.github.io/guides/osaka-usj-express/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://modu-kr.github.io/en/guides/osaka-usj-express/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://modu-kr.github.io/ja/guides/osaka-usj-express/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://modu-kr.github.io/zh/guides/osaka-usj-express/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://modu-kr.github.io/th/guides/osaka-usj-express/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://modu-kr.github.io/guides/osaka-usj-express/"/>
+  </url>
+  <url>
+    <loc>https://modu-kr.github.io/th/guides/tokyo-airport-transfer/</loc>
+    <lastmod>2026-12-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://modu-kr.github.io/guides/tokyo-airport-transfer/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://modu-kr.github.io/en/guides/tokyo-airport-transfer/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://modu-kr.github.io/ja/guides/tokyo-airport-transfer/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://modu-kr.github.io/zh/guides/tokyo-airport-transfer/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://modu-kr.github.io/th/guides/tokyo-airport-transfer/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://modu-kr.github.io/guides/tokyo-airport-transfer/"/>
+  </url>
+  <url>
+    <loc>https://modu-kr.github.io/th/guides/tokyo-osaka-hotel-area/</loc>
+    <lastmod>2026-12-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://modu-kr.github.io/guides/tokyo-osaka-hotel-area/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://modu-kr.github.io/en/guides/tokyo-osaka-hotel-area/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://modu-kr.github.io/ja/guides/tokyo-osaka-hotel-area/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://modu-kr.github.io/zh/guides/tokyo-osaka-hotel-area/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://modu-kr.github.io/th/guides/tokyo-osaka-hotel-area/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://modu-kr.github.io/guides/tokyo-osaka-hotel-area/"/>
+  </url>
+  <url>
+    <loc>https://modu-kr.github.io/th/guides/tokyo-subway-pass/</loc>
+    <lastmod>2026-12-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://modu-kr.github.io/guides/tokyo-subway-pass/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://modu-kr.github.io/en/guides/tokyo-subway-pass/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://modu-kr.github.io/ja/guides/tokyo-subway-pass/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://modu-kr.github.io/zh/guides/tokyo-subway-pass/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://modu-kr.github.io/th/guides/tokyo-subway-pass/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://modu-kr.github.io/guides/tokyo-subway-pass/"/>
+  </url>
+  <url>
+    <loc>https://modu-kr.github.io/th/guides/visit-japan-web/</loc>
+    <lastmod>2026-12-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://modu-kr.github.io/guides/visit-japan-web/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://modu-kr.github.io/en/guides/visit-japan-web/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://modu-kr.github.io/ja/guides/visit-japan-web/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://modu-kr.github.io/zh/guides/visit-japan-web/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://modu-kr.github.io/th/guides/visit-japan-web/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://modu-kr.github.io/guides/visit-japan-web/"/>
+  </url>
+  <url>
+    <loc>https://modu-kr.github.io/th/gyeongju/</loc>
+    <lastmod>2026-12-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://modu-kr.github.io/gyeongju/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://modu-kr.github.io/en/gyeongju/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://modu-kr.github.io/ja/gyeongju/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://modu-kr.github.io/zh/gyeongju/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://modu-kr.github.io/th/gyeongju/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://modu-kr.github.io/gyeongju/"/>
+  </url>
+  <url>
+    <loc>https://modu-kr.github.io/th/jeju/</loc>
+    <lastmod>2026-12-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://modu-kr.github.io/jeju/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://modu-kr.github.io/en/jeju/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://modu-kr.github.io/ja/jeju/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://modu-kr.github.io/zh/jeju/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://modu-kr.github.io/th/jeju/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://modu-kr.github.io/jeju/"/>
+  </url>
+  <url>
+    <loc>https://modu-kr.github.io/th/osaka/</loc>
+    <lastmod>2026-12-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://modu-kr.github.io/osaka/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://modu-kr.github.io/en/osaka/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://modu-kr.github.io/ja/osaka/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://modu-kr.github.io/zh/osaka/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://modu-kr.github.io/th/osaka/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://modu-kr.github.io/osaka/"/>
+  </url>
+  <url>
+    <loc>https://modu-kr.github.io/th/privacy/</loc>
+    <lastmod>2026-12-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://modu-kr.github.io/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://modu-kr.github.io/en/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://modu-kr.github.io/ja/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://modu-kr.github.io/zh/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://modu-kr.github.io/th/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://modu-kr.github.io/privacy/"/>
+  </url>
+  <url>
+    <loc>https://modu-kr.github.io/th/sapporo/</loc>
+    <lastmod>2026-12-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://modu-kr.github.io/sapporo/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://modu-kr.github.io/en/sapporo/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://modu-kr.github.io/ja/sapporo/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://modu-kr.github.io/zh/sapporo/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://modu-kr.github.io/th/sapporo/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://modu-kr.github.io/sapporo/"/>
+  </url>
+  <url>
+    <loc>https://modu-kr.github.io/th/taipei/</loc>
+    <lastmod>2026-12-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://modu-kr.github.io/taipei/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://modu-kr.github.io/en/taipei/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://modu-kr.github.io/ja/taipei/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://modu-kr.github.io/zh/taipei/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://modu-kr.github.io/th/taipei/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://modu-kr.github.io/taipei/"/>
+  </url>
+  <url>
+    <loc>https://modu-kr.github.io/th/tokyo/</loc>
+    <lastmod>2026-12-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://modu-kr.github.io/tokyo/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://modu-kr.github.io/en/tokyo/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://modu-kr.github.io/ja/tokyo/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://modu-kr.github.io/zh/tokyo/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://modu-kr.github.io/th/tokyo/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://modu-kr.github.io/tokyo/"/>
+  </url>
+  <url>
+    <loc>https://modu-kr.github.io/th/yeosu/</loc>
+    <lastmod>2026-12-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://modu-kr.github.io/yeosu/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://modu-kr.github.io/en/yeosu/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://modu-kr.github.io/ja/yeosu/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://modu-kr.github.io/zh/yeosu/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://modu-kr.github.io/th/yeosu/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://modu-kr.github.io/yeosu/"/>
+  </url>
+  <url>
+    <loc>https://modu-kr.github.io/zh/about/</loc>
+    <lastmod>2026-12-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://modu-kr.github.io/about/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://modu-kr.github.io/en/about/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://modu-kr.github.io/ja/about/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://modu-kr.github.io/zh/about/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://modu-kr.github.io/th/about/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://modu-kr.github.io/about/"/>
+  </url>
+  <url>
+    <loc>https://modu-kr.github.io/zh/bangkok/</loc>
+    <lastmod>2026-12-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://modu-kr.github.io/bangkok/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://modu-kr.github.io/en/bangkok/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://modu-kr.github.io/ja/bangkok/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://modu-kr.github.io/zh/bangkok/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://modu-kr.github.io/th/bangkok/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://modu-kr.github.io/bangkok/"/>
+  </url>
+  <url>
+    <loc>https://modu-kr.github.io/zh/busan/</loc>
+    <lastmod>2026-12-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://modu-kr.github.io/busan/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://modu-kr.github.io/en/busan/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://modu-kr.github.io/ja/busan/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://modu-kr.github.io/zh/busan/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://modu-kr.github.io/th/busan/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://modu-kr.github.io/busan/"/>
+  </url>
+  <url>
+    <loc>https://modu-kr.github.io/zh/danang/</loc>
+    <lastmod>2026-12-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://modu-kr.github.io/danang/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://modu-kr.github.io/en/danang/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://modu-kr.github.io/ja/danang/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://modu-kr.github.io/zh/danang/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://modu-kr.github.io/th/danang/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://modu-kr.github.io/danang/"/>
+  </url>
+  <url>
+    <loc>https://modu-kr.github.io/zh/disclosure/</loc>
+    <lastmod>2026-12-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://modu-kr.github.io/disclosure/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://modu-kr.github.io/en/disclosure/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://modu-kr.github.io/ja/disclosure/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://modu-kr.github.io/zh/disclosure/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://modu-kr.github.io/th/disclosure/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://modu-kr.github.io/disclosure/"/>
+  </url>
+  <url>
+    <loc>https://modu-kr.github.io/zh/fukuoka/</loc>
+    <lastmod>2026-12-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://modu-kr.github.io/fukuoka/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://modu-kr.github.io/en/fukuoka/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://modu-kr.github.io/ja/fukuoka/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://modu-kr.github.io/zh/fukuoka/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://modu-kr.github.io/th/fukuoka/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://modu-kr.github.io/fukuoka/"/>
+  </url>
+  <url>
+    <loc>https://modu-kr.github.io/zh/gangneung/</loc>
+    <lastmod>2026-12-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://modu-kr.github.io/gangneung/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://modu-kr.github.io/en/gangneung/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://modu-kr.github.io/ja/gangneung/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://modu-kr.github.io/zh/gangneung/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://modu-kr.github.io/th/gangneung/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://modu-kr.github.io/gangneung/"/>
+  </url>
+  <url>
+    <loc>https://modu-kr.github.io/zh/guides/bangkok-danang-airport-transfer/</loc>
+    <lastmod>2026-12-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://modu-kr.github.io/guides/bangkok-danang-airport-transfer/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://modu-kr.github.io/en/guides/bangkok-danang-airport-transfer/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://modu-kr.github.io/ja/guides/bangkok-danang-airport-transfer/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://modu-kr.github.io/zh/guides/bangkok-danang-airport-transfer/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://modu-kr.github.io/th/guides/bangkok-danang-airport-transfer/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://modu-kr.github.io/guides/bangkok-danang-airport-transfer/"/>
+  </url>
+  <url>
+    <loc>https://modu-kr.github.io/zh/guides/esim-comparison/</loc>
+    <lastmod>2026-12-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://modu-kr.github.io/guides/esim-comparison/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://modu-kr.github.io/en/guides/esim-comparison/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://modu-kr.github.io/ja/guides/esim-comparison/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://modu-kr.github.io/zh/guides/esim-comparison/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://modu-kr.github.io/th/guides/esim-comparison/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://modu-kr.github.io/guides/esim-comparison/"/>
+  </url>
+  <url>
+    <loc>https://modu-kr.github.io/zh/guides/fukuoka-sapporo-hotel-area/</loc>
+    <lastmod>2026-12-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://modu-kr.github.io/guides/fukuoka-sapporo-hotel-area/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://modu-kr.github.io/en/guides/fukuoka-sapporo-hotel-area/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://modu-kr.github.io/ja/guides/fukuoka-sapporo-hotel-area/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://modu-kr.github.io/zh/guides/fukuoka-sapporo-hotel-area/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://modu-kr.github.io/th/guides/fukuoka-sapporo-hotel-area/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://modu-kr.github.io/guides/fukuoka-sapporo-hotel-area/"/>
+  </url>
+  <url>
+    <loc>https://modu-kr.github.io/zh/guides/incheon-to-seoul/</loc>
+    <lastmod>2026-12-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://modu-kr.github.io/guides/incheon-to-seoul/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://modu-kr.github.io/en/guides/incheon-to-seoul/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://modu-kr.github.io/ja/guides/incheon-to-seoul/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://modu-kr.github.io/zh/guides/incheon-to-seoul/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://modu-kr.github.io/th/guides/incheon-to-seoul/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://modu-kr.github.io/guides/incheon-to-seoul/"/>
+  </url>
+  <url>
+    <loc>https://modu-kr.github.io/zh/guides/japan-tax-free/</loc>
+    <lastmod>2026-12-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://modu-kr.github.io/guides/japan-tax-free/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://modu-kr.github.io/en/guides/japan-tax-free/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://modu-kr.github.io/ja/guides/japan-tax-free/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://modu-kr.github.io/zh/guides/japan-tax-free/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://modu-kr.github.io/th/guides/japan-tax-free/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://modu-kr.github.io/guides/japan-tax-free/"/>
+  </url>
+  <url>
+    <loc>https://modu-kr.github.io/zh/guides/jeju-3days-itinerary/</loc>
+    <lastmod>2026-12-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://modu-kr.github.io/guides/jeju-3days-itinerary/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://modu-kr.github.io/en/guides/jeju-3days-itinerary/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://modu-kr.github.io/ja/guides/jeju-3days-itinerary/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://modu-kr.github.io/zh/guides/jeju-3days-itinerary/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://modu-kr.github.io/th/guides/jeju-3days-itinerary/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://modu-kr.github.io/guides/jeju-3days-itinerary/"/>
+  </url>
+  <url>
+    <loc>https://modu-kr.github.io/zh/guides/korea-esim/</loc>
+    <lastmod>2026-12-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://modu-kr.github.io/guides/korea-esim/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://modu-kr.github.io/en/guides/korea-esim/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://modu-kr.github.io/ja/guides/korea-esim/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://modu-kr.github.io/zh/guides/korea-esim/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://modu-kr.github.io/th/guides/korea-esim/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://modu-kr.github.io/guides/korea-esim/"/>
+  </url>
+  <url>
+    <loc>https://modu-kr.github.io/zh/guides/osaka-kansai-airport-transfer/</loc>
+    <lastmod>2026-12-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://modu-kr.github.io/guides/osaka-kansai-airport-transfer/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://modu-kr.github.io/en/guides/osaka-kansai-airport-transfer/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://modu-kr.github.io/ja/guides/osaka-kansai-airport-transfer/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://modu-kr.github.io/zh/guides/osaka-kansai-airport-transfer/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://modu-kr.github.io/th/guides/osaka-kansai-airport-transfer/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://modu-kr.github.io/guides/osaka-kansai-airport-transfer/"/>
+  </url>
+  <url>
+    <loc>https://modu-kr.github.io/zh/guides/osaka-usj-express/</loc>
+    <lastmod>2026-12-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://modu-kr.github.io/guides/osaka-usj-express/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://modu-kr.github.io/en/guides/osaka-usj-express/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://modu-kr.github.io/ja/guides/osaka-usj-express/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://modu-kr.github.io/zh/guides/osaka-usj-express/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://modu-kr.github.io/th/guides/osaka-usj-express/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://modu-kr.github.io/guides/osaka-usj-express/"/>
+  </url>
+  <url>
+    <loc>https://modu-kr.github.io/zh/guides/tokyo-airport-transfer/</loc>
+    <lastmod>2026-12-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://modu-kr.github.io/guides/tokyo-airport-transfer/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://modu-kr.github.io/en/guides/tokyo-airport-transfer/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://modu-kr.github.io/ja/guides/tokyo-airport-transfer/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://modu-kr.github.io/zh/guides/tokyo-airport-transfer/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://modu-kr.github.io/th/guides/tokyo-airport-transfer/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://modu-kr.github.io/guides/tokyo-airport-transfer/"/>
+  </url>
+  <url>
+    <loc>https://modu-kr.github.io/zh/guides/tokyo-osaka-hotel-area/</loc>
+    <lastmod>2026-12-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://modu-kr.github.io/guides/tokyo-osaka-hotel-area/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://modu-kr.github.io/en/guides/tokyo-osaka-hotel-area/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://modu-kr.github.io/ja/guides/tokyo-osaka-hotel-area/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://modu-kr.github.io/zh/guides/tokyo-osaka-hotel-area/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://modu-kr.github.io/th/guides/tokyo-osaka-hotel-area/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://modu-kr.github.io/guides/tokyo-osaka-hotel-area/"/>
+  </url>
+  <url>
+    <loc>https://modu-kr.github.io/zh/guides/tokyo-subway-pass/</loc>
+    <lastmod>2026-12-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://modu-kr.github.io/guides/tokyo-subway-pass/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://modu-kr.github.io/en/guides/tokyo-subway-pass/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://modu-kr.github.io/ja/guides/tokyo-subway-pass/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://modu-kr.github.io/zh/guides/tokyo-subway-pass/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://modu-kr.github.io/th/guides/tokyo-subway-pass/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://modu-kr.github.io/guides/tokyo-subway-pass/"/>
+  </url>
+  <url>
+    <loc>https://modu-kr.github.io/zh/guides/visit-japan-web/</loc>
+    <lastmod>2026-12-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://modu-kr.github.io/guides/visit-japan-web/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://modu-kr.github.io/en/guides/visit-japan-web/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://modu-kr.github.io/ja/guides/visit-japan-web/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://modu-kr.github.io/zh/guides/visit-japan-web/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://modu-kr.github.io/th/guides/visit-japan-web/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://modu-kr.github.io/guides/visit-japan-web/"/>
+  </url>
+  <url>
+    <loc>https://modu-kr.github.io/zh/gyeongju/</loc>
+    <lastmod>2026-12-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://modu-kr.github.io/gyeongju/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://modu-kr.github.io/en/gyeongju/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://modu-kr.github.io/ja/gyeongju/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://modu-kr.github.io/zh/gyeongju/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://modu-kr.github.io/th/gyeongju/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://modu-kr.github.io/gyeongju/"/>
+  </url>
+  <url>
+    <loc>https://modu-kr.github.io/zh/jeju/</loc>
+    <lastmod>2026-12-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://modu-kr.github.io/jeju/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://modu-kr.github.io/en/jeju/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://modu-kr.github.io/ja/jeju/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://modu-kr.github.io/zh/jeju/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://modu-kr.github.io/th/jeju/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://modu-kr.github.io/jeju/"/>
+  </url>
+  <url>
+    <loc>https://modu-kr.github.io/zh/osaka/</loc>
+    <lastmod>2026-12-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://modu-kr.github.io/osaka/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://modu-kr.github.io/en/osaka/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://modu-kr.github.io/ja/osaka/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://modu-kr.github.io/zh/osaka/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://modu-kr.github.io/th/osaka/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://modu-kr.github.io/osaka/"/>
+  </url>
+  <url>
+    <loc>https://modu-kr.github.io/zh/privacy/</loc>
+    <lastmod>2026-12-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://modu-kr.github.io/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://modu-kr.github.io/en/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://modu-kr.github.io/ja/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://modu-kr.github.io/zh/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://modu-kr.github.io/th/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://modu-kr.github.io/privacy/"/>
+  </url>
+  <url>
+    <loc>https://modu-kr.github.io/zh/sapporo/</loc>
+    <lastmod>2026-12-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://modu-kr.github.io/sapporo/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://modu-kr.github.io/en/sapporo/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://modu-kr.github.io/ja/sapporo/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://modu-kr.github.io/zh/sapporo/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://modu-kr.github.io/th/sapporo/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://modu-kr.github.io/sapporo/"/>
+  </url>
+  <url>
+    <loc>https://modu-kr.github.io/zh/taipei/</loc>
+    <lastmod>2026-12-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://modu-kr.github.io/taipei/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://modu-kr.github.io/en/taipei/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://modu-kr.github.io/ja/taipei/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://modu-kr.github.io/zh/taipei/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://modu-kr.github.io/th/taipei/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://modu-kr.github.io/taipei/"/>
+  </url>
+  <url>
+    <loc>https://modu-kr.github.io/zh/tokyo/</loc>
+    <lastmod>2026-12-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://modu-kr.github.io/tokyo/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://modu-kr.github.io/en/tokyo/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://modu-kr.github.io/ja/tokyo/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://modu-kr.github.io/zh/tokyo/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://modu-kr.github.io/th/tokyo/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://modu-kr.github.io/tokyo/"/>
+  </url>
+  <url>
+    <loc>https://modu-kr.github.io/zh/yeosu/</loc>
+    <lastmod>2026-12-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://modu-kr.github.io/yeosu/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://modu-kr.github.io/en/yeosu/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://modu-kr.github.io/ja/yeosu/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://modu-kr.github.io/zh/yeosu/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://modu-kr.github.io/th/yeosu/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://modu-kr.github.io/yeosu/"/>
   </url>
 </urlset>

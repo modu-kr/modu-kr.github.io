@@ -26,6 +26,11 @@
 <link rel="alternate" hreflang="x-default" href="https://modu-kr.github.io/privacy/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="モドゥの旅">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:locale:alternate" content="ko_KR">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:locale:alternate" content="zh_CN">
+<meta property="og:locale:alternate" content="th_TH">
 <meta property="og:title" content="プライバシーポリシー | モドゥの旅">
 <meta property="og:description" content="モドゥの旅のプライバシーポリシー。収集する情報、ブラウザに保存される値、Cookieと第三者サービス（AdSense・アクセス解析なし）、保管と削除、利用者の権利を案内します。">
 <meta property="og:url" content="https://modu-kr.github.io/ja/privacy/">
@@ -144,7 +149,6 @@ h1,h2,h3{margin:0;font-weight:800;letter-spacing:-.03em;line-height:1.3}
   </div>
   <div class="wrap">
     <section class="sec"><h2>1. 収集する情報</h2><p>当サイトは<strong>会員登録・ログイン・コメント機能がなく</strong>、氏名・電話番号・住所・住民登録番号などの個人情報を直接収集しません。</p><p>計算機（費用計算機・パス元取り計算・Trip Finder）に入力した人数・金額・期間は<strong>ブラウザ内だけで計算</strong>され、サーバーへ送信・保存されません。</p></section><section class="sec"><h2>2. ブラウザに保存される値</h2><p>利便性のため、次の値だけをブラウザ（localStorage）に保存します。サーバーへは送信せず、ブラウザ設定でいつでも削除できます。</p><ul><li>選択した言語（ko・en・ja・zh・th）</li><li>コース詳細のチケットチェック状態</li><li>都市ガイドの持ち物チェック状態</li></ul></section><section class="sec"><h2>3. Cookieと第三者サービス</h2><p>当サイトは<strong>Google AdSense</strong>広告を掲載しています。GoogleとそのパートナーはCookieを使い、過去の訪問履歴に基づく広告を表示することがあります。</p><ul><li>Googleの広告Cookieについて：<a href="https://policies.google.com/technologies/ads?hl=ja" target="_blank" rel="noopener noreferrer">policies.google.com/technologies/ads</a></li><li>パーソナライズ広告の無効化：<a href="https://adssettings.google.com/" target="_blank" rel="noopener noreferrer">adssettings.google.com</a></li><li>当サイト独自のアクセス解析ツール（Googleアナリティクス等）は使用していません。</li></ul><p>アフィリエイトリンクから移動したパートナーサイト（Klook・Trip.com・Airalo・Saily・KKday・Tiqets・Yesim・Welcome Pickups・Kiwitaxi・Aviasalesなど）での情報の取り扱いには、各サイトのポリシーが適用されます。</p></section><section class="sec"><h2>4. 保管・利用・削除</h2><p>当サイトが直接保管する個人情報はありません。ブラウザに保存された値は、利用者が削除するかブラウザのキャッシュを消すと一緒に消えます。</p></section><section class="sec"><h2>5. 利用者の権利とお問い合わせ</h2><p>広告Cookieは上記3のリンクから拒否できます。個人情報の取り扱いに関するお問い合わせや開示・削除のご請求は、サイトの<a href="https://github.com/modu-kr/modu-kr.github.io/issues" target="_blank" rel="noopener noreferrer">GitHubリポジトリのIssue</a>で受け付けます。</p></section><section class="sec"><h2>6. ポリシーの変更と施行日</h2><p>このポリシーは2026年12月16日から適用します。内容を変更した場合は、このページに更新日とともに反映します。</p></section>
-    
     <section class="sec">
       <div class="callout"><p><strong>お問い合わせ・訂正</strong> — <a href="https://github.com/modu-kr/modu-kr.github.io/issues" target="_blank" rel="noopener noreferrer">github.com/modu-kr/modu-kr.github.io/issues</a></p></div>
     </section>
@@ -178,5 +182,7 @@ h1,h2,h3{margin:0;font-weight:800;letter-spacing:-.03em;line-height:1.3}
     </div>
   </div>
 </footer>
+
+<script data-modu-langstore="1">(function(){try{document.addEventListener("click",function(e){var a=e.target&&e.target.closest?e.target.closest(".lang-mini a"):null;if(!a)return;var c="";var h=(a.getAttribute("hreflang")||"").toLowerCase();if(h)c=h.split("-")[0];if(["ko","en","ja","zh","th"].indexOf(c)<0){var href=a.getAttribute("href")||"";var m=href.match(/\/(en|ja|zh|th)\//);if(m)c=m[1];else{var t=(a.textContent||"").trim();var mm={"KO":"ko","EN":"en","JA":"ja","ZH":"zh","TH":"th","한국어":"ko","日本語":"ja","中文":"zh","ไทย":"th"};if(mm[t])c=mm[t];}}if(["ko","en","ja","zh","th"].indexOf(c)>=0&&window.localStorage)window.localStorage.setItem("modu_lang",c);},true);}catch(err){}})();</script>
 </body>
 </html>
