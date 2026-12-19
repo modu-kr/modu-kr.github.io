@@ -47,6 +47,7 @@
 <link rel="preconnect" href="https://pagead2.googlesyndication.com">
 <link rel="preconnect" href="https://tpwdg.com">
 <link rel="preconnect" href="https://affiliate.klook.com">
+<link rel="preload" as="image" href="../photos/jeju-alt-1-1280w.jpg" imagesrcset="../photos/jeju-alt-1-640w.jpg 640w, ../photos/jeju-alt-1-1280w.jpg 1280w" imagesizes="100vw" fetchpriority="high">
 <!-- Google AdSense -->
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5722243248301893" crossorigin="anonymous"></script>
 <script type="application/ld+json">
@@ -416,6 +417,87 @@
   .picker-head { justify-content:space-between; }
   .home-ask-wrap { margin:0 auto 10px; }
   @media (max-width: 760px) { .gx-grid { grid-template-columns:1fr; } }
+
+  /* ---------- v11 hero slider (풀블리드 캐러셀) ---------- */
+  .hs { position:relative; background:#0b1220; overflow:hidden; }
+  .hs-track { position:relative; height:clamp(540px, 66vh, 680px); }
+  .hs-slide { position:absolute; inset:0; opacity:0; z-index:1; pointer-events:none; transition:opacity .9s ease; }
+  .hs-slide.is-active { opacity:1; z-index:2; pointer-events:auto; }
+  .hs-img { position:absolute; inset:0; width:100%; height:100%; max-width:none; object-fit:cover; object-position:center; }
+  .hs-scrim { position:absolute; inset:0; background:
+      linear-gradient(90deg, rgba(5,10,18,.93) 0%, rgba(5,10,18,.8) 28%, rgba(5,10,18,.52) 54%, rgba(5,10,18,.2) 78%, rgba(5,10,18,.08) 100%),
+      linear-gradient(180deg, rgba(5,10,18,.55) 0%, rgba(5,10,18,0) 24%, rgba(5,10,18,0) 60%, rgba(5,10,18,.82) 100%); }
+  .hs-content { position:absolute; inset:0; z-index:3; display:flex; align-items:center; }
+  .hs-content .wrap { padding-left:88px; padding-right:88px; }
+  .hs-copy { max-width:660px; opacity:0; transform:translateY(14px); transition:opacity .7s ease .12s, transform .7s ease .12s; }
+  .hs-slide.is-active .hs-copy { opacity:1; transform:none; }
+  .hs-badge { display:inline-flex; align-items:center; gap:8px; margin:0 0 16px; padding:6px 13px; border-radius:999px; background:rgba(255,255,255,.14); border:1px solid rgba(255,255,255,.3); -webkit-backdrop-filter:blur(8px); backdrop-filter:blur(8px); color:#fff; font-size:12px; font-weight:800; letter-spacing:.08em; line-height:1.4; }
+  .hs-badge::before { content:""; width:6px; height:6px; border-radius:50%; background:#ffd98a; box-shadow:0 0 0 3px rgba(255,217,138,.22); }
+  .hs-title { margin:0 0 14px; font-size:clamp(32px, 4.6vw, 56px); line-height:1.12; letter-spacing:-0.04em; font-weight:800; color:#fff; text-shadow:0 2px 30px rgba(0,0,0,.35); text-wrap:balance; }
+  .hs-title em { font-style:normal; color:#ffd98a; }
+  .hs-sub { margin:0 0 26px; max-width:540px; font-size:clamp(15px, 1.35vw, 18px); line-height:1.62; color:rgba(255,255,255,.94); text-shadow:0 1px 14px rgba(0,0,0,.55); text-wrap:balance; }
+  .hs-cta { display:inline-flex; align-items:center; gap:9px; padding:13px 23px; border-radius:999px; background:#fff; color:#0b1220; font-size:15px; font-weight:800; letter-spacing:-0.02em; text-decoration:none; box-shadow:0 12px 30px rgba(0,0,0,.28); transition:transform .16s ease, background .16s ease; }
+  .hs-cta i { font-style:normal; font-size:16px; transition:transform .16s ease; }
+  .hs-cta:hover { background:#f1f5f9; transform:translateY(-1px); }
+  .hs-cta:hover i { transform:translateX(3px); }
+  .hs-cta:focus-visible, .hs-arrow:focus-visible, .hs-dot:focus-visible { outline:2px solid #fff; outline-offset:3px; }
+  .hs-credit { position:absolute; right:20px; top:16px; z-index:4; max-width:min(460px, 60%); font-size:10.5px; line-height:1.45; color:rgba(255,255,255,.82); text-align:right; background:rgba(5,10,18,.42); padding:3px 9px; border-radius:8px; -webkit-backdrop-filter:blur(6px); backdrop-filter:blur(6px); }
+  .hs-credit a { color:#fff; text-decoration:underline; text-underline-offset:2px; }
+  .hs-arrow { position:absolute; top:50%; transform:translateY(-50%); z-index:6; width:46px; height:46px; border-radius:50%; border:1px solid rgba(255,255,255,.34); background:rgba(8,14,26,.42); -webkit-backdrop-filter:blur(10px); backdrop-filter:blur(10px); color:#fff; display:grid; place-items:center; cursor:pointer; transition:background .16s ease; padding:0; }
+  .hs-arrow:hover { background:rgba(8,14,26,.72); }
+  .hs-arrow svg { width:20px; height:20px; display:block; }
+  .hs-prev { left:18px; }
+  .hs-next { right:18px; }
+  .hs-dots { position:absolute; left:50%; bottom:70px; transform:translateX(-50%); z-index:6; display:flex; align-items:center; gap:2px; }
+  .hs-dot { border:0; background:transparent; padding:9px 3px; cursor:pointer; display:inline-flex; align-items:center; }
+  .hs-dot::before { content:""; display:block; width:22px; height:4px; border-radius:99px; background:rgba(255,255,255,.42); transition:width .25s ease, background .25s ease; }
+  .hs-dot:hover::before { background:rgba(255,255,255,.75); }
+  .hs-dot[aria-current="true"]::before { width:38px; background:#fff; }
+  .hs-search { position:relative; z-index:8; margin-top:-58px; }
+  .hs-card { background:#fff; border:1px solid var(--line2); border-radius:24px; padding:20px 22px 16px; box-shadow:0 26px 60px -30px rgba(11,18,32,.5), 0 2px 8px rgba(11,18,32,.05); }
+  .hs-card .v11-ask { max-width:none; margin:0; }
+  .hs-card .v11-ask-box { border-radius:15px; }
+  .hs-card .v11-trend { justify-content:flex-start; max-width:none; margin:12px 0 0; }
+  .hs-card .v11-trust { justify-content:flex-start; max-width:none; margin:14px 0 0; padding:12px 0 0; border-bottom:0; }
+  .hs-pick { padding:22px 0 6px; }
+  .hs-pick .picker { margin:0 auto; }
+  html[lang="th"] .hs-title { line-height:1.3; letter-spacing:-0.02em; }
+  html[lang="th"] .hs-sub { line-height:1.75; }
+  html[lang="th"] .hs-title, html[lang="th"] .hs-sub, html[lang="th"] .hs-badge, html[lang="th"] .hs-cta { word-break:normal; }
+  html[lang="ja"] .hs-title, html[lang="ja"] .hs-sub, html[lang="zh"] .hs-title, html[lang="zh"] .hs-sub { word-break:normal; }
+  @media (max-width:900px) {
+    .hs-content .wrap { padding-left:64px; padding-right:64px; }
+  }
+  @media (max-width:640px) {
+    .hs-track { height:clamp(470px, 64vh, 580px); }
+    .hs-content { padding-bottom:90px; }
+    .hs-content .wrap { padding-left:16px; padding-right:16px; }
+    .hs-copy { max-width:none; }
+    .hs-badge { margin-bottom:12px; font-size:11px; padding:5px 11px; }
+    .hs-title { font-size:clamp(27px, 8vw, 36px); margin-bottom:10px; }
+    .hs-sub { font-size:14.5px; margin-bottom:20px; }
+    .hs-cta { padding:12px 20px; font-size:14.5px; }
+    .hs-scrim { background:
+        linear-gradient(180deg, rgba(5,10,18,.6) 0%, rgba(5,10,18,.28) 26%, rgba(5,10,18,.42) 56%, rgba(5,10,18,.92) 100%),
+        linear-gradient(90deg, rgba(5,10,18,.62) 0%, rgba(5,10,18,.12) 70%, rgba(5,10,18,.05) 100%); }
+    .hs-credit { right:10px; top:10px; max-width:80%; font-size:9.5px; padding:2px 7px; }
+    .hs-arrow { top:auto; bottom:42px; transform:none; width:34px; height:34px; }
+    .hs-arrow svg { width:16px; height:16px; }
+    .hs-prev { left:auto; right:54px; }
+    .hs-next { right:12px; }
+    .hs-dots { left:16px; transform:none; bottom:48px; }
+    .hs-dot::before { width:16px; }
+    .hs-dot[aria-current="true"]::before { width:26px; }
+    .hs-search { margin-top:-28px; }
+    .hs-card { border-radius:20px; padding:14px 14px 12px; }
+    .hs-card .v11-trend { margin-top:10px; }
+    .hs-card .v11-trust { font-size:11.5px; }
+    .hs-pick { padding:16px 0 2px; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .hs-slide, .hs-copy, .hs-cta, .hs-dot::before { transition:none !important; }
+    .hs-copy { opacity:1; transform:none; }
+  }
 </style>
 <link rel="stylesheet" href="../v11.css">
 </head>
@@ -444,25 +526,127 @@
   </header>
 
   <main id="main">
-    <!-- ================= HERO ================= -->
-    <section class="hero">
-      <div class="wrap">
-        <p class="eyebrow">MODU TRAVEL · 12座城市 · 5种语言</p>
-        <h1>下一站 <em>去哪里？</em></h1>
-        <p class="lead">选择目的地，官方合作伙伴的实时旅游、门票与城市指南、预算参考一屏尽览。</p>
-
-        <div class="v11-ask" data-askbar data-index="../search-index.json" data-none="没有结果，请换个关键词试试。" data-ty-city="城市" data-ty-guide="指南" data-ty-tool="工具">
-          <div class="v11-ask-box">
-            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="11" cy="11" r="7" stroke="currentColor" stroke-width="2"/><path d="M16.5 16.5L21 21" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
-            <input type="search" data-ask-input placeholder="东京4天3夜、韩国eSIM、济州租车…" aria-label="搜索" autocomplete="off" enterkeyhint="search">
-            <button type="button" class="v11-ask-btn" aria-label="搜索">→</button>
+    <!-- ================= HERO SLIDER ================= -->
+    <section class="hs" data-hs aria-roledescription="carousel" aria-label="精选目的地">
+      <div class="hs-track">
+      <div class="hs-slide is-active" data-hs-slide aria-hidden="false" aria-roledescription="slide" aria-label="1 / 6">
+        <img class="hs-img" src="../photos/jeju-alt-1-1280w.jpg" srcset="../photos/jeju-alt-1-640w.jpg 640w, ../photos/jeju-alt-1-1280w.jpg 1280w" sizes="100vw" alt="济州城山日出峰前的碧蓝海滩" width="1280" height="853" decoding="async" fetchpriority="high">
+        <div class="hs-scrim"></div>
+        <div class="hs-content">
+          <div class="wrap">
+            <div class="hs-copy">
+              <p class="hs-badge">济州 · 海边与自驾</p>
+              <h1 class="hs-title">碧海与汉拿山，<br><em>济州三天两夜</em></h1>
+              <p class="hs-sub">自驾环岛海岸公路与海边咖啡馆，住宿和预算一目了然。</p>
+              <a class="hs-cta" href="jeju/">济州指南 <i aria-hidden="true">→</i></a>
+            </div>
           </div>
-          <div class="v11-ask-results" data-ask-results role="listbox"></div>
         </div>
-        <div class="v11-trend"><span class="v11-trend-label">热门搜索：</span><a href="tokyo/">东京4天3夜</a><a href="guides/korea-esim/">韩国 eSIM</a><a href="guides/incheon-to-seoul/">仁川机场→首尔</a><a href="guides/tokyo-subway-pass/">东京地铁通票</a><a href="guides/jeju-3days-itinerary/">济州3天2夜</a></div>
-        <div class="v11-trust" aria-label="trust"><span><b>12座城市</b></span><span><b>20篇指南</b></span><span><b>5种语言</b></span><span><b>2026-12-19 最新核对</b></span></div>
+        <div class="hs-credit"><span class="hs-credit-txt">图片: <a href="https://commons.wikimedia.org/wiki/File%3ABeaches_of_Jeju_-_JejuBeaches2458.jpg" rel="noopener nofollow" target="_blank">Wikimedia Commons ©lumoplank</a> · <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en" rel="noopener nofollow license" target="_blank">CC0</a></span></div>
+      </div>
+      <div class="hs-slide" data-hs-slide aria-hidden="true" aria-roledescription="slide" aria-label="2 / 6">
+        <img class="hs-img" src="../photos/tokyo-5-1280w.jpg" srcset="../photos/tokyo-5-640w.jpg 640w, ../photos/tokyo-5-1280w.jpg 1280w" sizes="100vw" alt="东京涩谷十字路口夜景（航拍）" width="1280" height="720" decoding="async" loading="lazy">
+        <div class="hs-scrim"></div>
+        <div class="hs-content">
+          <div class="wrap">
+            <div class="hs-copy">
+              <p class="hs-badge">东京 · 夜景与展望台</p>
+              <h2 class="hs-title">霓虹闪耀的<em>东京之夜</em></h2>
+              <p class="hs-sub">涩谷、新宿展望台与地铁通票，第一次去东京的4天3夜行程。</p>
+              <a class="hs-cta" href="tokyo/" tabindex="-1">东京指南 <i aria-hidden="true">→</i></a>
+            </div>
+          </div>
+        </div>
+        <div class="hs-credit"><span class="hs-credit-txt">图片: <a tabindex="-1" href="https://commons.wikimedia.org/wiki/File%3AShibuya_Crossing%2C_Aerial.jpg" rel="noopener nofollow" target="_blank">Wikimedia Commons ©David Kernan</a> · <a tabindex="-1" href="https://creativecommons.org/licenses/by/4.0" rel="noopener nofollow license" target="_blank">CC BY 4.0</a></span></div>
+      </div>
+      <div class="hs-slide" data-hs-slide aria-hidden="true" aria-roledescription="slide" aria-label="3 / 6">
+        <img class="hs-img" src="../photos/osaka-3-1280w.jpg" srcset="../photos/osaka-3-640w.jpg 640w, ../photos/osaka-3-1280w.jpg 1280w" sizes="100vw" alt="大阪道顿堀运河霓虹夜景" width="1280" height="853" decoding="async" loading="lazy">
+        <div class="hs-scrim"></div>
+        <div class="hs-content">
+          <div class="wrap">
+            <div class="hs-copy">
+              <p class="hs-badge">大阪·京都 · 街巷与美食</p>
+              <h2 class="hs-title">从道顿堀到<em>京都小巷</em></h2>
+              <p class="hs-sub">关西机场交通与交通通票，4天3夜推荐路线和预算参考。</p>
+              <a class="hs-cta" href="osaka/" tabindex="-1">大阪·京都指南 <i aria-hidden="true">→</i></a>
+            </div>
+          </div>
+        </div>
+        <div class="hs-credit"><span class="hs-credit-txt">图片: <a tabindex="-1" href="https://commons.wikimedia.org/wiki/File%3AOsaka_Dotonbori_yoru.jpg" rel="noopener nofollow" target="_blank">Wikimedia Commons ©Sakai Yayoi</a> · <a tabindex="-1" href="http://creativecommons.org/publicdomain/zero/1.0/deed.en" rel="noopener nofollow license" target="_blank">CC0</a></span></div>
+      </div>
+      <div class="hs-slide" data-hs-slide aria-hidden="true" aria-roledescription="slide" aria-label="4 / 6">
+        <img class="hs-img" src="../photos/bangkok-1-1280w.jpg" srcset="../photos/bangkok-1-640w.jpg 640w, ../photos/bangkok-1-1280w.jpg 1280w" sizes="100vw" alt="曼谷郑王庙日落" width="1280" height="805" decoding="async" loading="lazy">
+        <div class="hs-scrim"></div>
+        <div class="hs-content">
+          <div class="wrap">
+            <div class="hs-copy">
+              <p class="hs-badge">曼谷 · 寺庙与夜市</p>
+              <h2 class="hs-title">金色寺庙与<em>曼谷之夜</em></h2>
+              <p class="hs-sub">郑王庙日落与夜市，机场到市区的交通方式一并整理。</p>
+              <a class="hs-cta" href="bangkok/" tabindex="-1">曼谷指南 <i aria-hidden="true">→</i></a>
+            </div>
+          </div>
+        </div>
+        <div class="hs-credit"><span class="hs-credit-txt">图片: <a tabindex="-1" href="https://commons.wikimedia.org/wiki/File%3AWat_Arun_Temple_Of_Dawn_%28121412175%29.jpeg" rel="noopener nofollow" target="_blank">Wikimedia Commons ©Fernando Garcia</a> · <a tabindex="-1" href="https://creativecommons.org/licenses/by/3.0" rel="noopener nofollow license" target="_blank">CC BY 3.0</a></span></div>
+      </div>
+      <div class="hs-slide" data-hs-slide aria-hidden="true" aria-roledescription="slide" aria-label="5 / 6">
+        <img class="hs-img" src="../photos/danang-1-1280w.jpg" srcset="../photos/danang-1-640w.jpg 640w, ../photos/danang-1-1280w.jpg 1280w" sizes="100vw" alt="岘港巴拿山黄金桥日落" width="1280" height="959" decoding="async" loading="lazy">
+        <div class="hs-scrim"></div>
+        <div class="hs-content">
+          <div class="wrap">
+            <div class="hs-copy">
+              <p class="hs-badge">岘港 · 黄金桥与海滩</p>
+              <h2 class="hs-title">云端黄金桥与<em>岘港的海</em></h2>
+              <p class="hs-sub">巴拿山与美溪海滩，住宿区域和5天4夜预算参考。</p>
+              <a class="hs-cta" href="danang/" tabindex="-1">岘港指南 <i aria-hidden="true">→</i></a>
+            </div>
+          </div>
+        </div>
+        <div class="hs-credit"><span class="hs-credit-txt">图片: <a tabindex="-1" href="https://commons.wikimedia.org/wiki/File%3ADa_Nang_Golden_Bridge%2C_Sun_World_Ba_Na_Hills.jpg" rel="noopener nofollow" target="_blank">Wikimedia Commons ©Vivu Vietnam</a> · <a tabindex="-1" href="https://creativecommons.org/licenses/by-sa/4.0" rel="noopener nofollow license" target="_blank">CC BY-SA 4.0</a></span></div>
+      </div>
+      <div class="hs-slide" data-hs-slide aria-hidden="true" aria-roledescription="slide" aria-label="6 / 6">
+        <img class="hs-img" src="../photos/taipei-2-1280w.jpg" srcset="../photos/taipei-2-640w.jpg 640w, ../photos/taipei-2-1280w.jpg 1280w" sizes="100vw" alt="台北夜市小巷的夜晚" width="1280" height="853" decoding="async" loading="lazy">
+        <div class="hs-scrim"></div>
+        <div class="hs-content">
+          <div class="wrap">
+            <div class="hs-copy">
+              <p class="hs-badge">台北 · 夜市与夜景</p>
+              <h2 class="hs-title">红灯笼下的<em>台北夜市</em></h2>
+              <p class="hs-sub">台北101与西门町，搭捷运玩转4天3夜。</p>
+              <a class="hs-cta" href="taipei/" tabindex="-1">台北指南 <i aria-hidden="true">→</i></a>
+            </div>
+          </div>
+        </div>
+        <div class="hs-credit"><span class="hs-credit-txt">图片: AI 生成图片 · 大家的旅行</span></div>
+      </div>
+      </div>
+      <button type="button" class="hs-arrow hs-prev" data-hs-prev aria-label="上一张"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M15 5l-7 7 7 7" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+      <button type="button" class="hs-arrow hs-next" data-hs-next aria-label="下一张"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M9 5l7 7-7 7" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+      <div class="hs-dots" role="group" aria-label="选择幻灯片"><button type="button" class="hs-dot" data-hs-dot="0" aria-label="第1张" aria-current="true"></button><button type="button" class="hs-dot" data-hs-dot="1" aria-label="第2张" aria-current="false"></button><button type="button" class="hs-dot" data-hs-dot="2" aria-label="第3张" aria-current="false"></button><button type="button" class="hs-dot" data-hs-dot="3" aria-label="第4张" aria-current="false"></button><button type="button" class="hs-dot" data-hs-dot="4" aria-label="第5张" aria-current="false"></button><button type="button" class="hs-dot" data-hs-dot="5" aria-label="第6张" aria-current="false"></button></div>
+    </section>
 
-        <div class="picker" id="picker" style="margin-top:26px">
+    <!-- ================= SEARCH CARD (AskBar + TrendChips + TrustStrip) ================= -->
+    <section class="hs-search">
+      <div class="wrap">
+        <div class="hs-card">
+          <div class="v11-ask" data-askbar data-index="../search-index.json" data-none="没有结果，请换个关键词试试。" data-ty-city="城市" data-ty-guide="指南" data-ty-tool="工具">
+            <div class="v11-ask-box">
+              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="11" cy="11" r="7" stroke="currentColor" stroke-width="2"/><path d="M16.5 16.5L21 21" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+              <input type="search" data-ask-input placeholder="东京4天3夜、韩国eSIM、济州租车…" aria-label="搜索" autocomplete="off" enterkeyhint="search">
+              <button type="button" class="v11-ask-btn" aria-label="搜索">→</button>
+            </div>
+            <div class="v11-ask-results" data-ask-results role="listbox"></div>
+          </div>
+          <div class="v11-trend"><span class="v11-trend-label">热门搜索：</span><a href="tokyo/">东京4天3夜</a><a href="guides/korea-esim/">韩国 eSIM</a><a href="guides/incheon-to-seoul/">仁川机场→首尔</a><a href="guides/tokyo-subway-pass/">东京地铁通票</a><a href="guides/jeju-3days-itinerary/">济州3天2夜</a></div>
+          <div class="v11-trust" aria-label="trust"><span><b>12座城市</b></span><span><b>20篇指南</b></span><span><b>5种语言</b></span><span><b>2026-12-19 最新核对</b></span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CITY PICKER ================= -->
+    <section class="hs-pick">
+      <div class="wrap">
+        <div class="picker" id="picker">
           <div class="picker-head">
             <span class="picker-label">选择目的地</span>
             <span class="picker-hint">选择城市后，下方旅游与门票会实时更新。</span>
@@ -709,6 +893,96 @@
       setCity(b.getAttribute('data-city'));
     });
     paintCity();
+  })();
+  </script>
+  <script data-modu-hero="1">
+  (function () {
+    'use strict';
+    var root = document.querySelector('[data-hs]');
+    if (!root) return;
+    var slides = [].slice.call(root.querySelectorAll('[data-hs-slide]'));
+    var dots = [].slice.call(root.querySelectorAll('[data-hs-dot]'));
+    var n = slides.length;
+    if (n < 2) return;
+    var cur = 0, timer = null, mouseOver = false, focusIn = false, touching = false;
+    var ask = document.querySelector('[data-askbar]');
+    var askInput = ask ? ask.querySelector('[data-ask-input]') : null;
+    var askResults = ask ? ask.querySelector('[data-ask-results]') : null;
+    var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    function askBusy() {
+      if (!askInput) return false;
+      if (document.activeElement === askInput) return true;
+      if (askInput.value && askInput.value.length) return true;
+      if (askResults && askResults.classList.contains('is-open')) return true;
+      return false;
+    }
+    function paused() { return mouseOver || focusIn || touching || document.hidden || askBusy(); }
+    function paint() {
+      for (var i = 0; i < n; i++) {
+        var on = i === cur;
+        slides[i].classList.toggle('is-active', on);
+        slides[i].setAttribute('aria-hidden', on ? 'false' : 'true');
+        var a = slides[i].querySelector('.hs-cta');
+        if (a) a.setAttribute('tabindex', on ? '0' : '-1');
+        var cl = slides[i].querySelectorAll('.hs-credit a');
+        for (var k = 0; k < cl.length; k++) cl[k].setAttribute('tabindex', on ? '0' : '-1');
+        if (dots[i]) dots[i].setAttribute('aria-current', on ? 'true' : 'false');
+      }
+      root.setAttribute('data-hs-index', String(cur));
+    }
+    function stop() { if (timer) { clearInterval(timer); timer = null; } }
+    function start() {
+      stop();
+      if (reduce) return;
+      timer = setInterval(function () {
+        if (paused()) return;
+        show(cur + 1);
+      }, 5000);
+    }
+    function show(i) {
+      cur = ((i % n) + n) % n;
+      paint();
+      start();
+    }
+    root.addEventListener('click', function (e) {
+      var t = e.target;
+      var prev = t.closest ? t.closest('[data-hs-prev]') : null;
+      var next = t.closest ? t.closest('[data-hs-next]') : null;
+      var dot = t.closest ? t.closest('[data-hs-dot]') : null;
+      if (prev) { show(cur - 1); return; }
+      if (next) { show(cur + 1); return; }
+      if (dot) { show(parseInt(dot.getAttribute('data-hs-dot'), 10) || 0); }
+    });
+    root.addEventListener('keydown', function (e) {
+      if (e.key === 'ArrowLeft') { show(cur - 1); }
+      else if (e.key === 'ArrowRight') { show(cur + 1); }
+    });
+    root.addEventListener('mouseenter', function () { mouseOver = true; });
+    root.addEventListener('mouseleave', function () { mouseOver = false; start(); });
+    root.addEventListener('focusin', function () { focusIn = true; });
+    root.addEventListener('focusout', function () { focusIn = false; start(); });
+    root.addEventListener('touchstart', function (e) {
+      touching = true;
+      if (!e.touches || e.touches.length !== 1) { tx = 0; ty = 0; return; }
+      tx = e.touches[0].clientX; ty = e.touches[0].clientY;
+    }, { passive: true });
+    var tx = 0, ty = 0;
+    root.addEventListener('touchend', function (e) {
+      touching = false;
+      var t = e.changedTouches && e.changedTouches[0];
+      if (!t || !tx) { start(); return; }
+      var dx = t.clientX - tx, dy = t.clientY - ty;
+      tx = 0; ty = 0;
+      if (Math.abs(dx) >= 40 && Math.abs(dx) > Math.abs(dy) * 1.2) { show(dx < 0 ? cur + 1 : cur - 1); }
+      else start();
+    }, { passive: true });
+    if (ask) {
+      ask.addEventListener('focusout', function () { if (!paused()) start(); });
+      ask.addEventListener('input', function () { if (!paused()) start(); });
+    }
+    document.addEventListener('visibilitychange', function () { if (!document.hidden) start(); });
+    paint();
+    start();
   })();
   </script>
 <script data-modu-langstore="1">(function(){try{document.addEventListener("click",function(e){var a=e.target&&e.target.closest?e.target.closest(".lang a"):null;if(!a)return;var c="";var h=(a.getAttribute("hreflang")||"").toLowerCase();if(h)c=h.split("-")[0];if(["ko","en","ja","zh","th"].indexOf(c)>=0&&window.localStorage)window.localStorage.setItem("modu_lang",c);},true);}catch(err){}})();</script>
