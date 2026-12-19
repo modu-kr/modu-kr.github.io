@@ -533,6 +533,7 @@ td .muted{color:var(--ink-mute);font-size:12.5px}
 .rec span{font-size:12.5px;color:var(--ink-mute);font-weight:600;line-height:1.6}
 
 </style>
+<link rel="stylesheet" href="../../v11.css">
 </head>
 <body>
 <a class="sr-only" href="#main">본문으로 바로가기</a>
@@ -568,6 +569,23 @@ td .muted{color:var(--ink-mute);font-size:12.5px}
       <p class="lead">22시 전이면 AREX 직통, 23시가 넘으면 심야버스, 새벽 5시 전이면 택시. 도착 시각과 목적지만 넣으면 지금 탈 수 있는 수단과 다음 출발 시각을 보여 줍니다.</p>
     </div>
     <ul class="hero-stats"><li><b>22:48</b><span>AREX 직통 막차(T1)</span></li><li><b>04:50</b><span>T1 심야버스 막차</span></li><li><b>17,000원</b><span>심야버스 성인</span></li><li><b>43분</b><span>AREX 직통 소요</span></li></ul>
+  </div>
+</section>
+<div class="wrap v11-byline" data-v11="byline">
+  <p class="v11-updated">업데이트 2026-12-19 · 읽는 시간 5분 · 가격 확인일 2026-12-19 · 편집 모두의 여행·나들이</p>
+  <p class="v11-affline"><span class="v11-aff-tag">제휴 링크</span>이 페이지에는 제휴 링크가 포함되어 있습니다. 예약 시 추가 비용 없이 사이트가 수수료를 받을 수 있습니다. <a href="../../disclosure/">고지 보기 →</a></p>
+</div>
+<section class="section tight v11-answer-sec" aria-label="30초 결론" data-v11="answer">
+  <div class="wrap">
+    <div class="v11-answer">
+      <p class="v11-answer-badge">30초 결론</p>
+      <ol class="v11-answer-list">
+        <li><span class="n">01</span><p>인천공항 도착 시각과 목적지로 이동 수단을 고르는 가이드.</p></li>
+        <li><span class="n">02</span><p>22:48 — AREX 직통 막차(T1) · 04:50 — T1 심야버스 막차</p></li>
+        <li><span class="n">03</span><p>AREX 직통 13,000원·43분, 일반열차 4,750원, 공항리무진 17,000원, 심야버스 N6000·N6002 17,000원과 N6701·N6703 18,000원의 요금·첫차·막차와 터미널별 출발 시각을 2026년 12월 공식 안내 기준으로 정리했습니다.</p></li>
+      </ol>
+      <nav class="v11-answer-links"><a href="#pick">핵심 섹션으로 →</a><a href="#faq">FAQ →</a><a href="#more">관련 페이지 →</a></nav>
+    </div>
   </div>
 </section>
 
@@ -689,11 +707,11 @@ td .muted{color:var(--ink-mute);font-size:12.5px}
           <tr><th scope="col">구역</th><th scope="col">해당 자치구</th><th scope="col">중형</th><th scope="col">모범·대형</th></tr>
         </thead>
         <tbody>
-          <tr><th scope="row">A</th><td>강서</td><td><b>70,000원</b></td><td>100,000원</td></tr>
-          <tr><th scope="row">B</th><td>양천·구로·영등포·마포·은평·서대문</td><td><b>75,000원</b></td><td>110,000원</td></tr>
-          <tr><th scope="row">C</th><td>금천·관악·동작·용산·중·종로</td><td><b>85,000원</b></td><td>120,000원</td></tr>
-          <tr><th scope="row">D</th><td>서초·강남·성동·동대문·성북·강북</td><td><b>90,000원</b></td><td>130,000원</td></tr>
-          <tr><th scope="row">E</th><td>송파·강동·광진·중랑·노원·도봉</td><td><b>95,000원</b></td><td>140,000원</td></tr>
+          <tr><th scope="row">A</th><td data-label="해당 자치구">강서</td><td data-label="중형"><b>70,000원</b></td><td data-label="모범·대형">100,000원</td></tr>
+          <tr><th scope="row">B</th><td data-label="해당 자치구">양천·구로·영등포·마포·은평·서대문</td><td data-label="중형"><b>75,000원</b></td><td data-label="모범·대형">110,000원</td></tr>
+          <tr><th scope="row">C</th><td data-label="해당 자치구">금천·관악·동작·용산·중·종로</td><td data-label="중형"><b>85,000원</b></td><td data-label="모범·대형">120,000원</td></tr>
+          <tr><th scope="row">D</th><td data-label="해당 자치구">서초·강남·성동·동대문·성북·강북</td><td data-label="중형"><b>90,000원</b></td><td data-label="모범·대형">130,000원</td></tr>
+          <tr><th scope="row">E</th><td data-label="해당 자치구">송파·강동·광진·중랑·노원·도봉</td><td data-label="중형"><b>95,000원</b></td><td data-label="모범·대형">140,000원</td></tr>
         </tbody>
       </table>
     </div>
@@ -718,35 +736,36 @@ td .muted{color:var(--ink-mute);font-size:12.5px}
         <tbody>
           <tr>
             <th scope="row">N6000</th>
-            <td>송정역 40분 · 염창역 50분 · 강남고속버스터미널 70분</td>
-            <td><b>17,000원</b></td>
-            <td>00:10 · 00:50 · 01:30 · 02:10 · 03:40 · 04:20</td>
-            <td>23:50 · 00:30 · 01:10 · 01:50 · 03:20 · 04:00</td>
+            <td data-label="주요 정류장(소요)">송정역 40분 · 염창역 50분 · 강남고속버스터미널 70분</td>
+            <td data-label="성인"><b>17,000원</b></td>
+            <td data-label="T1 출발">00:10 · 00:50 · 01:30 · 02:10 · 03:40 · 04:20</td>
+            <td data-label="T2 출발">23:50 · 00:30 · 01:10 · 01:50 · 03:20 · 04:00</td>
           </tr>
           <tr>
             <th scope="row">N6002</th>
-            <td>홍대 45분 · 포시즌호텔 60분 · 흥인지문 75분 · 청량리 90분</td>
-            <td><b>17,000원</b></td>
-            <td>00:00 · 00:30 · 01:00 · 01:40 · 04:00 · 04:40</td>
-            <td>23:40 · 00:10 · 00:40 · 01:20 · 03:40 · 04:20</td>
+            <td data-label="주요 정류장(소요)">홍대 45분 · 포시즌호텔 60분 · 흥인지문 75분 · 청량리 90분</td>
+            <td data-label="성인"><b>17,000원</b></td>
+            <td data-label="T1 출발">00:00 · 00:30 · 01:00 · 01:40 · 04:00 · 04:40</td>
+            <td data-label="T2 출발">23:40 · 00:10 · 00:40 · 01:20 · 03:40 · 04:20</td>
           </tr>
           <tr>
             <th scope="row">N6701</th>
-            <td>마포역 50분 · 서울역 60분 · 을지로입구 65분 · DDP 70분</td>
-            <td><b>18,000원</b></td>
-            <td>23:50 · 00:40 · 01:40 · 03:45 · 04:40</td>
-            <td>23:30 · 00:20 · 01:20 · 03:25 · 04:20</td>
+            <td data-label="주요 정류장(소요)">마포역 50분 · 서울역 60분 · 을지로입구 65분 · DDP 70분</td>
+            <td data-label="성인"><b>18,000원</b></td>
+            <td data-label="T1 출발">23:50 · 00:40 · 01:40 · 03:45 · 04:40</td>
+            <td data-label="T2 출발">23:30 · 00:20 · 01:20 · 03:25 · 04:20</td>
           </tr>
           <tr>
             <th scope="row">N6703</th>
-            <td>서래마을 50분 · 코엑스 65분 · 잠실롯데월드 70분 · 강변역 80분 · 광나루역 85분</td>
-            <td><b>18,000원</b></td>
-            <td>23:40 · 00:20 · 01:05 · 01:45 · 03:50 · 04:50</td>
-            <td>23:20 · 00:00 · 00:45 · 01:25 · 03:30 · 04:30</td>
+            <td data-label="주요 정류장(소요)">서래마을 50분 · 코엑스 65분 · 잠실롯데월드 70분 · 강변역 80분 · 광나루역 85분</td>
+            <td data-label="성인"><b>18,000원</b></td>
+            <td data-label="T1 출발">23:40 · 00:20 · 01:05 · 01:45 · 03:50 · 04:50</td>
+            <td data-label="T2 출발">23:20 · 00:00 · 00:45 · 01:25 · 03:30 · 04:30</td>
           </tr>
         </tbody>
       </table>
     </div>
+    <p class="v11-tbl-src">확인일 2026-12-19 · 공식 안내·판매처 공시 기준 참고값</p>
     <p class="tbl-note">어린이 요금은 N6000·N6002 10,000원, N6701·N6703 12,000원입니다. 00:10·00:50 같은 시각은 날짜가 넘어간 새벽 출발이니, 늦은 밤 도착편이라면 도착일과 출발일을 함께 보세요.</p>
   </div>
 </section>
@@ -766,14 +785,15 @@ td .muted{color:var(--ink-mute);font-size:12.5px}
           <tr><th scope="col">구간</th><th scope="col">첫차</th><th scope="col">막차</th><th scope="col">요금</th><th scope="col">소요</th></tr>
         </thead>
         <tbody>
-          <tr><th scope="row">직통 · 서울역 → 인천공항</th><td>06:00</td><td>23:00</td><td>13,000원</td><td>T1 43분 · T2 51분</td></tr>
-          <tr><th scope="row">직통 · T1 → 서울역</th><td>05:24</td><td>22:48</td><td>13,000원</td><td>43분</td></tr>
-          <tr><th scope="row">직통 · T2 → 서울역</th><td>05:16</td><td>22:40</td><td>13,000원</td><td>51분</td></tr>
-          <tr><th scope="row">일반 · T1 → 서울역</th><td>05:14</td><td>23:38</td><td>4,750원</td><td>59분</td></tr>
-          <tr><th scope="row">일반 · T2 → 서울역</th><td>05:08</td><td>23:32</td><td>5,350원</td><td>66분</td></tr>
+          <tr><th scope="row">직통 · 서울역 → 인천공항</th><td data-label="첫차">06:00</td><td data-label="막차">23:00</td><td data-label="요금">13,000원</td><td data-label="소요">T1 43분 · T2 51분</td></tr>
+          <tr><th scope="row">직통 · T1 → 서울역</th><td data-label="첫차">05:24</td><td data-label="막차">22:48</td><td data-label="요금">13,000원</td><td data-label="소요">43분</td></tr>
+          <tr><th scope="row">직통 · T2 → 서울역</th><td data-label="첫차">05:16</td><td data-label="막차">22:40</td><td data-label="요금">13,000원</td><td data-label="소요">51분</td></tr>
+          <tr><th scope="row">일반 · T1 → 서울역</th><td data-label="첫차">05:14</td><td data-label="막차">23:38</td><td data-label="요금">4,750원</td><td data-label="소요">59분</td></tr>
+          <tr><th scope="row">일반 · T2 → 서울역</th><td data-label="첫차">05:08</td><td data-label="막차">23:32</td><td data-label="요금">5,350원</td><td data-label="소요">66분</td></tr>
         </tbody>
       </table>
     </div>
+    <p class="v11-tbl-src">확인일 2026-12-19 · 공식 안내·판매처 공시 기준 참고값</p>
     <p class="tbl-note">직통 정상운임은 서울역~T1 18,500원, ~T2 19,100원이지만 현재 13,000원에 판매 중입니다. 23:56(T2 23:50) 일반열차는 디지털미디어시티까지만 운행합니다.</p>
   </div>
 </section>
@@ -793,13 +813,14 @@ td .muted{color:var(--ink-mute);font-size:12.5px}
           <tr><th scope="col">노선</th><th scope="col">주요 정류장</th><th scope="col">성인 요금</th><th scope="col">T1 운행</th></tr>
         </thead>
         <tbody>
-          <tr><th scope="row">6001</th><td>동대문 · 명동 · 서울역 · 신용산</td><td><b>17,000원</b></td><td>05:29~23:09</td></tr>
-          <tr><th scope="row">6002</th><td>청량리 · 동대문 · 종로 · 신촌 · 합정</td><td><b>17,000원</b></td><td>05:34~23:29</td></tr>
-          <tr><th scope="row">6003</th><td>서울대 · 대림역 · 목동역 · 김포공항</td><td><b>16,000원</b></td><td>05:49~23:29</td></tr>
-          <tr><th scope="row">6015</th><td>명동 · 충정로 · 공덕 · 마포</td><td>노선 안내 확인</td><td>운행 시각은 노선별 안내</td></tr>
+          <tr><th scope="row">6001</th><td data-label="주요 정류장">동대문 · 명동 · 서울역 · 신용산</td><td data-label="성인 요금"><b>17,000원</b></td><td data-label="T1 운행">05:29~23:09</td></tr>
+          <tr><th scope="row">6002</th><td data-label="주요 정류장">청량리 · 동대문 · 종로 · 신촌 · 합정</td><td data-label="성인 요금"><b>17,000원</b></td><td data-label="T1 운행">05:34~23:29</td></tr>
+          <tr><th scope="row">6003</th><td data-label="주요 정류장">서울대 · 대림역 · 목동역 · 김포공항</td><td data-label="성인 요금"><b>16,000원</b></td><td data-label="T1 운행">05:49~23:29</td></tr>
+          <tr><th scope="row">6015</th><td data-label="주요 정류장">명동 · 충정로 · 공덕 · 마포</td><td data-label="성인 요금">노선 안내 확인</td><td data-label="T1 운행">운행 시각은 노선별 안내</td></tr>
         </tbody>
       </table>
     </div>
+    <p class="v11-tbl-src">확인일 2026-12-19 · 공식 안내·판매처 공시 기준 참고값</p>
     <p class="tbl-note">리무진은 선착순 좌석제이고 온라인 예약이 없습니다. 제2터미널에서는 매표소·무인발권기에서 승차권을 사야 하고, 일반 신용카드는 차내 결제가 되지 않습니다. 현금이나 국내 교통카드를 준비하세요.</p>
   </div>
 </section>
@@ -1106,5 +1127,6 @@ window.AFFILIATE_CONFIG = {
 
 
 <script data-modu-langstore="1">(function(){try{document.addEventListener("click",function(e){var a=e.target&&e.target.closest?e.target.closest(".lang-mini a"):null;if(!a)return;var c="";var h=(a.getAttribute("hreflang")||"").toLowerCase();if(h)c=h.split("-")[0];if(["ko","en","ja","zh","th"].indexOf(c)<0){var href=a.getAttribute("href")||"";var m=href.match(/\/(en|ja|zh|th)\//);if(m)c=m[1];else{var t=(a.textContent||"").trim();var mm={"KO":"ko","EN":"en","JA":"ja","ZH":"zh","TH":"th","한국어":"ko","日本語":"ja","中文":"zh","ไทย":"th"};if(mm[t])c=mm[t];}}if(["ko","en","ja","zh","th"].indexOf(c)>=0&&window.localStorage)window.localStorage.setItem("modu_lang",c);},true);}catch(err){}})();</script>
+<script src="../../v11.js" defer></script>
 </body>
 </html>

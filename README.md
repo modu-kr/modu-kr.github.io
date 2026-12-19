@@ -4,7 +4,8 @@
 
 - 라이브 사이트: https://modu-kr.github.io/
 - 호스팅: GitHub Pages (`main` / root, HTTPS)
-- 최신: v10 (2026-12-19) — 151 URL. 도쿄·간사이 공항 이동, 제주 2박 3일 코스, 후쿠오카·삿포로 숙소 지역 가이드 5개 언어 20페이지 추가. 전 151페이지 hreflang(5개 언어+x-default) 상호 링크·og:locale 정비, sitemap.xml에 xhtml:link 추가, 해외 접속자 자동 언어 전환(크롤러 제외)·수동 선택 localStorage 저장
+- 최신: v11 (2026-12-19) — 159 URL. 정적 언어별 홈(/en/ /ja/ /zh/ /th/)·언어별 가이드 허브 4개 신설, 홈 5개 언어 첫 화면 리뉴얼(AskBar 검색·TrendChips·TrustStrip·WidgetFrame), 도시 60p·가이드 72p에 Byline/Updated·30초 결론 AnswerBox·who-for 3카드·1인 1일 예산표·월별 날씨표·문맥 AffiliateLine·모바일 StackCard·PhotoCredit 적용. v10-backup 태그로 1분 롤백 가능
+- 이전: v10 (2026-12-19) — 151 URL. 도쿄·간사이 공항 이동, 제주 2박 3일 코스, 후쿠오카·삿포로 숙소 지역 가이드 5개 언어 20페이지 추가. 전 151페이지 hreflang(5개 언어+x-default) 상호 링크·og:locale 정비, sitemap.xml에 xhtml:link 추가, 해외 접속자 자동 언어 전환(크롤러 제외)·수동 선택 localStorage 저장
 - 이전: v9 (2026-12-19) — 131 URL. 아고다 버튼 제거·Trip.com 호텔 추적 링크 전환, 도쿄·오사카 숙소 지역·일본·동남아 eSIM 3사·방콕·다낭 공항 이동 가이드 5개 언어 15페이지 추가
 
 ## 구성 (v4, 81개 URL)
@@ -17,6 +18,9 @@
 | `about/`, `privacy/`, `disclosure/` (+`en·ja·zh·th`) | 법적·안내 서브페이지 15장 — 소개·편집 기준, 개인정보처리방침, 제휴·광고 고지·사진 출처(AI 이미지 표기) |
 | `tools/budget/`, `tools/pass-calculator/` | 여행 경비·2인1실 시뮬레이터(12개 도시), 교통패스 본전 계산기 |
 | `guides/korea-esim/`, `guides/incheon-to-seoul/`, `guides/japan-esim/` | eSIM·유심 가이드, 인천공항 → 서울 이동 비교, 일본 eSIM·교통패스 가이드 |
+| `v11.css` / `v11.js` / `search-index.json` | v11 공통 컴포넌트 CSS·JS(AskBar 검색, 허브 필터, WidgetFrame 지연 로드)와 정적 검색 인덱스 142항목 |
+| `en/index.html`, `ja/index.html`, `zh/index.html`, `th/index.html` | 정적 언어별 홈 4장 (self-canonical, hreflang 6, og:locale) |
+| `{en,ja,zh,th}/guides/index.html` | 언어별 가이드 허브 4장 (번역 가이드 13개 카드 + 카테고리 필터 + 한국어 전용 7개 안내) |
 | `city.css` / `city.js` | 도시 페이지 공통 v3/v4 스타일·스크립트 (경비 계산기, 체크리스트 저장) |
 | `photos/` | 사진 92장 — 기존 7개 도시는 Wikimedia Commons(CC0·PD·CC BY·CC BY-SA) 1280w/640w, 신규 5개 도시는 이미지 생성 AI 4컷씩 1280w/640w |
 | `sitemap.xml` | 81개 URL (홈 1 + 한국어 도시 12 + 다국어 48 + 도구·가이드 5 + 법적 15) |

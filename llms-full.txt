@@ -612,6 +612,17 @@
 - [เที่ยวเกาะเชจู 3 วัน 2 คืน — แผนเที่ยว·ย่านที่พัก·รถเช่า·รถเมล์·ตั๋ว (ธันวาคม 2026)](https://modu-kr.github.io/th/guides/jeju-3days-itinerary/): วันละหนึ่งโซน: เมืองเชจู → ตะวันตก → ใต้ (จุงมุน·ซอกวิโพ) ที่พัก 4 โซน รถเช่า รถเมล์ 1,150 วอน รถบัส 600 และลำดับการจอง
 - [เที่ยวย่านพักฟุกุโอกะ·ซัปโปโร — ฮากาตะ·เท็นจิน·สถานีซัปโปโร·โอโดริ·ซูซูกิโนะ ราคาต่อคืนและทางจากสนามบิน (ธันวาคม 2026)](https://modu-kr.github.io/th/guides/fukuoka-sapporo-hotel-area/): 8 ย่านสองเมือง: ราคาต่อคืน ทางจากสนามบิน (ใต้ดิน 260 เยน·JR Rapid 1,230 เยน) ภาษีที่พัก เคล็ดลับฤดูหนาว และค้นหาโรงแรม Trip.com
 
+## v11 정적 언어 홈 · 가이드 허브 (2026-12-19)
+- https://modu-kr.github.io/en/ — English home: 12 cities, AskBar search (search-index.json), TrendChips, TrustStrip (12 cities · 20 guides · 5 languages · checked 2026-12-19), Klook live tours + Trip.com hotel + Aviasales + Airalo in WidgetFrame
+- https://modu-kr.github.io/ja/ — 日本語 ホーム
+- https://modu-kr.github.io/zh/ — 中文 首页
+- https://modu-kr.github.io/th/ — หน้าแรกภาษาไทย
+- https://modu-kr.github.io/en/guides/ — English guides hub: 13 translated guides + 7 Korean-only guides, category filter
+- https://modu-kr.github.io/ja/guides/ — 日本語 ガイド一覧 (13本)
+- https://modu-kr.github.io/zh/guides/ — 中文 全部指南 (13 篇)
+- https://modu-kr.github.io/th/guides/ — คู่มือทั้งหมด (13 ฉบับ)
+- 도시 60p·가이드 72p 공통 추가: Byline/Updated 2026-12-19, AffiliateLine 고지, 30초 결론 AnswerBox, who-for 3카드, 1인 1일 예산표(절약·표준·여유), 월별 날씨표(평균 최고/최저·강수), 사진 PhotoCredit, 모바일 StackCard 표
+
 ## 법적·안내 페이지
 - [ko 소개](https://modu-kr.github.io/about/): What the site is and how we estimate
 - [en 소개](https://modu-kr.github.io/en/about/): What the site is and how we estimate

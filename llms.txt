@@ -8,15 +8,15 @@
 주요 사실:
 - 코스 12개 = 국내 5(제주 2박3일, 부산 1박2일, 강릉·속초 1박2일, 경주 1박 2일, 여수 2박 3일) + 해외 7(도쿄 3박4일, 오사카·교토 3박4일, 다낭 4박5일, 방콕 4박5일, 후쿠오카 2박 3일, 삿포로 3박 4일, 타이베이 3박 4일)
 - 1인 예상 경비: 제주 47만 원 / 부산 31만 원 / 강릉·속초 23.6만 원 / 도쿄 122만 원 / 오사카·교토 106.5만 원 / 다낭 102.5만 원 / 방콕 106만 원 / 경주 26만 원 / 여수 42.1만 원 / 후쿠오카 68.5만 원 / 삿포로 117만 원 / 타이베이 73.5만 원
-- 공식 파트너 위젯(홈): Klook 도시별 실시간 투어·티켓 상품 카드(12개 도시 선택), Klook 통합 검색(투어·철도패스·eSIM·교통), Aviasales 항공권 검색, Airalo eSIM 검색, Trip.com 호텔 검색(5개 언어 전환)
+- 공식 파트너 위젯(홈): Klook 도시별 실시간 투어·티켓 상품 카드(12개 도시 선택, WidgetFrame 지연 로드), Aviasales 항공권 검색, Airalo eSIM 검색, Trip.com 호텔 검색(WidgetFrame)
 - 무료 도구: 경비 시뮬레이터(항목별), 공항↔시내 비교, 교통패스 본전 계산기, 준비물 6종 체크리스트
 - 롱테일 가이드 20종: 한국 eSIM, 인천공항→서울, 일본 eSIM, 비짓재팬웹, 일본 면세(리펀드), 여행자보험, 공항 심야버스·리무진, 일본 교통카드, 도쿄 서브웨이 티켓, 오사카 USJ, 제주 렌터카 자차, 태국 TDAC, 베트남 입국, 도쿄·오사카 숙소 지역·호텔 가격대, 일본·동남아 eSIM 3사 비교(Airalo·Saily·Yesim), 방콕·다낭 공항 픽업·이동 비교, 도쿄 공항→시내 이동 비교, 간사이공항→난바·우메다·교토 이동 비교, 제주 2박 3일 코스, 후쿠오카·삿포로 숙소 지역
 - 다국어 가이드 59편: 한국 eSIM·인천공항→서울·비짓재팬웹·일본 면세·오사카 USJ·도쿄 서브웨이 티켓 + 도쿄·오사카 숙소 지역·일본·동남아 eSIM 3사 비교·방콕·다낭 공항 픽업·이동·도쿄 공항 이동·간사이공항 이동·제주 2박3일·후쿠오카·삿포로 숙소 지역을 English/日本語/中文/ไทย로 각각
-- 언어: 한국어 / English / 日本語 / 中文(간체) / ไทย (언어별 정적 페이지 112개, 언어당 28개)
+- 언어: 한국어 / English / 日本語 / 中文(간체) / ไทย — v11에서 정적 언어별 홈(/en/ /ja/ /zh/ /th/)과 언어별 가이드 허브(/en/guides/ 등) 8개를 신설해 총 159 URL(언어별 29~30개)
 - 사진: 기존 7개 도시는 Wikimedia Commons(CC0·PD·CC BY·CC BY-SA), 신규 5개 도시는 이미지 생성 AI (실존 인물·타사 로고 없음)
 
 ## 페이지
-- [홈 · 여행지 선택 · 실시간 투어·티켓](https://modu-kr.github.io/): 12개 도시 선택, Klook 공식 투어·티켓 위젯, Klook 통합 검색, Aviasales·Airalo·Trip.com 공식 검색, 도시 가이드, FAQ (5개 언어 ?lang=en/ja/zh/th)
+- [홈 · 여행지 선택 · 실시간 투어·티켓](https://modu-kr.github.io/): 12개 도시 선택, 통합 검색 AskBar(search-index.json), 인기 검색 칩, 숫자 신뢰 바, Klook 공식 투어·티켓 위젯(WidgetFrame 지연 로드), Aviasales·Airalo·Trip.com 공식 검색, 도시 가이드, FAQ. 해외 접속자는 각 언어 정적 홈(/en/ /ja/ /zh/ /th/)으로 자동 전환(크롤러 제외)
 - [여행 경비 시뮬레이터](https://modu-kr.github.io/tools/budget/): 인원·박수·항공/교통·숙박·식비·액티비티 입력 → 총액·1인당·항목 비중
 - [도시별 가이드](https://modu-kr.github.io/guides/) · [자주 묻는 질문](https://modu-kr.github.io/#faq)
 - [소개](https://modu-kr.github.io/about/) · [개인정보처리방침](https://modu-kr.github.io/privacy/) · [제휴·광고·사진 출처](https://modu-kr.github.io/disclosure/)
@@ -59,6 +59,17 @@
 - [후쿠오카 2박 3일](https://modu-kr.github.io/fukuoka/): 미식 · 도시 · 온천 · 1인 58~105만 원 · 항공 + 지하철·버스
 - [삿포로 3박 4일](https://modu-kr.github.io/sapporo/): 겨울 · 자연 · 미식 · 1인 95~175만 원 · 항공 + JR·지하철
 - [타이베이 3박 4일](https://modu-kr.github.io/taipei/): 도시 · 야시장 · 미식 · 1인 62~108만 원 · 항공 + MRT·버스
+
+## 언어별 정적 홈 · 가이드 허브 (v11 신규, 2026-12-19)
+- [English home — Where to next?](https://modu-kr.github.io/en/): 12 cities, AskBar search, popular chips, trust strip, live Klook tours, Trip.com hotel search, guides
+- [日本語 ホーム — 次はどこへ](https://modu-kr.github.io/ja/): 12都市、検索バー、人気チップ、公式ウィジェット、都市ガイド
+- [中文 首页 — 下一站去哪里？](https://modu-kr.github.io/zh/): 12座城市、搜索框、热门标签、官方组件、城市指南
+- [หน้าแรกภาษาไทย — ไปเที่ยวที่ไหนดี?](https://modu-kr.github.io/th/): 12 เมือง ช่องค้นหา ป้ายยอดนิยม วิดเจ็ตทางการ และคู่มือเมือง
+- [English guides hub](https://modu-kr.github.io/en/guides/): 13 translated guides + 7 Korean-only guides, category filter, calculators
+- [日本語 ガイド一覧](https://modu-kr.github.io/ja/guides/): 日本語ガイド13本＋韓国語のみ7本、カテゴリフィルター
+- [中文 全部指南](https://modu-kr.github.io/zh/guides/): 13 篇中文指南 + 7 篇韩文指南、分类筛选
+- [คู่มือทั้งหมด (ไทย)](https://modu-kr.github.io/th/guides/): คู่มือภาษาไทย 13 ฉบับ + ภาษาเกาหลี 7 ฉบับ ตัวกรองหมวดหมู่
+- 공통 v11 요소: 상단 Byline/Updated(2026-12-19 · 편집 · 제휴 고지 1줄), 30초 결론 AnswerBox, 도시 who-for 3카드·1인 1일 예산표·월별 날씨표, 문맥 AffiliateLine 카드, 모바일 StackCard 표(가로 스크롤 0), 사진 PhotoCredit, 홈 AskBar(정적 search-index.json 검색)·TrendChips·TrustStrip·WidgetFrame
 
 ## 다국어 페이지 (English · 日本語 · 中文 · ไทย)
 ### English

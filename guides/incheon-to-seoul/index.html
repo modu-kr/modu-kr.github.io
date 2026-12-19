@@ -519,6 +519,7 @@ td .muted{color:var(--ink-mute);font-size:12.5px}
 .grid-2>*,.grid-3>*,.grid-4>*{min-width:0}
 .card .tbl-wrap{max-width:100%}
 </style>
+<link rel="stylesheet" href="../../v11.css">
 </head>
 <body>
 <a class="sr-only" href="#main">본문으로 바로가기</a>
@@ -557,6 +558,23 @@ td .muted{color:var(--ink-mute);font-size:12.5px}
       <p class="lead">공항철도 직통 43분 13,000원부터 정액 택시 70,000원까지. 짐 개수·인원·도착 시간대만 넣으면 지금 상황에 맞는 답과 1인당 비용이 나옵니다.</p>
     </div>
     <ul class="hero-stats"><li><b>43분</b><span>AREX 직통(1터미널)</span></li><li><b>4,750원</b><span>일반열차(1터미널)</span></li><li><b>17,000원</b><span>공항리무진</span></li><li><b>70,000원~</b><span>정액 택시(A구역)</span></li></ul>
+  </div>
+</section>
+<div class="wrap v11-byline" data-v11="byline">
+  <p class="v11-updated">업데이트 2026-12-19 · 읽는 시간 5분 · 가격 확인일 2026-12-19 · 편집 모두의 여행·나들이</p>
+  <p class="v11-affline"><span class="v11-aff-tag">제휴 링크</span>이 페이지에는 제휴 링크가 포함되어 있습니다. 예약 시 추가 비용 없이 사이트가 수수료를 받을 수 있습니다. <a href="../../disclosure/">고지 보기 →</a></p>
+</div>
+<section class="section tight v11-answer-sec" aria-label="30초 결론" data-v11="answer">
+  <div class="wrap">
+    <div class="v11-answer">
+      <p class="v11-answer-badge">30초 결론</p>
+      <ol class="v11-answer-list">
+        <li><span class="n">01</span><p>인천공항에서 서울까지 이동 수단을 소요시간·요금·짐 편의로 비교합니다.</p></li>
+        <li><span class="n">02</span><p>43분 — AREX 직통(1터미널) · 4,750원 — 일반열차(1터미널)</p></li>
+        <li><span class="n">03</span><p>AREX 직통 43분 13,000원, 일반열차 4,750원, 공항리무진 17,000원, 정액 택시 70,000~95,000원.</p></li>
+      </ol>
+      <nav class="v11-answer-links"><a href="#chooser">핵심 섹션으로 →</a><a href="#faq">FAQ →</a><a href="#more">관련 페이지 →</a></nav>
+    </div>
   </div>
 </section>
 <section class="section tight" id="chooser">
@@ -703,42 +721,43 @@ td .muted{color:var(--ink-mute);font-size:12.5px}
         <tbody>
           <tr>
             <th scope="row">AREX 직통</th>
-            <td><b>13,000원</b><div class="muted">정상운임 18,500원</div></td>
-            <td>43분 (2터미널 51분)</td>
-            <td>선반·전동카트</td>
-            <td>빠르게, 서울역 근처에 묵을 때</td>
+            <td data-label="요금"><b>13,000원</b><div class="muted">정상운임 18,500원</div></td>
+            <td data-label="소요(서울역 기준)">43분 (2터미널 51분)</td>
+            <td data-label="짐">선반·전동카트</td>
+            <td data-label="이럴 때">빠르게, 서울역 근처에 묵을 때</td>
           </tr>
           <tr>
             <th scope="row">AREX 일반</th>
-            <td><b>4,750원</b><div class="muted">2터미널 5,350원</div></td>
-            <td>59분 (2터미널 66분)</td>
-            <td>자유석, 만원 가능</td>
-            <td>가장 저렴하게, 홍대·공덕·김포공항</td>
+            <td data-label="요금"><b>4,750원</b><div class="muted">2터미널 5,350원</div></td>
+            <td data-label="소요(서울역 기준)">59분 (2터미널 66분)</td>
+            <td data-label="짐">자유석, 만원 가능</td>
+            <td data-label="이럴 때">가장 저렴하게, 홍대·공덕·김포공항</td>
           </tr>
           <tr>
             <th scope="row">공항리무진</th>
-            <td><b>17,000원</b><div class="muted">KAL 리무진 18,000원</div></td>
-            <td>60~90분 (교통량)</td>
-            <td>트렁크 보관</td>
-            <td>환승 없이 호텔 근처까지</td>
+            <td data-label="요금"><b>17,000원</b><div class="muted">KAL 리무진 18,000원</div></td>
+            <td data-label="소요(서울역 기준)">60~90분 (교통량)</td>
+            <td data-label="짐">트렁크 보관</td>
+            <td data-label="이럴 때">환승 없이 호텔 근처까지</td>
           </tr>
           <tr>
             <th scope="row">정액 택시(중형)</th>
-            <td><b>70,000~95,000원</b><div class="muted">구역별, 통행료 포함</div></td>
-            <td>60~80분</td>
-            <td>문 앞까지</td>
-            <td>2인 이상·짐 많음·심야 도착</td>
+            <td data-label="요금"><b>70,000~95,000원</b><div class="muted">구역별, 통행료 포함</div></td>
+            <td data-label="소요(서울역 기준)">60~80분</td>
+            <td data-label="짐">문 앞까지</td>
+            <td data-label="이럴 때">2인 이상·짐 많음·심야 도착</td>
           </tr>
           <tr>
             <th scope="row">일반 미터 택시</th>
-            <td><b>5만~7만 원</b><div class="muted">주간, 통행료 별도</div></td>
-            <td>60~80분</td>
-            <td>문 앞까지</td>
-            <td>짐이 적고 목적지가 애매할 때</td>
+            <td data-label="요금"><b>5만~7만 원</b><div class="muted">주간, 통행료 별도</div></td>
+            <td data-label="소요(서울역 기준)">60~80분</td>
+            <td data-label="짐">문 앞까지</td>
+            <td data-label="이럴 때">짐이 적고 목적지가 애매할 때</td>
           </tr>
         </tbody>
       </table>
     </div>
+    <p class="v11-tbl-src">확인일 2026-12-19 · 공식 안내·판매처 공시 기준 참고값</p>
     <p class="tbl-note">※ 일반 미터 택시는 22~04시 심야할증이 20~40% 붙어 같은 구간이 7만~9만 원대까지 올라갑니다. 정액(인터내셔널) 택시는 통행료·할증이 포함된 구역 요금제입니다.</p>
   </div>
 </section>
@@ -804,11 +823,11 @@ td .muted{color:var(--ink-mute);font-size:12.5px}
           <table style="min-width:0">
             <thead><tr><th scope="col">구역</th><th scope="col">대표 지역</th><th scope="col">중형</th><th scope="col">모범·대형</th></tr></thead>
             <tbody>
-              <tr><th scope="row">A</th><td>강서</td><td>70,000원</td><td>100,000원</td></tr>
-              <tr><th scope="row">B</th><td>마포·영등포·서대문</td><td>75,000원</td><td>110,000원</td></tr>
-              <tr><th scope="row">C</th><td>용산·중구·종로</td><td>85,000원</td><td>120,000원</td></tr>
-              <tr><th scope="row">D</th><td>강남·서초·성동</td><td>90,000원</td><td>130,000원</td></tr>
-              <tr><th scope="row">E</th><td>송파·강동·광진</td><td>95,000원</td><td>140,000원</td></tr>
+              <tr><th scope="row">A</th><td data-label="대표 지역">강서</td><td data-label="중형">70,000원</td><td data-label="모범·대형">100,000원</td></tr>
+              <tr><th scope="row">B</th><td data-label="대표 지역">마포·영등포·서대문</td><td data-label="중형">75,000원</td><td data-label="모범·대형">110,000원</td></tr>
+              <tr><th scope="row">C</th><td data-label="대표 지역">용산·중구·종로</td><td data-label="중형">85,000원</td><td data-label="모범·대형">120,000원</td></tr>
+              <tr><th scope="row">D</th><td data-label="대표 지역">강남·서초·성동</td><td data-label="중형">90,000원</td><td data-label="모범·대형">130,000원</td></tr>
+              <tr><th scope="row">E</th><td data-label="대표 지역">송파·강동·광진</td><td data-label="중형">95,000원</td><td data-label="모범·대형">140,000원</td></tr>
             </tbody>
           </table>
         </div>
@@ -822,8 +841,8 @@ td .muted{color:var(--ink-mute);font-size:12.5px}
       <div class="card card-quiet"><h3>3인 이상</h3><p>1인당으로 나누면 정액 택시가 AREX 직통보다 쌀 수 있습니다. 계산기에서 인원을 바꿔 확인하세요.</p></div>
     </div>
 
-    <div class="aff-box" style="margin-top:16px">
-      <h4>공항 이동 예약</h4>
+    <div class="aff-box aff-line" data-v11="aff" style="margin-top:16px">
+      <h4><span class="v11-aff-tag">제휴 링크</span>공항 이동 예약</h4>
       <p>픽업·리무진 표는 판매처마다 취소 규정이 다릅니다. 아래 버튼은 제휴 링크입니다.</p>
       <div class="aff-grid">
         <a class="btn btn-aff" data-aff="klook" href="https://www.klook.com/ko/" target="_blank" rel="sponsored noopener noreferrer">공항 픽업·교통 보기</a>
@@ -1177,5 +1196,6 @@ window.AFFILIATE_CONFIG = {
 </script>
 
 <script data-modu-langstore="1">(function(){try{document.addEventListener("click",function(e){var a=e.target&&e.target.closest?e.target.closest(".lang-mini a"):null;if(!a)return;var c="";var h=(a.getAttribute("hreflang")||"").toLowerCase();if(h)c=h.split("-")[0];if(["ko","en","ja","zh","th"].indexOf(c)<0){var href=a.getAttribute("href")||"";var m=href.match(/\/(en|ja|zh|th)\//);if(m)c=m[1];else{var t=(a.textContent||"").trim();var mm={"KO":"ko","EN":"en","JA":"ja","ZH":"zh","TH":"th","한국어":"ko","日本語":"ja","中文":"zh","ไทย":"th"};if(mm[t])c=mm[t];}}if(["ko","en","ja","zh","th"].indexOf(c)>=0&&window.localStorage)window.localStorage.setItem("modu_lang",c);},true);}catch(err){}})();</script>
+<script src="../../v11.js" defer></script>
 </body>
 </html>

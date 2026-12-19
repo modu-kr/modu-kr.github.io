@@ -494,6 +494,7 @@ td .muted{color:var(--ink-mute);font-size:12.5px}
 .grid-2>*,.grid-3>*,.grid-4>*{min-width:0}
 .card .tbl-wrap{max-width:100%}
 </style>
+<link rel="stylesheet" href="../../v11.css">
 </head>
 <body>
 <a class="sr-only" href="#main">본문으로 바로가기</a>
@@ -530,6 +531,23 @@ td .muted{color:var(--ink-mute);font-size:12.5px}
       <p class="lead">수완나품·돈무앙·다낭 공항에서 시내와 호이안까지. 공항철도·버스·택시·그랩과 사전 픽업을 요금·시간·짐 기준으로 비교했습니다. 수치는 2026년 12월 공개 자료 기준입니다.</p>
     </div>
     <ul class="hero-stats"><li><b>45밧</b><span>수완나품 ARL 파야타이</span></li><li><b>33밧</b><span>돈무앙 SRT 레드라인</span></li><li><b>$2~5</b><span>다낭 시내 그랩·택시</span></li><li><b>8곳</b><span>비교한 이동 수단</span></li></ul>
+  </div>
+</section>
+<div class="wrap v11-byline" data-v11="byline">
+  <p class="v11-updated">업데이트 2026-12-19 · 읽는 시간 5분 · 가격 확인일 2026-12-19 · 편집 모두의 여행·나들이</p>
+  <p class="v11-affline"><span class="v11-aff-tag">제휴 링크</span>이 페이지에는 제휴 링크가 포함되어 있습니다. 예약 시 추가 비용 없이 사이트가 수수료를 받을 수 있습니다. <a href="../../disclosure/">고지 보기 →</a></p>
+</div>
+<section class="section tight v11-answer-sec" aria-label="30초 결론" data-v11="answer">
+  <div class="wrap">
+    <div class="v11-answer">
+      <p class="v11-answer-badge">30초 결론</p>
+      <ol class="v11-answer-list">
+        <li><span class="n">01</span><p>방콕 수완나품·돈무앙 공항과 다낭 공항에서 시내·호이안까지 가는 방법을 비교합니다.</p></li>
+        <li><span class="n">02</span><p>45밧 — 수완나품 ARL 파야타이 · 33밧 — 돈무앙 SRT 레드라인</p></li>
+        <li><span class="n">03</span><p>공항철도·버스·택시·그랩 요금과 시간, 사전 예약 픽업(Klook·Welcome Pickups·Kiwitaxi) 추적 링크까지 한 표에 정리했습니다.</p></li>
+      </ol>
+      <nav class="v11-answer-links"><a href="#decision">핵심 섹션으로 →</a><a href="#faq">FAQ →</a><a href="#more">관련 페이지 →</a></nav>
+    </div>
   </div>
 </section>
 <section class="section tight" id="decision">
@@ -582,14 +600,15 @@ td .muted{color:var(--ink-mute);font-size:12.5px}
           <tr><th scope="col">수단</th><th scope="col">요금</th><th scope="col">소요 시간</th><th scope="col">운영</th><th scope="col">추천</th></tr>
         </thead>
         <tbody>
-          <tr><th scope="row">Airport Rail Link (ARL)</th><td><b>15~45밧</b><br>(파야타이 45밧)</td><td>약 27~30분</td><td>05:30~24:00</td><td>짐이 가볍고 BTS·MRT 환승</td></tr>
-          <tr><th scope="row">공식 택시</th><td>약 <b>400~575밧</b><br>(미터+50밧+톨)</td><td>45~60분</td><td>24시간</td><td>2인 이상, 문 앞까지</td></tr>
-          <tr><th scope="row">Grab·Bolt</th><td>400~600밧+톨</td><td>45~60분</td><td>24시간</td><td>택시 줄이 길 때</td></tr>
-          <tr><th scope="row">S1 버스 (카오산)</th><td>60밧</td><td>80~100분</td><td>06:00~20:00</td><td>카오산·구시가</td></tr>
-          <tr><th scope="row">사전 예약 픽업</th><td>세단 €25~ (Welcome Pickups)<br>$30~ (Kiwitaxi)</td><td>40~60분</td><td>24시간</td><td>새벽 도착, 영어 기사</td></tr>
+          <tr><th scope="row">Airport Rail Link (ARL)</th><td data-label="요금"><b>15~45밧</b><br>(파야타이 45밧)</td><td data-label="소요 시간">약 27~30분</td><td data-label="운영">05:30~24:00</td><td data-label="추천">짐이 가볍고 BTS·MRT 환승</td></tr>
+          <tr><th scope="row">공식 택시</th><td data-label="요금">약 <b>400~575밧</b><br>(미터+50밧+톨)</td><td data-label="소요 시간">45~60분</td><td data-label="운영">24시간</td><td data-label="추천">2인 이상, 문 앞까지</td></tr>
+          <tr><th scope="row">Grab·Bolt</th><td data-label="요금">400~600밧+톨</td><td data-label="소요 시간">45~60분</td><td data-label="운영">24시간</td><td data-label="추천">택시 줄이 길 때</td></tr>
+          <tr><th scope="row">S1 버스 (카오산)</th><td data-label="요금">60밧</td><td data-label="소요 시간">80~100분</td><td data-label="운영">06:00~20:00</td><td data-label="추천">카오산·구시가</td></tr>
+          <tr><th scope="row">사전 예약 픽업</th><td data-label="요금">세단 €25~ (Welcome Pickups)<br>$30~ (Kiwitaxi)</td><td data-label="소요 시간">40~60분</td><td data-label="운영">24시간</td><td data-label="추천">새벽 도착, 영어 기사</td></tr>
         </tbody>
       </table>
     </div>
+    <p class="v11-tbl-src">확인일 2026-12-19 · 공식 안내·판매처 공시 기준 참고값</p>
     <p class="tbl-note">※ 2026년 12월 공개된 공식·언론 자료 기준입니다. 택시 요금은 교통 상황·목적지·톨에 따라 달라집니다. ARL은 2025년 11월부터 컨택리스 카드로도 탈 수 있습니다.</p>
     <div class="grid-2" style="margin-top:16px">
       <div class="card">
@@ -629,14 +648,15 @@ td .muted{color:var(--ink-mute);font-size:12.5px}
           <tr><th scope="col">수단</th><th scope="col">요금</th><th scope="col">소요 시간</th><th scope="col">운영</th><th scope="col">추천</th></tr>
         </thead>
         <tbody>
-          <tr><th scope="row">SRT 레드라인</th><td><b>33밧</b></td><td>16~20분</td><td>약 05:00~24:00</td><td>끄룽텝 아피왓 중앙역 (MRT 환승)</td></tr>
-          <tr><th scope="row">A1 버스</th><td>30밧</td><td>30~60분</td><td>약 06:00~24:00</td><td>BTS 모칫·북부 버스터미널</td></tr>
-          <tr><th scope="row">A2 버스</th><td>30밧</td><td>30~60분</td><td>약 06:00~24:00</td><td>빅토리 몬뉴먼트</td></tr>
-          <tr><th scope="row">A3·A4 버스</th><td>50밧</td><td>45~70분</td><td>약 06:00~23:00</td><td>룸피니 / 카오산</td></tr>
-          <tr><th scope="row">공식 택시</th><td>미터+50밧+톨<br>약 360밧</td><td>30~70분</td><td>24시간</td><td>문 앞까지</td></tr>
+          <tr><th scope="row">SRT 레드라인</th><td data-label="요금"><b>33밧</b></td><td data-label="소요 시간">16~20분</td><td data-label="운영">약 05:00~24:00</td><td data-label="추천">끄룽텝 아피왓 중앙역 (MRT 환승)</td></tr>
+          <tr><th scope="row">A1 버스</th><td data-label="요금">30밧</td><td data-label="소요 시간">30~60분</td><td data-label="운영">약 06:00~24:00</td><td data-label="추천">BTS 모칫·북부 버스터미널</td></tr>
+          <tr><th scope="row">A2 버스</th><td data-label="요금">30밧</td><td data-label="소요 시간">30~60분</td><td data-label="운영">약 06:00~24:00</td><td data-label="추천">빅토리 몬뉴먼트</td></tr>
+          <tr><th scope="row">A3·A4 버스</th><td data-label="요금">50밧</td><td data-label="소요 시간">45~70분</td><td data-label="운영">약 06:00~23:00</td><td data-label="추천">룸피니 / 카오산</td></tr>
+          <tr><th scope="row">공식 택시</th><td data-label="요금">미터+50밧+톨<br>약 360밧</td><td data-label="소요 시간">30~70분</td><td data-label="운영">24시간</td><td data-label="추천">문 앞까지</td></tr>
         </tbody>
       </table>
     </div>
+    <p class="v11-tbl-src">확인일 2026-12-19 · 공식 안내·판매처 공시 기준 참고값</p>
     <p class="tbl-note">※ 버스는 T1 1층 6번 게이트, T2 1층 12번 게이트에서 탑니다. 노선별 운행 시간은 공항·뉴스 자료마다 조금 달라 대략값으로 적었습니다.</p>
   </div>
 </section>
@@ -656,13 +676,14 @@ td .muted{color:var(--ink-mute);font-size:12.5px}
           <tr><th scope="col">구간</th><th scope="col">거리</th><th scope="col">그랩·택시</th><th scope="col">사전 픽업</th><th scope="col">시간</th></tr>
         </thead>
         <tbody>
-          <tr><th scope="row">다낭 시내</th><td>2~3km</td><td><b>60,000~120,000동</b></td><td>차량 18만 동~ / Welcome Pickups €10~</td><td>5~15분</td></tr>
-          <tr><th scope="row">미케비치</th><td>도심과 비슷</td><td><b>100,000~150,000동</b></td><td>차량 18만 동~</td><td>5~15분</td></tr>
-          <tr><th scope="row">호이안</th><td>약 30km</td><td>250,000~450,000동</td><td>300,000~600,000동 (Kiwitaxi $31~)</td><td>40~60분</td></tr>
-          <tr><th scope="row">바나힐</th><td>약 45분</td><td>—</td><td>약 419,000동~</td><td>약 45분</td></tr>
+          <tr><th scope="row">다낭 시내</th><td data-label="거리">2~3km</td><td data-label="그랩·택시"><b>60,000~120,000동</b></td><td data-label="사전 픽업">차량 18만 동~ / Welcome Pickups €10~</td><td data-label="시간">5~15분</td></tr>
+          <tr><th scope="row">미케비치</th><td data-label="거리">도심과 비슷</td><td data-label="그랩·택시"><b>100,000~150,000동</b></td><td data-label="사전 픽업">차량 18만 동~</td><td data-label="시간">5~15분</td></tr>
+          <tr><th scope="row">호이안</th><td data-label="거리">약 30km</td><td data-label="그랩·택시">250,000~450,000동</td><td data-label="사전 픽업">300,000~600,000동 (Kiwitaxi $31~)</td><td data-label="시간">40~60분</td></tr>
+          <tr><th scope="row">바나힐</th><td data-label="거리">약 45분</td><td data-label="그랩·택시">—</td><td data-label="사전 픽업">약 419,000동~</td><td data-label="시간">약 45분</td></tr>
         </tbody>
       </table>
     </div>
+    <p class="v11-tbl-src">확인일 2026-12-19 · 공식 안내·판매처 공시 기준 참고값</p>
     <p class="tbl-note">※ 베트남 관광 공식·현지 자료(2026년 12월) 기준입니다. 그랩·Xanh SM 앱 요금은 수요·날씨·시간에 따라 달라집니다.</p>
     <div class="grid-2" style="margin-top:16px">
       <div class="card">
@@ -701,12 +722,13 @@ td .muted{color:var(--ink-mute);font-size:12.5px}
           <tr><th scope="col">업체</th><th scope="col">방콕 수완나품</th><th scope="col">다낭</th><th scope="col">특징</th></tr>
         </thead>
         <tbody>
-          <tr><th scope="row">Klook</th><td>상품별 상이</td><td>상품별 상이</td><td>공항 픽업 상품 다수, 한국어 결제·쿠폰</td></tr>
-          <tr><th scope="row">Welcome Pickups</th><td>세단 <b>€25~</b> (야간 €30)</td><td><b>€10~</b></td><td>영어 기사, 비행기 모니터링, 도착장 미팅</td></tr>
-          <tr><th scope="row">Kiwitaxi</th><td><b>$30~</b></td><td><b>$31~</b></td><td>차종 선택, 고정 요금, 공항 대기 포함</td></tr>
+          <tr><th scope="row">Klook</th><td data-label="방콕 수완나품">상품별 상이</td><td data-label="다낭">상품별 상이</td><td data-label="특징">공항 픽업 상품 다수, 한국어 결제·쿠폰</td></tr>
+          <tr><th scope="row">Welcome Pickups</th><td data-label="방콕 수완나품">세단 <b>€25~</b> (야간 €30)</td><td data-label="다낭"><b>€10~</b></td><td data-label="특징">영어 기사, 비행기 모니터링, 도착장 미팅</td></tr>
+          <tr><th scope="row">Kiwitaxi</th><td data-label="방콕 수완나품"><b>$30~</b></td><td data-label="다낭"><b>$31~</b></td><td data-label="특징">차종 선택, 고정 요금, 공항 대기 포함</td></tr>
         </tbody>
       </table>
     </div>
+    <p class="v11-tbl-src">확인일 2026-12-19 · 공식 안내·판매처 공시 기준 참고값</p>
     <p class="tbl-note">※ 차종·시간·목적지에 따라 달라지며, 최종 금액은 각 사 예약 화면에서 확인하세요.</p>
     <p class="note" style="margin-top:12px">Welcome Pickups 다낭 시내 이동은 €10부터, 방콕은 세단 €25 수준입니다. Kiwitaxi는 방콕 공항→시내 $30부터, 다낭 공항→시내 $31부터가 표시되어 있었습니다.</p>
   </div>
@@ -738,8 +760,8 @@ td .muted{color:var(--ink-mute);font-size:12.5px}
         <p>아래 버튼은 모두 제휴 추적 링크입니다. 예약 전에 각 사이트에서 최종 가격과 조건을 확인하세요.</p>
       </div>
     </div>
-    <div class="aff-box" style="margin-top:16px">
-      <h4>공항 픽업·이동 예약</h4>
+    <div class="aff-box aff-line" data-v11="aff" style="margin-top:16px">
+      <h4><span class="v11-aff-tag">제휴 링크</span>공항 픽업·이동 예약</h4>
       <p>제휴 링크를 통해 예약하면 이 사이트가 수수료를 받을 수 있으며, 이용자 추가 비용은 없습니다.</p>
       <div class="aff-grid">
         <a class="btn btn-aff" href="https://www.klook.com/ko/destination/c4-bangkok/?aid=148742" target="_blank" rel="sponsored noopener noreferrer">Klook 방콕 공항 픽업·투어</a>
@@ -866,5 +888,6 @@ td .muted{color:var(--ink-mute);font-size:12.5px}
 </footer>
 
 <script data-modu-langstore="1">(function(){try{document.addEventListener("click",function(e){var a=e.target&&e.target.closest?e.target.closest(".lang-mini a"):null;if(!a)return;var c="";var h=(a.getAttribute("hreflang")||"").toLowerCase();if(h)c=h.split("-")[0];if(["ko","en","ja","zh","th"].indexOf(c)<0){var href=a.getAttribute("href")||"";var m=href.match(/\/(en|ja|zh|th)\//);if(m)c=m[1];else{var t=(a.textContent||"").trim();var mm={"KO":"ko","EN":"en","JA":"ja","ZH":"zh","TH":"th","한국어":"ko","日本語":"ja","中文":"zh","ไทย":"th"};if(mm[t])c=mm[t];}}if(["ko","en","ja","zh","th"].indexOf(c)>=0&&window.localStorage)window.localStorage.setItem("modu_lang",c);},true);}catch(err){}})();</script>
+<script src="../../v11.js" defer></script>
 </body>
 </html>
