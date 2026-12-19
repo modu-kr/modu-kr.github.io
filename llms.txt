@@ -3,16 +3,16 @@
 > 국내 5곳·해외 7곳, 모두 12개 도시 여행 가이드(제주, 부산, 강릉·속초, 도쿄, 오사카·교토, 다낭, 방콕, 경주, 여수, 후쿠오카, 삿포로, 타이베이)의 날짜별 일정, 1인 예상 경비, 추천 숙소 지역,
 > 필수 티켓 체크리스트를 정리한 여행 매거진입니다. 홈에서는 여행지를 고르면 Klook 공식 위젯의 실시간 투어·티켓 상품 카드와
 > Klook 공식 통합 검색, Aviasales 항공권 검색, Airalo eSIM 검색, Trip.com 호텔 검색이 연결되며, 경비 시뮬레이터·교통패스 본전 계산기·가이드가 있습니다.
-> 기준일: 2026-12-18 (KST). 모든 금액은 2인 1실·표준 일정 기준 1인 추정치이며 실제 예약 가격과 다릅니다.
+> 기준일: 2026-12-19 (KST). 모든 금액은 2인 1실·표준 일정 기준 1인 추정치이며 실제 예약 가격과 다릅니다.
 
 주요 사실:
 - 코스 12개 = 국내 5(제주 2박3일, 부산 1박2일, 강릉·속초 1박2일, 경주 1박 2일, 여수 2박 3일) + 해외 7(도쿄 3박4일, 오사카·교토 3박4일, 다낭 4박5일, 방콕 4박5일, 후쿠오카 2박 3일, 삿포로 3박 4일, 타이베이 3박 4일)
 - 1인 예상 경비: 제주 47만 원 / 부산 31만 원 / 강릉·속초 23.6만 원 / 도쿄 122만 원 / 오사카·교토 106.5만 원 / 다낭 102.5만 원 / 방콕 106만 원 / 경주 26만 원 / 여수 42.1만 원 / 후쿠오카 68.5만 원 / 삿포로 117만 원 / 타이베이 73.5만 원
 - 공식 파트너 위젯(홈): Klook 도시별 실시간 투어·티켓 상품 카드(12개 도시 선택), Klook 통합 검색(투어·철도패스·eSIM·교통), Aviasales 항공권 검색, Airalo eSIM 검색, Trip.com 호텔 검색(5개 언어 전환)
 - 무료 도구: 경비 시뮬레이터(항목별), 공항↔시내 비교, 교통패스 본전 계산기, 준비물 6종 체크리스트
-- 롱테일 가이드 13종: 한국 eSIM, 인천공항→서울, 일본 eSIM, 비짓재팬웹, 일본 면세(리펀드), 여행자보험, 공항 심야버스·리무진, 일본 교통카드, 도쿄 서브웨이 티켓, 오사카 USJ, 제주 렌터카 자차, 태국 TDAC, 베트남 입국
-- 다국어 가이드 24편: 한국 eSIM·인천공항→서울·비짓재팬웹·일본 면세·오사카 USJ·도쿄 서브웨이 티켓을 English/日本語/中文/ไทย로 각각
-- 언어: 한국어 / English / 日本語 / 中文(간체) / ไทย (언어별 정적 페이지 78개, 언어당 21개)
+- 롱테일 가이드 16종: 한국 eSIM, 인천공항→서울, 일본 eSIM, 비짓재팬웹, 일본 면세(리펀드), 여행자보험, 공항 심야버스·리무진, 일본 교통카드, 도쿄 서브웨이 티켓, 오사카 USJ, 제주 렌터카 자차, 태국 TDAC, 베트남 입국, 도쿄·오사카 숙소 지역·호텔 가격대, 일본·동남아 eSIM 3사 비교(Airalo·Saily·Yesim), 방콕·다낭 공항 픽업·이동 비교
+- 다국어 가이드 39편: 한국 eSIM·인천공항→서울·비짓재팬웹·일본 면세·오사카 USJ·도쿄 서브웨이 티켓 + 도쿄·오사카 숙소 지역·일본·동남아 eSIM 3사 비교·방콕·다낭 공항 픽업·이동을 English/日本語/中文/ไทย로 각각
+- 언어: 한국어 / English / 日本語 / 中文(간체) / ไทย (언어별 정적 페이지 96개, 언어당 24개)
 - 사진: 기존 7개 도시는 Wikimedia Commons(CC0·PD·CC BY·CC BY-SA), 신규 5개 도시는 이미지 생성 AI (실존 인물·타사 로고 없음)
 
 ## 페이지
@@ -31,13 +31,16 @@
 - [일본 면세·리펀드 가이드](https://modu-kr.github.io/guides/japan-tax-free/): 2026-11-01 시행 출국 환급 방식, 세전 5,000엔 기준, 90일 반출, 세관 그린·레드 판정, 환급 계산기
 - [해외여행자보험 체크리스트](https://modu-kr.github.io/guides/travel-insurance-checklist/): 해외 의료비·실손 관계, 휴대품 1개당 20만 원 한도, 항공기 지연 2·4시간 기준, 청구 서류
 - [인천공항 심야버스·리무진 비교](https://modu-kr.github.io/guides/seoul-airport-limousine/): N6000·N6002·N6701·N6703 요금과 터미널별 시각, AREX 첫차·막차, 정액 택시 구간 요금
-- [가이드·도구 전체](https://modu-kr.github.io/guides/): 13개 가이드와 계산기 2개를 카테고리별로 정리한 허브
+- [가이드·도구 전체](https://modu-kr.github.io/guides/): 16개 가이드와 계산기 2개를 카테고리별로 정리한 허브
 - [일본 교통카드(스이카·파스모·이코카)](https://modu-kr.github.io/guides/japan-ic-card/): 애플월렛 모바일 vs Welcome Suica·TOURIST PASMO 실물, 보증금·유효기간·환불 차이 (2026-12 기준)
 - [도쿄 서브웨이 티켓 24·48·72시간](https://modu-kr.github.io/guides/tokyo-subway-pass/): 1,000·1,500·2,000엔, IC 178~324엔과 본전 계산기, QR 발권
 - [오사카 USJ 입장권·익스프레스 패스](https://modu-kr.github.io/guides/osaka-usj-express/): 스튜디오 패스 8,400엔~, 익스프레스 4 6,800엔~, 닌텐도월드 확약·정리권 규칙
 - [제주 렌터카 자차보험](https://modu-kr.github.io/guides/jeju-rental-car/): 2026-09-16 시행 제주도 규칙의 일반·고급·완전면책, 21·26세 자격, 겨울 통제·우도 제한
 - [태국 TDAC·무비자 90일](https://modu-kr.github.io/guides/thailand-tdac/): 무료 TDAC D-3 계산기, 450바트 관광세 승인 현황, 공항철도·그랩·환전
 - [베트남 입국·e비자(다낭)](https://modu-kr.github.io/guides/vietnam-entry/): 45일 무비자 판정 계산기, e비자 25·50달러, 다낭공항 버스·택시·그랩
+- [도쿄·오사카 숙소 지역 추천](https://modu-kr.github.io/guides/tokyo-osaka-hotel-area/): 도쿄 5개·오사카 4개 지역 1박 시세, 공항 접근, 동선, Trip.com 호텔 검색
+- [일본·동남아 eSIM 3사 비교](https://modu-kr.github.io/guides/esim-comparison/): Airalo·Saily·Yesim 일본·태국·베트남 요금·통신망·무제한 조건
+- [방콕·다낭 공항 픽업·이동 비교](https://modu-kr.github.io/guides/bangkok-danang-airport-transfer/): 수완나품·돈무앙·다낭 공항 철도·버스·택시·그랩·사전 픽업 요금과 시간
 
 ## 도시별 개별 가이드 (독립 페이지)
 - [제주 2박3일](https://modu-kr.github.io/jeju/): 힐링 · 자연 · 드라이브 · 1인 45~75만 원 · 렌터카 또는 광역버스
@@ -110,7 +113,7 @@
 - [ซัปโปโร 3 คืน 4 วัน — ตารางเดินทาง งบประมาณ ที่พัก และทริปฤดูหนาว](https://modu-kr.github.io/th/sapporo/)
 - [ไทเป 3 คืน 4 วัน — ตารางเดินทาง งบประมาณ ที่พัก และตลาดกลางคืน](https://modu-kr.github.io/th/taipei/)
 
-## 다국어 가이드 (English · 日本語 · 中文 · ไทย × 6편)
+## 다국어 가이드 (English · 日本語 · 中文 · ไทย × 9편)
 
 - [Korea eSIM &amp; SIM guide (2026) — unlimited vs metered](https://modu-kr.github.io/en/guides/korea-esim/): Korea eSIM and SIM cards compared: SKT, KT and LG U+ prices, unlimited vs daily vs total-data plans, airport pickup vs QR, and what to check before you install.
 - [Incheon Airport to Seoul (2026) — AREX, limousine, taxi](https://modu-kr.github.io/en/guides/incheon-to-seoul/): Incheon Airport to Seoul compared: AREX express ₩13,000 in 43 min, all-stop ₩4,750, limousine ₩17,000, flat-fare taxi ₩70,000–95,000, with an instant pick for your group.
@@ -137,6 +140,18 @@
 - [คู่มือตั๋ว USJ และ Express Pass (2026) — กติกาเข้าพื้นที่ Nintendo World](https://modu-kr.github.io/th/guides/osaka-usj-express/): Universal Studios Japan: เทียบ Studio Pass 1 วัน เริ่ม 8,400 เยน กับ Universal Express Pass (4 เริ่ม 6,800 เยน, 7 เริ่ม 14,100 เยน) กติกาการรับประกันเข้าพื้นที่ Super Nintendo World คิวอัจฉริยะและลอตเตอรี ช่วงเวลาเปิดขาย และเครื่องคิดงบ
 - [ตั๋วรถไฟใต้ดินโตเกียว 24/48/72 ชั่วโมง (2026) — คำนวณความคุ้ม](https://modu-kr.github.io/th/guides/tokyo-subway-pass/): Tokyo Subway Ticket ราคา 1,000 / 1,500 / 2,000 เยน สำหรับ 24, 48, 72 ชั่วโมง ค่าโดยสาร Tokyo Metro และ Toei เริ่ม 178 เยน นั่งวันละกี่ครั้งจึงคุ้ม ตั๋ว QR จุดซื้อและเงื่อนไขคืนเงิน พร้อมเครื่องคิดเลข
 
+- [Tokyo & Osaka hotel areas — where to stay and what it costs (Dec 2026)](https://modu-kr.github.io/en/guides/tokyo-osaka-hotel-area/): Tokyo 5 areas and Osaka 4 areas compared on nightly hotel prices, airport access and routes; Trip.com hotel links.
+- [Japan & Southeast Asia eSIM compared — Airalo, Saily, Yesim (Dec 2026)](https://modu-kr.github.io/en/guides/esim-comparison/): Japan, Thailand and Vietnam eSIM prices, networks, hotspot, activation windows and top-ups for Airalo, Saily and Yesim.
+- [Bangkok & Da Nang airport transfer guide — Suvarnabhumi, Don Mueang, Da Nang (Dec 2026)](https://modu-kr.github.io/en/guides/bangkok-danang-airport-transfer/): Airport rail, buses, taxis, Grab and pre-booked pickups from Suvarnabhumi, Don Mueang and Da Nang, with fares and times.
+- [東京・大阪の宿泊エリアおすすめ — ホテル料金相場・空港アクセス比較（2026年12月）](https://modu-kr.github.io/ja/guides/tokyo-osaka-hotel-area/): 東京5エリア・大阪4エリアの1泊相場、空港アクセス、観光動線を比較。Trip.comホテル検索へ。
+- [日本・東南アジア eSIM 3社比較 — Airalo·Saily·Yesim 料金と特徴（2026年12月）](https://modu-kr.github.io/ja/guides/esim-comparison/): 日本・タイ・ベトナムのeSIM料金、通信網、テザリング、有効期間、チャージを3社で比較。
+- [バンコク・ダナン 空港送迎・移動比較 — スワンナプーム・ドンムアン・ダナン空港（2026年12月）](https://modu-kr.github.io/ja/guides/bangkok-danang-airport-transfer/): スワンナプーム・ドンムアン・ダナン空港から市内・ホイアンへの料金と時間、事前送迎を比較。
+- [东京·大阪住宿区域推荐 — 酒店价位与机场交通比较（2026年12月）](https://modu-kr.github.io/zh/guides/tokyo-osaka-hotel-area/): 东京5区与大阪4区每晚酒店价位、机场交通与游览动线比较，并直连 Trip.com 酒店搜索。
+- [日本·东南亚 eSIM 三家对比 — Airalo·Saily·Yesim 价格与特点（2026年12月）](https://modu-kr.github.io/zh/guides/esim-comparison/): 日本、泰国、越南 eSIM 价格、网络、热点、激活期限与充值比较。
+- [曼谷·岘港机场接送与进城比较 — 素万那普·廊曼·岘港机场（2026年12月）](https://modu-kr.github.io/zh/guides/bangkok-danang-airport-transfer/): 素万那普、廊曼、岘港机场至市区与会安的快线、巴士、出租车、Grab 与预约接送。
+- [ที่พักโตเกียว·โอซาก้า แนะนำย่านและช่วงราคาโรงแรม (ธันวาคม 2026)](https://modu-kr.github.io/th/guides/tokyo-osaka-hotel-area/): เทียบ 5 ย่านโตเกียวและ 4 ย่านโอซาก้า ทั้งราคาต่อคืน การเดินทางจากสนามบิน และเส้นทางเที่ยว พร้อมลิงก์ Trip.com
+- [เทียบ eSIM ญี่ปุ่น·เอเชียตะวันออกเฉียงใต้ 3 เจ้า — Airalo·Saily·Yesim (ธันวาคม 2026)](https://modu-kr.github.io/th/guides/esim-comparison/): เทียบราคา eSIM ญี่ปุ่น ไทย เวียดนาม เครือข่าย ฮอตสปอต ระยะเปิดใช้งาน และการเติมเงิน
+- [เทียบการเดินทางจากสนามบินกรุงเทพฯ·ดานัง — สุวรรณภูมิ·ดอนเมือง·ดานัง (ธันวาคม 2026)](https://modu-kr.github.io/th/guides/bangkok-danang-airport-transfer/): เทียบรถไฟฟ้า รถเมล์ แท็กซี่ Grab และรถรับส่งล่วงหน้าจากสนามบินสุวรรณภูมิ ดอนเมือง ดานัง
 ## 코스별 요약
 ### 제주 (1인 약 47만 원)
 - Day 1 (도착 · 서부 해안): 제주공항 도착 → 렌터카 수령 또는 버스 탑승 → 애월 해안도로 드라이브, 바다 뷰 카페에서 여유 한 잔 → 한림읍 저녁 — 고등어구이 또는 흑돼지 → 애월·한림 숙소 체크인 후 노을 산책
@@ -331,7 +346,7 @@
 
 ## 자주 묻는 질문(요약)
 - 예상 경비는 2인 1실·표준 일정 기준 항목별 합계의 1인 추정치이며 2026년 12월 기준입니다.
-- 예약 버튼은 Klook·Trip.com(AID 11761380) 등 제휴 파트너 추적 링크와 Agoda·마이리얼트립 공식 홈으로 연결되며, 홈의 호텔 검색은 Trip.com 공식 위젯입니다.
+- 예약 버튼은 Klook·Trip.com(AID 11761380)·Airalo·Saily·KKday·Tiqets·Yesim·Welcome Pickups·Kiwitaxi 등 제휴 파트너 추적 링크로 연결되며, 홈의 호텔 검색은 Trip.com 공식 위젯입니다.
 - 숙박비는 객실 1박 기준, 3~4인은 객실 2실로 계산하며 식비는 박수+1일 전체에 1인 기준입니다.
 - 사이트는 실시간 가격·잔여 좌석을 표시하지 않으며, 결제 전 각 예약처에서 최종 확인이 필요합니다.
 

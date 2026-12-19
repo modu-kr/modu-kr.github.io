@@ -1,4 +1,4 @@
-# 모두의 여행·나들이 (modu-kr) — 전체 데이터 (2026-12-17 기준)
+# 모두의 여행·나들이 (modu-kr) — 전체 데이터 (2026-12-19 기준)
 
 12개 도시 코스의 일정·숙소 지역·티켓·경비·팁 전체와 도시 가이드 URL입니다. 모든 금액은 2인 1실·표준 일정 기준 1인 추정치입니다.
 
@@ -539,15 +539,18 @@
 - [일본 면세·리펀드 가이드](https://modu-kr.github.io/guides/japan-tax-free/): 2026-11-01 시행 리펀드 방식(매장 세금 포함 결제 → 출국 세관 확인 후 환급), 세전 5,000엔 이상·같은 날 같은 매장, 구매일부터 90일 이내 반출, 일반물품·소모품 구분과 50만 엔 한도 및 특별 포장 의무 폐지, 세관 단말기 그린·레드 판정, 비짓재팬웹 온라인 수속 7개 공항, 환급 수령 3가지 경로와 180일 등록, 환급액 계산기. 기준일 2026-12-17.
 - [해외여행자보험 체크리스트](https://modu-kr.github.io/guides/travel-insurance-checklist/): 기본계약(상해사망·후유장해)+선택 특약 구조, 해외 의료비 실손 특약과 국내 실손의 관계(원칙적으로 해외 의료비 미보장, 국내 담보는 비례보상), 휴대품 1개(1조·1쌍)당 20만 원·자기부담 1만 원·분실 제외, 항공기 지연 2시간·4시간 기준과 지수형·실손형, 수하물 6시간, 가입 마감 시점 차이, 청구 서류 7종, FAQ 8문항. 특정 상품·보험사 추천 없음. 기준일 2026-12-17.
 - [인천공항 심야버스·리무진 비교](https://modu-kr.github.io/guides/seoul-airport-limousine/): 서울행 심야버스 N6000·N6002(성인 17,000원)·N6701·N6703(18,000원), 제1·2터미널 출발 시각, AREX 직통 13,000원·43분(막차 T1 22:48·T2 22:40), 일반열차 4,750원·59분(막차 T1 23:38·T2 23:32), 공항리무진 6001·6002 17,000원·6003 16,000원, 인천공항↔서울 정액 택시 구간 요금(A 70,000~E 95,000원, 통행료 포함), 도착 시각·터미널·목적지 기반 추천 계산기. 기준일 2026-12-17.
-- [가이드·도구 전체](https://modu-kr.github.io/guides/): 13개 가이드와 계산기 2개를 카테고리(일본 교통·동남아 입국·한국 도착·제주·보험)별 카드로 정리한 허브. 각 카드에 대상·핵심 수치·기준일 표기.
+- [가이드·도구 전체](https://modu-kr.github.io/guides/): 16개 가이드와 계산기 2개를 카테고리(일본 교통·동남아 입국·한국 도착·제주·보험)별 카드로 정리한 허브. 각 카드에 대상·핵심 수치·기준일 표기.
 - [일본 교통카드(스이카·파스모·이코카)](https://modu-kr.github.io/guides/japan-ic-card/): 애플월렛 모바일 발급과 Welcome Suica·TOURIST PASMO 실물 카드의 가격·보증금·유효기간·환불 차이, 안드로이드 제약(일본 외 발급 불가 기종), 충전·잔액 정리, 교통카드 추천 위젯. 기준일 2026-12-17.
 - [도쿄 서브웨이 티켓 24·48·72시간](https://modu-kr.github.io/guides/tokyo-subway-pass/): 1,000·1,500·2,000엔 가격, 도쿄 메트로 IC 운임 178~324엔, 하루 탑승 횟수로 계산하는 본전 계산기, QR 발권·구매처·환불 조건, JR이 적용되지 않는 이유. 기준일 2026-12-17.
 - [오사카 USJ 입장권·익스프레스 패스](https://modu-kr.github.io/guides/osaka-usj-express/): 1데이 스튜디오 패스 8,400엔~, 유니버설 익스프레스 패스 4 6,800엔~·7 14,100엔~, 슈퍼 닌텐도 월드 입장 확약·정리권·추첨권 규칙, 예약 시기와 예산 계산기. 기준일 2026-12-17.
 - [제주 렌터카 자차보험](https://modu-kr.github.io/guides/jeju-rental-car/): 2026-09-16 시행 제주특별자치도 자동차 대여약관 규칙 — 일반·고급·완전면책의 자기부담금(50만·100만·0원)과 보장 한도(500만·1,500만·전액), 단독사고·휴차료 차이, 만 21·26세 자격, 겨울 1100도로 통제와 우도 반입 제한, 자차 부담 계산기. 기준일 2026-12-17.
 - [태국 TDAC·무비자 90일](https://modu-kr.github.io/guides/thailand-tdac/): 무료 TDAC(도착 3일 이내 제출) D-3 계산기, 한국 여권 협정 90일 무비자, 여권 6개월·현금 2만 바트 기준, 450바트 관광세 승인 현황, 수완나품 공항철도 45바트, 그랩·환전·결제. 기준일 2026-12-17.
+- [도쿄·오사카 숙소 지역 추천](https://modu-kr.github.io/guides/tokyo-osaka-hotel-area/): 도쿄 5개·오사카 4개 지역의 1박 시세, 공항 접근, 예약 전 확인 5가지, FAQ, Trip.com 호텔 추적 링크.
+- [일본·동남아 eSIM 3사 비교](https://modu-kr.github.io/guides/esim-comparison/): Airalo·Saily·Yesim의 일본·태국·베트남 요금표, 통신망·핫스팟·활성화 기간·충전 비교, FAQ, 공식 추적 링크.
+- [방콕·다낭 공항 픽업·이동 비교](https://modu-kr.github.io/guides/bangkok-danang-airport-transfer/): 수완나품·돈무앙·다낭 공항의 철도·버스·택시·그랩 요금과 시간, 사전 픽업 비교(Klook·Welcome Pickups·Kiwitaxi), FAQ.
 - [베트남 입국·e비자(다낭)](https://modu-kr.github.io/guides/vietnam-entry/): 2028-03까지 45일 무비자 판정 계산기, 46일 이상 90일 e비자(단수 25달러·복수 50달러), 다낭공항 버스·택시·그랩 요금, 환전·유심, 여권 6개월 규칙. 기준일 2026-12-17.
 
-## 다국어 가이드 24편 (English · 日本語 · 中文 · ไทย)
+## 다국어 가이드 39편 (English · 日本語 · 中文 · ไทย)
 
 - [Korea eSIM &amp; SIM guide (2026) — unlimited vs metered](https://modu-kr.github.io/en/guides/korea-esim/): Korea eSIM and SIM cards compared: SKT, KT and LG U+ prices, unlimited vs daily vs total-data plans, airport pickup vs QR, and what to check before you install.
 - [Incheon Airport to Seoul (2026) — AREX, limousine, taxi](https://modu-kr.github.io/en/guides/incheon-to-seoul/): Incheon Airport to Seoul compared: AREX express ₩13,000 in 43 min, all-stop ₩4,750, limousine ₩17,000, flat-fare taxi ₩70,000–95,000, with an instant pick for your group.
@@ -573,6 +576,19 @@
 - [东京地铁通票 24/48/72 小时（2026）— 回本计算](https://modu-kr.github.io/zh/guides/tokyo-subway-pass/): Tokyo Subway Ticket 为 24 小时 ¥1,000、48 小时 ¥1,500、72 小时 ¥2,000。东京 Metro 与都营票价 ¥178 起，一天坐几次回本、QR 领票、购买地点与退款，附计算器。
 - [คู่มือตั๋ว USJ และ Express Pass (2026) — กติกาเข้าพื้นที่ Nintendo World](https://modu-kr.github.io/th/guides/osaka-usj-express/): Universal Studios Japan: เทียบ Studio Pass 1 วัน เริ่ม 8,400 เยน กับ Universal Express Pass (4 เริ่ม 6,800 เยน, 7 เริ่ม 14,100 เยน) กติกาการรับประกันเข้าพื้นที่ Super Nintendo World คิวอัจฉริยะและลอตเตอรี ช่วงเวลาเปิดขาย และเครื่องคิดงบ
 - [ตั๋วรถไฟใต้ดินโตเกียว 24/48/72 ชั่วโมง (2026) — คำนวณความคุ้ม](https://modu-kr.github.io/th/guides/tokyo-subway-pass/): Tokyo Subway Ticket ราคา 1,000 / 1,500 / 2,000 เยน สำหรับ 24, 48, 72 ชั่วโมง ค่าโดยสาร Tokyo Metro และ Toei เริ่ม 178 เยน นั่งวันละกี่ครั้งจึงคุ้ม ตั๋ว QR จุดซื้อและเงื่อนไขคืนเงิน พร้อมเครื่องคิดเลข
+
+- [Tokyo & Osaka hotel areas — where to stay and what it costs (Dec 2026)](https://modu-kr.github.io/en/guides/tokyo-osaka-hotel-area/): Tokyo 5 areas and Osaka 4 areas compared on nightly hotel prices, airport access and routes; Trip.com hotel links.
+- [Japan & Southeast Asia eSIM compared — Airalo, Saily, Yesim (Dec 2026)](https://modu-kr.github.io/en/guides/esim-comparison/): Japan, Thailand and Vietnam eSIM prices, networks, hotspot, activation windows and top-ups for Airalo, Saily and Yesim.
+- [Bangkok & Da Nang airport transfer guide — Suvarnabhumi, Don Mueang, Da Nang (Dec 2026)](https://modu-kr.github.io/en/guides/bangkok-danang-airport-transfer/): Airport rail, buses, taxis, Grab and pre-booked pickups from Suvarnabhumi, Don Mueang and Da Nang, with fares and times.
+- [東京・大阪の宿泊エリアおすすめ — ホテル料金相場・空港アクセス比較（2026年12月）](https://modu-kr.github.io/ja/guides/tokyo-osaka-hotel-area/): 東京5エリア・大阪4エリアの1泊相場、空港アクセス、観光動線を比較。Trip.comホテル検索へ。
+- [日本・東南アジア eSIM 3社比較 — Airalo·Saily·Yesim 料金と特徴（2026年12月）](https://modu-kr.github.io/ja/guides/esim-comparison/): 日本・タイ・ベトナムのeSIM料金、通信網、テザリング、有効期間、チャージを3社で比較。
+- [バンコク・ダナン 空港送迎・移動比較 — スワンナプーム・ドンムアン・ダナン空港（2026年12月）](https://modu-kr.github.io/ja/guides/bangkok-danang-airport-transfer/): スワンナプーム・ドンムアン・ダナン空港から市内・ホイアンへの料金と時間、事前送迎を比較。
+- [东京·大阪住宿区域推荐 — 酒店价位与机场交通比较（2026年12月）](https://modu-kr.github.io/zh/guides/tokyo-osaka-hotel-area/): 东京5区与大阪4区每晚酒店价位、机场交通与游览动线比较，并直连 Trip.com 酒店搜索。
+- [日本·东南亚 eSIM 三家对比 — Airalo·Saily·Yesim 价格与特点（2026年12月）](https://modu-kr.github.io/zh/guides/esim-comparison/): 日本、泰国、越南 eSIM 价格、网络、热点、激活期限与充值比较。
+- [曼谷·岘港机场接送与进城比较 — 素万那普·廊曼·岘港机场（2026年12月）](https://modu-kr.github.io/zh/guides/bangkok-danang-airport-transfer/): 素万那普、廊曼、岘港机场至市区与会安的快线、巴士、出租车、Grab 与预约接送。
+- [ที่พักโตเกียว·โอซาก้า แนะนำย่านและช่วงราคาโรงแรม (ธันวาคม 2026)](https://modu-kr.github.io/th/guides/tokyo-osaka-hotel-area/): เทียบ 5 ย่านโตเกียวและ 4 ย่านโอซาก้า ทั้งราคาต่อคืน การเดินทางจากสนามบิน และเส้นทางเที่ยว พร้อมลิงก์ Trip.com
+- [เทียบ eSIM ญี่ปุ่น·เอเชียตะวันออกเฉียงใต้ 3 เจ้า — Airalo·Saily·Yesim (ธันวาคม 2026)](https://modu-kr.github.io/th/guides/esim-comparison/): เทียบราคา eSIM ญี่ปุ่น ไทย เวียดนาม เครือข่าย ฮอตสปอต ระยะเปิดใช้งาน และการเติมเงิน
+- [เทียบการเดินทางจากสนามบินกรุงเทพฯ·ดานัง — สุวรรณภูมิ·ดอนเมือง·ดานัง (ธันวาคม 2026)](https://modu-kr.github.io/th/guides/bangkok-danang-airport-transfer/): เทียบรถไฟฟ้า รถเมล์ แท็กซี่ Grab และรถรับส่งล่วงหน้าจากสนามบินสุวรรณภูมิ ดอนเมือง ดานัง
 
 ## 법적·안내 페이지
 - [ko 소개](https://modu-kr.github.io/about/): What the site is and how we estimate

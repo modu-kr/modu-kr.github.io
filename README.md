@@ -4,6 +4,7 @@
 
 - 라이브 사이트: https://modu-kr.github.io/
 - 호스팅: GitHub Pages (`main` / root, HTTPS)
+- 최신: v9 (2026-12-19) — 131 URL. 아고다 버튼 제거·Trip.com 호텔 추적 링크 전환, 도쿄·오사카 숙소 지역·일본·동남아 eSIM 3사·방콕·다낭 공항 이동 가이드 5개 언어 15페이지 추가
 
 ## 구성 (v4, 81개 URL)
 
