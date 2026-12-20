@@ -82,7 +82,7 @@
       "isPartOf": {
         "@id": "https://modu-kr.github.io/#website"
       },
-      "dateModified": "2026-12-19"
+      "dateModified": "2026-12-20"
     },
     {
       "@type": "ItemList",
@@ -550,6 +550,107 @@
     .stories-note { font-size:10px; text-align:left; }
     html[lang="th"] .story-line { line-height:1.55; }
   }
+
+  /* ---------- v17 travel trend ticker ---------- */
+  .tick { background:#0e5a54; color:#fff; overflow:hidden; position:relative; }
+  .tick-in { display:flex; align-items:center; gap:10px; max-width:1120px; margin:0 auto; padding:0 24px; height:38px; box-sizing:border-box; }
+  .tick-label { flex:none; display:inline-flex; align-items:center; gap:6px; font-size:11px; font-weight:800; letter-spacing:.06em; color:#ffd98a; white-space:nowrap; }
+  .tick-label i { width:6px; height:6px; border-radius:50%; background:#ffd98a; box-shadow:0 0 0 3px rgba(255,217,138,.25); }
+  .tick-view { flex:1; min-width:0; overflow:hidden; -webkit-mask-image:linear-gradient(90deg, transparent, #000 3%, #000 97%, transparent); mask-image:linear-gradient(90deg, transparent, #000 3%, #000 97%, transparent); }
+  .tick-track { display:flex; align-items:center; width:max-content; animation:tick-slide 44s linear infinite; }
+  .tick-group { display:inline-flex; align-items:center; gap:8px; padding-right:8px; }
+  .tick:hover .tick-track, .tick:focus-within .tick-track { animation-play-state:paused; }
+  .tick-item { flex:none; display:inline-flex; align-items:center; gap:5px; white-space:nowrap; font-size:12px; font-weight:700; color:#fff; text-decoration:none; padding:5px 11px; border-radius:999px; background:rgba(255,255,255,.12); border:1px solid rgba(255,255,255,.16); line-height:1.3; }
+  .tick-item:hover { background:rgba(255,255,255,.26); }
+  .tick-item::before { content:"↗"; font-size:10px; opacity:.8; }
+  .tick-item:focus-visible { outline:2px solid #fff; outline-offset:2px; }
+  @keyframes tick-slide { from { transform:translateX(0); } to { transform:translateX(-50%); } }
+  @media (max-width:760px) { .tick-in { padding:0 16px; } }
+  @media (max-width:640px) { .tick-in { height:34px; padding:0 16px; gap:8px; } .tick-item { font-size:11px; padding:4px 9px; } .tick-label { font-size:10px; } }
+  @media (prefers-reduced-motion: reduce) {
+    .tick-track { animation:none; flex-wrap:wrap; width:auto; }
+    .tick-group { flex-wrap:wrap; padding:5px 0; }
+    .tick-view { overflow:visible; -webkit-mask-image:none; mask-image:none; }
+    .tick-dup { display:none; }
+    .tick-in { height:auto; align-items:flex-start; flex-wrap:wrap; }
+  }
+
+  /* ---------- v17 deals hub: tabs / chips / wishlist ---------- */
+  .deal-tabs { display:flex; gap:8px; flex-wrap:wrap; margin:0 0 10px; }
+  .deal-tab { border:1px solid var(--line2); background:#fff; color:var(--ink2); font-family:inherit; font-size:12.5px; font-weight:800; padding:8px 14px; border-radius:999px; cursor:pointer; line-height:1.3; letter-spacing:-0.01em; transition:background .15s, color .15s, border-color .15s; white-space:nowrap; }
+  .deal-tab:hover { border-color:var(--accent); color:var(--ink); }
+  .deal-tab[aria-selected="true"], .deal-tab.is-on { background:var(--ink); color:#fff; border-color:var(--ink); }
+  .deal-tab:focus-visible { outline:2px solid var(--accent); outline-offset:2px; }
+  .deal-chips { display:flex; gap:6px; flex-wrap:wrap; margin:0 0 14px; }
+  .deal-chip { border:1px solid var(--line2); background:var(--accent-soft); color:var(--ink); font-family:inherit; font-size:12px; font-weight:800; padding:6px 12px; border-radius:999px; cursor:pointer; line-height:1.3; white-space:nowrap; }
+  .deal-chip[aria-pressed="true"], .deal-chip.is-on { background:var(--accent); color:#fff; border-color:var(--accent); }
+  .deal-chip:focus-visible { outline:2px solid var(--accent); outline-offset:2px; }
+  .deal-bar { display:flex; align-items:center; justify-content:space-between; gap:10px; flex-wrap:wrap; margin:0 0 12px; }
+  .deal-bar-btns { display:flex; align-items:center; gap:8px; flex-wrap:wrap; }
+  .wish-toggle { display:inline-flex; align-items:center; gap:5px; border:1px solid #f3c4d4; background:#fff5f8; color:#be185d; font-family:inherit; font-size:12.5px; font-weight:800; padding:8px 14px; border-radius:999px; cursor:pointer; line-height:1.3; white-space:nowrap; }
+  .wish-toggle[aria-pressed="true"] { background:#be185d; color:#fff; border-color:#be185d; }
+  .wish-toggle:focus-visible { outline:2px solid #be185d; outline-offset:2px; }
+  .deal-empty { display:none; margin:0 0 12px; padding:18px 14px; border:1px dashed var(--line2); border-radius:14px; text-align:center; font-size:12.5px; color:var(--muted); background:#fff; }
+  .deal-empty.is-on { display:block; }
+  .story-card { position:relative; }
+  .story-wish { position:absolute; right:9px; top:9px; z-index:3; width:32px; height:32px; border-radius:50%; border:1px solid rgba(255,255,255,.5); background:rgba(8,14,26,.55); color:#fff; font-size:15px; line-height:1; display:grid; place-items:center; cursor:pointer; padding:0; -webkit-backdrop-filter:blur(4px); backdrop-filter:blur(4px); transition:background .15s, color .15s, transform .15s; }
+  .story-wish:hover { transform:scale(1.08); }
+  .story-wish.is-on { background:#fff; color:#e11d48; border-color:#fff; }
+  .story-wish:focus-visible { outline:2px solid #fff; outline-offset:2px; }
+  @media (max-width:640px) {
+    .deal-tabs { gap:6px; } .deal-tab { font-size:11.5px; padding:7px 11px; }
+    .deal-chip { font-size:11px; padding:5px 10px; }
+    .wish-toggle { font-size:11.5px; padding:7px 11px; }
+    .story-wish { right:6px; top:6px; width:28px; height:28px; font-size:13px; }
+  }
+
+  /* ---------- v17 editor's pick TOP 3 ---------- */
+  .top3 { list-style:none; margin:0; padding:0; display:grid; grid-template-columns:repeat(3, minmax(0,1fr)); gap:14px; }
+  .top3-item { position:relative; min-width:0; }
+  .top3-rank { position:absolute; left:12px; top:12px; z-index:2; width:36px; height:36px; border-radius:12px; background:#0e5a54; color:#fff; font-size:19px; font-weight:800; display:grid; place-items:center; box-shadow:0 8px 18px rgba(0,0,0,.28); line-height:1; }
+  .top3-item:nth-child(1) .top3-rank { background:#b45309; }
+  .top3-item:nth-child(2) .top3-rank { background:#0e5a54; }
+  .top3-item:nth-child(3) .top3-rank { background:#475569; }
+  .top3-link { display:flex; flex-direction:column; height:100%; background:#fff; border:1px solid var(--line2); border-radius:18px; overflow:hidden; text-decoration:none; color:inherit; box-shadow:0 12px 30px -24px rgba(11,18,32,.45); transition:transform .18s ease, box-shadow .18s ease, border-color .18s ease; }
+  .top3-link:hover { transform:translateY(-3px); box-shadow:0 22px 42px -26px rgba(11,18,32,.55); border-color:var(--accent); }
+  .top3-link:focus-visible { outline:2px solid var(--accent); outline-offset:3px; }
+  .top3-media { display:block; aspect-ratio:16 / 9; background:#e6f0ee; overflow:hidden; }
+  .top3-media img { width:100%; height:100%; max-width:none; object-fit:cover; display:block; }
+  .top3-body { display:flex; flex-direction:column; gap:5px; padding:12px 14px 14px; flex:1; min-width:0; }
+  .top3-kicker { font-size:10.5px; font-weight:800; letter-spacing:.02em; color:var(--accent); line-height:1.4; }
+  .top3-title { font-size:14px; line-height:1.35; font-weight:800; letter-spacing:-0.02em; color:var(--ink); display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; overflow:hidden; word-break:normal; overflow-wrap:break-word; }
+  .top3-line { font-size:12px; line-height:1.5; color:var(--ink2); display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; overflow:hidden; }
+  .top3-row { display:flex; align-items:center; justify-content:space-between; gap:8px; margin-top:auto; padding-top:8px; border-top:1px solid var(--line2); }
+  .top3-price { font-size:12px; font-weight:800; color:var(--ink); white-space:nowrap; }
+  .top3-cta { font-size:11.5px; font-weight:800; color:var(--accent); white-space:nowrap; margin-left:auto; }
+  html[lang="th"] .top3-line { line-height:1.65; }
+  @media (max-width:900px) {
+    .top3 { grid-template-columns:1fr; gap:10px; }
+    .top3-link { flex-direction:row; }
+    .top3-media { width:38%; flex:none; aspect-ratio:auto; min-height:108px; }
+    .top3-body { padding:10px 12px; }
+  }
+
+  /* ---------- v17 quick travel calculator ---------- */
+  .calc-grid { display:grid; grid-template-columns:repeat(2, minmax(0,1fr)); gap:14px; }
+  .calc-card { background:#fff; border:1px solid var(--line2); border-radius:18px; padding:16px 16px 14px; min-width:0; box-shadow:0 12px 30px -26px rgba(11,18,32,.45); }
+  .calc-card h3 { margin:0 0 10px; font-size:15px; letter-spacing:-0.02em; }
+  .calc-rows { display:grid; grid-template-columns:1fr 1fr; gap:8px; }
+  .calc-field { display:flex; flex-direction:column; gap:4px; font-size:11.5px; font-weight:800; color:var(--muted); min-width:0; }
+  .calc-field input { width:100%; box-sizing:border-box; border:1px solid var(--line2); border-radius:12px; padding:9px 11px; font-size:16px; font-weight:800; font-family:inherit; color:var(--ink); background:#fff; min-width:0; }
+  .calc-field input:focus-visible { outline:2px solid var(--accent); outline-offset:1px; }
+  .calc-chips { display:flex; gap:6px; flex-wrap:wrap; margin:10px 0 8px; }
+  .calc-chip { border:1px solid var(--line2); background:var(--accent-soft); color:var(--ink); font-family:inherit; font-size:12px; font-weight:800; padding:6px 11px; border-radius:999px; cursor:pointer; }
+  .calc-chip[aria-pressed="true"], .calc-chip.is-on { background:var(--accent); color:#fff; border-color:var(--accent); }
+  .calc-eq { margin:12px 0 0; font-size:13px; font-weight:800; color:var(--ink); line-height:1.5; }
+  .calc-eq b { font-size:20px; letter-spacing:-0.02em; color:var(--accent); }
+  .calc-note { margin:8px 0 0; font-size:11px; line-height:1.55; color:var(--muted); }
+  .calc-links { grid-column:1 / -1; display:flex; gap:8px; flex-wrap:wrap; align-items:center; }
+  .calc-links span { font-size:12px; font-weight:800; color:var(--muted); }
+  @media (max-width:760px) {
+    .calc-grid { grid-template-columns:1fr; }
+    .calc-eq b { font-size:18px; }
+  }
 </style>
 <link rel="stylesheet" href="../v11.css">
 </head>
@@ -568,9 +669,11 @@
         </span>
       </a>
       <nav class="nav" aria-label="メインメニュー">
+        <a href="#stories">今日のお得</a>
         <a href="#tours">ツアー</a>
         <a href="#search">航空・eSIM</a>
         <a href="#cities">都市ガイド</a>
+        <a href="#calc">為替計算</a>
         <a href="#tools">旅行ツール</a>
       </nav>
       <div class="lang" role="group" aria-label="言語" id="langSwitch"><a href="../" hreflang="ko" lang="ko">KO</a><a href="../en/" hreflang="en" lang="en">EN</a><a href="../ja/" hreflang="ja" lang="ja" aria-current="true">JA</a><a href="../zh/" hreflang="zh-Hans" lang="zh-Hans">ZH</a><a href="../th/" hreflang="th" lang="th">TH</a></div>
@@ -578,6 +681,18 @@
   </header>
 
   <main id="main">
+    <!-- ================= TRAVEL TREND TICKER (v17) ================= -->
+    <section class="tick" data-tick aria-label="人気の旅キーワード">
+      <div class="tick-in">
+        <span class="tick-label"><i aria-hidden="true"></i>旅のトレンド</span>
+        <div class="tick-view">
+          <div class="tick-track">
+            <span class="tick-group"><a class="tick-item" href="#stories" data-deal-tab="tour" data-deal-city="tokyo" data-deal-kw="">東京ディズニー・渋谷スカイ</a><a class="tick-item" href="#stories" data-deal-tab="tour" data-deal-city="osaka" data-deal-kw="">USJ 大阪</a><a class="tick-item" href="#stories" data-deal-tab="tour" data-deal-city="danbkk" data-deal-kw="">ダナン バナヒルズ</a><a class="tick-item" href="#stories" data-deal-tab="tour" data-deal-city="danbkk" data-deal-kw="cruise">バンコク ディナークルーズ</a><a class="tick-item" href="#stories" data-deal-tab="all" data-deal-city="jejubusan" data-deal-kw="">済州 レンタカー</a><a class="tick-item" href="#stories" data-deal-tab="esim" data-deal-city="all" data-deal-kw="Japan">日本 eSIM</a><a class="tick-item" href="#stories" data-deal-tab="flight" data-deal-city="all" data-deal-kw="Vientiane,Bangkok,Hanoi,Ho Chi Minh,Phuket,Singapore,Denpasar,Cebu,Nha Trang">ビエンチャン・東南アジア航空券</a><a class="tick-item" href="#stories" data-deal-tab="tour" data-deal-city="taipei" data-deal-kw="">台北 夜市・101</a><a class="tick-item" href="#stories" data-deal-tab="hotel" data-deal-city="tokyo" data-deal-kw="">東京ホテルセール</a></span>
+            <span class="tick-group tick-dup" aria-hidden="true"><a class="tick-item" tabindex="-1" href="#stories" data-deal-tab="tour" data-deal-city="tokyo" data-deal-kw="">東京ディズニー・渋谷スカイ</a><a class="tick-item" tabindex="-1" href="#stories" data-deal-tab="tour" data-deal-city="osaka" data-deal-kw="">USJ 大阪</a><a class="tick-item" tabindex="-1" href="#stories" data-deal-tab="tour" data-deal-city="danbkk" data-deal-kw="">ダナン バナヒルズ</a><a class="tick-item" tabindex="-1" href="#stories" data-deal-tab="tour" data-deal-city="danbkk" data-deal-kw="cruise">バンコク ディナークルーズ</a><a class="tick-item" tabindex="-1" href="#stories" data-deal-tab="all" data-deal-city="jejubusan" data-deal-kw="">済州 レンタカー</a><a class="tick-item" tabindex="-1" href="#stories" data-deal-tab="esim" data-deal-city="all" data-deal-kw="Japan">日本 eSIM</a><a class="tick-item" tabindex="-1" href="#stories" data-deal-tab="flight" data-deal-city="all" data-deal-kw="Vientiane,Bangkok,Hanoi,Ho Chi Minh,Phuket,Singapore,Denpasar,Cebu,Nha Trang">ビエンチャン・東南アジア航空券</a><a class="tick-item" tabindex="-1" href="#stories" data-deal-tab="tour" data-deal-city="taipei" data-deal-kw="">台北 夜市・101</a><a class="tick-item" tabindex="-1" href="#stories" data-deal-tab="hotel" data-deal-city="tokyo" data-deal-kw="">東京ホテルセール</a></span>
+          </div>
+        </div>
+      </div>
+    </section>
     <!-- ================= HERO SLIDER ================= -->
     <section class="hs" data-hs data-hs-boot aria-roledescription="carousel" aria-label="注目の旅先">
       <div class="hs-track">
@@ -825,7 +940,7 @@
             <div class="v11-ask-results" data-ask-results role="listbox"></div>
           </div>
           <div class="v11-trend"><span class="v11-trend-label">人気の検索:</span><a href="tokyo/">東京3泊4日</a><a href="guides/korea-esim/">韓国eSIM</a><a href="guides/incheon-to-seoul/">仁川空港→ソウル</a><a href="guides/tokyo-subway-pass/">東京地下鉄パス</a><a href="guides/jeju-3days-itinerary/">済州2泊3日</a></div>
-          <div class="v11-trust" aria-label="trust"><span><b>12都市</b></span><span><b>20本のガイド</b></span><span><b>5言語</b></span><span><b>2026-12-19 最新確認</b></span></div>
+          <div class="v11-trust" aria-label="trust"><span><b>12都市</b></span><span><b>20本のガイド</b></span><span><b>5言語</b></span><span><b>2026-12-20 最新確認</b></span></div>
         </div>
       </div>
     </section>
@@ -847,30 +962,85 @@
       </div>
     </section>
 
-    <!-- ================= TRAVEL STORIES (10,000 partner pool · v15) ================= -->
+    <!-- ================= TRAVEL DEALS HUB (#stories · v17) ================= -->
     <section class="sec" id="stories" aria-labelledby="storiesTitle" data-stories>
       <div class="wrap">
         <div class="sec-head">
-          <p class="eyebrow">TRAVEL STORIES · 9,882</p>
-          <h2 id="storiesTitle">どこかへ出かけたくなる日、今日の旅の物語</h2>
-          <p class="sec-sub">9,882件の公式パートナーの旅から取り出した今日のひととき。リロードするたび、重ならない新しい旅が開きます。</p>
+          <p class="eyebrow">TODAY&#x27;S TRAVEL DEALS · 9,882</p>
+          <h2 id="storiesTitle">今日の旅のお買い得・体験セール</h2>
+          <p class="sec-sub">人気旅行先のツアー・チケット・航空券・ホテル・eSIMを9,882件の公式パートナー商品から厳選。タブと都市を選ぶと新しい商品が開きます。</p>
         </div>
-        <div class="stories-bar">
-          <p class="stories-meta" data-stories-meta>公式パートナー12社 · 9,882件の旅 · 2026-12-20更新</p>
-          <button type="button" class="stories-next" data-stories-next>別の思い出をひらく ↻</button>
+        <div class="deal-tabs" role="tablist" aria-label="カテゴリフィルター" data-deal-tabs><button type="button" class="deal-tab is-on" role="tab" aria-selected="true" data-deal-tab="all">すべて</button><button type="button" class="deal-tab" role="tab" aria-selected="false" data-deal-tab="tour">ツアー・体験</button><button type="button" class="deal-tab" role="tab" aria-selected="false" data-deal-tab="flight">航空券セール</button><button type="button" class="deal-tab" role="tab" aria-selected="false" data-deal-tab="hotel">ホテル・宿泊</button><button type="button" class="deal-tab" role="tab" aria-selected="false" data-deal-tab="esim">eSIM</button><button type="button" class="deal-tab" role="tab" aria-selected="false" data-deal-tab="pickup">空港送迎・パス</button></div>
+        <div class="deal-chips" role="group" aria-label="人気都市フィルター" data-deal-chips><button type="button" class="deal-chip is-on" aria-pressed="true" data-deal-city="all">すべての都市</button><button type="button" class="deal-chip" aria-pressed="false" data-deal-city="tokyo">東京</button><button type="button" class="deal-chip" aria-pressed="false" data-deal-city="osaka">大阪・京都</button><button type="button" class="deal-chip" aria-pressed="false" data-deal-city="fukusap">福岡・札幌</button><button type="button" class="deal-chip" aria-pressed="false" data-deal-city="danbkk">ダナン・バンコク</button><button type="button" class="deal-chip" aria-pressed="false" data-deal-city="taipei">台北</button><button type="button" class="deal-chip" aria-pressed="false" data-deal-city="jejubusan">済州・釜山</button></div>
+        <div class="deal-bar">
+          <p class="stories-meta" data-stories-meta>公式パートナー12社 · 9,882件の商品 · 2026-12-20更新</p>
+          <div class="deal-bar-btns">
+            <button type="button" class="wish-toggle" data-wish-toggle aria-pressed="false">♥ お気に入り <b data-wish-count>0</b>件</button>
+            <button type="button" class="stories-next" data-stories-next>もっと見る ↻</button>
+          </div>
         </div>
+        <p class="deal-empty" data-deal-empty>お気に入りはまだありません。カード右上の♥を押して保存してください。</p>
         <div class="stories-grid" data-stories-grid data-stories-count="6">
-          <article class="story-card" data-story-id="klook-20707" data-partner="klook" data-cat="attraction" data-city="도쿄"><a class="story-link" href="https://affiliate.klook.com/redirect?aid=148742&amp;_currency=USD&amp;k_site=https%3A%2F%2Fwww.klook.com%2Fko%2Factivity%2F20707-teamlab-borderless-admission-ticket-tokyo&amp;aff_label1=pool" target="_blank" rel="sponsored noopener"><span class="story-media"><img src="https://res.klook.com/image/upload/w_640,h_480,c_fill,q_auto,f_auto/activities/jrj7lehqfkhqjxaxao9e.jpg" alt="" width="640" height="480" loading="lazy" decoding="async" referrerpolicy="no-referrer" data-fb="../photos/tokyo-2-640w.jpg"><span class="story-badge">Klook</span></span><span class="story-body"><span class="story-kicker">入場券・名所</span><span class="story-line">並ばずに入れる余裕、その一時間が旅の記憶を変えます。</span><strong class="story-title">Teamlab Borderless Admission Ticket Tokyo</strong><span class="story-row"><span class="story-price">USD 21.05</span><span class="story-cta">物語の続きへ →</span></span></span></a></article>
-          <article class="story-card" data-story-id="tiqets-272173" data-partner="tiqets" data-cat="attraction" data-city="도쿄"><a class="story-link" href="https://tp.media/r?campaign_id=89&amp;marker=824226&amp;p=2074&amp;sub_id=pool&amp;trs=619165&amp;u=https%3A%2F%2Fwww.tiqets.com%2Fko%2Fmount-fuji-day-trips-from-tokyo-tickets-l272173%2F" target="_blank" rel="sponsored noopener"><span class="story-media"><img src="https://aws-tiqets-cdn.imgix.net/images/content/2237b91687ca41f6a11d985fba6d66ba.jpeg?auto=format%2Ccompress&amp;fit=crop&amp;q=70&amp;w=640&amp;h=480" alt="" width="640" height="480" loading="lazy" decoding="async" referrerpolicy="no-referrer" data-fb="../photos/tokyo-2-640w.jpg"><span class="story-badge">Tiqets</span></span><span class="story-body"><span class="story-kicker">入場券・名所</span><span class="story-line">一年後も語りたくなる景色へのチケット。</span><strong class="story-title">Mount Fuji Day Trips From Tokyo</strong><span class="story-row"><span class="story-price">USD 48.22</span><span class="story-cta">物語の続きへ →</span></span></span></a></article>
-          <article class="story-card" data-story-id="airalo-12043" data-partner="airalo" data-cat="esim" data-city="일본"><a class="story-link" href="https://tp.media/r?campaign_id=541&amp;marker=824226&amp;p=8310&amp;sub_id=pool&amp;trs=619165&amp;u=https%3A%2F%2Fwww.airalo.com%2Fjapan-esim%2Fmoshi-moshi-7days-5gb%3Fcurrency%3DUSD" target="_blank" rel="sponsored noopener"><span class="story-media"><img src="https://cdn-revamp.airalo.com/images/6946e63c-ae35-4cf5-88ff-4b4413499b24.png?format=jpeg&amp;width=480" alt="" width="640" height="480" loading="lazy" decoding="async" referrerpolicy="no-referrer" data-fb="../photos/fukuoka-4-640w.jpg"><span class="story-badge">Airalo</span></span><span class="story-body"><span class="story-kicker">eSIM</span><span class="story-line">空港を出たその瞬間から、旅先での「つながる」を当たり前に。</span><strong class="story-title">5 GB Japan travel eSIM valid for 7 days</strong><span class="story-row"><span class="story-price">9.00 USD</span><span class="story-cta">物語の続きへ →</span></span></span></a></article>
-          <article class="story-card" data-story-id="aviasales-SEL-OSA-7ff7981b" data-partner="aviasales" data-cat="flight" data-city="오사카"><a class="story-link" href="https://tp.media/r?campaign_id=100&amp;marker=824226&amp;p=4114&amp;sub_id=pool&amp;trs=619165&amp;u=https%3A%2F%2Fwww.aviasales.com%2Fsearch%2FSEL2812OSA1%3Fexpected_price%3D102116%26expected_price_currency%3Dkrw%26expected_price_source%3Dshare%26expected_price_uuid%3D01a28cfd-4789-8040-6010-6cbaccca3667%26itinerary_key%3DnygSpKNLehfYmNURu9_uoA%26search_date%3D19122026%26static_fare_key%3DTY%257CP1_JW%257CH1%257CL0%257CCH0%257CR0%257CTBC0%26t%3DTW17984892001798495800000110ICNKIX_148c0d1f6d0c37b83b91202d1b43640f_6326" target="_blank" rel="sponsored noopener"><span class="story-media"><img src="../photos/osaka-1-640w.jpg" alt="" width="640" height="480" loading="lazy" decoding="async" referrerpolicy="no-referrer" data-fb="../photos/osaka-1-640w.jpg"><span class="story-badge">Aviasales</span></span><span class="story-body"><span class="story-kicker">航空券</span><span class="story-line">予約ボタンひとつで、次の思い出の日付が決まります。</span><strong class="story-title">Seoul → Osaka cheapest flight (2026-12-28)</strong><span class="story-row"><span class="story-price">₩102,116</span><span class="story-cta">物語の続きへ →</span></span></span></a></article>
-          <article class="story-card" data-story-id="klook-h-54f608b45d" data-partner="klook" data-cat="hotel" data-city="도쿄"><a class="story-link" href="https://affiliate.klook.com/redirect?aid=148742&amp;_currency=USD&amp;k_site=https%3A%2F%2Fwww.klook.com%2Fko%2Fhotels%2Fdetail%2F239885-tokyo-plaza-hotel%2F%3Fcheck_in%3D2027-01-20%26check_out%3D2027-01-21%26room_num%3D1%26adult_num%3D1%26child_num%3D0%26age%3D%26page_source%3D&amp;aff_label1=pool" target="_blank" rel="sponsored noopener"><span class="story-media"><img src="https://res.klook.com/klook-hotel/image/upload/w_640,h_480,c_fill,q_auto,f_auto/travelapi/5000000/4800000/4799200/4799151/96c9f3c6_z.jpg" alt="" width="640" height="480" loading="lazy" decoding="async" referrerpolicy="no-referrer" data-fb="../photos/tokyo-1-640w.jpg"><span class="story-badge">Klook</span></span><span class="story-body"><span class="story-kicker">ホテル</span><span class="story-line">目を覚ませば窓の外が旅先 — 今日はどこへ行こう。</span><strong class="story-title">도쿄 플라자 호텔</strong><span class="story-row"><span class="story-price">USD 68.05</span><span class="story-cta">物語の続きへ →</span></span></span></a></article>
-          <article class="story-card" data-story-id="welcomepickups-tokyo" data-partner="welcomepickups" data-cat="transfer" data-city="도쿄"><a class="story-link" href="https://tp.media/r?campaign_id=627&amp;marker=824226&amp;p=8919&amp;sub_id=pool&amp;trs=619165&amp;u=https%3A%2F%2Fwww.welcomepickups.com%2Ftokyo%2F" target="_blank" rel="sponsored noopener"><span class="story-media"><img src="../photos/tokyo-3-640w.jpg" alt="" width="640" height="480" loading="lazy" decoding="async" referrerpolicy="no-referrer" data-fb="../photos/tokyo-3-640w.jpg"><span class="story-badge">Welcome Pickups</span></span><span class="story-body"><span class="story-kicker">空港・送迎</span><span class="story-line">迎えの車が待っている安心 — それだけで旅はぐっと軽くなります。</span><strong class="story-title">Tokyo airport transfer (Welcome Pickups)</strong><span class="story-row"><span class="story-price"></span><span class="story-cta">物語の続きへ →</span></span></span></a></article>
+          <article class="story-card" data-story-id="klook-20707" data-partner="klook" data-cat="attraction" data-tab="tour" data-city="도쿄"><a class="story-link" href="https://affiliate.klook.com/redirect?aid=148742&amp;_currency=USD&amp;k_site=https%3A%2F%2Fwww.klook.com%2Fko%2Factivity%2F20707-teamlab-borderless-admission-ticket-tokyo&amp;aff_label1=pool" target="_blank" rel="sponsored noopener"><span class="story-media"><img src="https://res.klook.com/image/upload/w_640,h_480,c_fill,q_auto,f_auto/activities/jrj7lehqfkhqjxaxao9e.jpg" alt="" width="640" height="480" loading="lazy" decoding="async" referrerpolicy="no-referrer" data-fb="../photos/tokyo-2-640w.jpg"><span class="story-badge">Klook</span></span><span class="story-body"><span class="story-kicker">入場券・名所</span><span class="story-line">並ばず入れる余裕が記憶を変えます。</span><strong class="story-title">Teamlab Borderless Admission Ticket Tokyo</strong><span class="story-row"><span class="story-price">USD 21.05</span><span class="story-cta">最安値で予約 →</span></span></span></a><button type="button" class="story-wish" data-wish="klook-20707" aria-label="保存" aria-pressed="false">♥</button></article>
+          <article class="story-card" data-story-id="tiqets-272173" data-partner="tiqets" data-cat="attraction" data-tab="tour" data-city="도쿄"><a class="story-link" href="https://tp.media/r?campaign_id=89&amp;marker=824226&amp;p=2074&amp;sub_id=pool&amp;trs=619165&amp;u=https%3A%2F%2Fwww.tiqets.com%2Fko%2Fmount-fuji-day-trips-from-tokyo-tickets-l272173%2F" target="_blank" rel="sponsored noopener"><span class="story-media"><img src="https://aws-tiqets-cdn.imgix.net/images/content/2237b91687ca41f6a11d985fba6d66ba.jpeg?auto=format%2Ccompress&amp;fit=crop&amp;q=70&amp;w=640&amp;h=480" alt="" width="640" height="480" loading="lazy" decoding="async" referrerpolicy="no-referrer" data-fb="../photos/tokyo-2-640w.jpg"><span class="story-badge">Tiqets</span></span><span class="story-body"><span class="story-kicker">入場券・名所</span><span class="story-line">誰かが並ぶ間に、あなたは景色の中へ。</span><strong class="story-title">Mount Fuji Day Trips From Tokyo</strong><span class="story-row"><span class="story-price">USD 48.22</span><span class="story-cta">最安値で予約 →</span></span></span></a><button type="button" class="story-wish" data-wish="tiqets-272173" aria-label="保存" aria-pressed="false">♥</button></article>
+          <article class="story-card" data-story-id="airalo-12043" data-partner="airalo" data-cat="esim" data-tab="esim" data-city="일본"><a class="story-link" href="https://tp.media/r?campaign_id=541&amp;marker=824226&amp;p=8310&amp;sub_id=pool&amp;trs=619165&amp;u=https%3A%2F%2Fwww.airalo.com%2Fjapan-esim%2Fmoshi-moshi-7days-5gb%3Fcurrency%3DUSD" target="_blank" rel="sponsored noopener"><span class="story-media"><img src="../photos/fukuoka-4-640w.jpg" alt="" width="640" height="480" loading="lazy" decoding="async" referrerpolicy="no-referrer" data-fb="../photos/fukuoka-4-640w.jpg"><span class="story-badge">Airalo</span></span><span class="story-body"><span class="story-kicker">eSIM</span><span class="story-line">着いた瞬間からつながる旅の余裕。</span><strong class="story-title">5 GB Japan travel eSIM valid for 7 days</strong><span class="story-row"><span class="story-price">9.00 USD</span><span class="story-cta">プラン・料金を見る →</span></span></span></a><button type="button" class="story-wish" data-wish="airalo-12043" aria-label="保存" aria-pressed="false">♥</button></article>
+          <article class="story-card" data-story-id="aviasales-SEL-OSA-7ff7981b" data-partner="aviasales" data-cat="flight" data-tab="flight" data-city="오사카"><a class="story-link" href="https://tp.media/r?campaign_id=100&amp;marker=824226&amp;p=4114&amp;sub_id=pool&amp;trs=619165&amp;u=https%3A%2F%2Fwww.aviasales.com%2Fsearch%2FSEL2812OSA1%3Fexpected_price%3D102116%26expected_price_currency%3Dkrw%26expected_price_source%3Dshare%26expected_price_uuid%3D01a28cfd-4789-8040-6010-6cbaccca3667%26itinerary_key%3DnygSpKNLehfYmNURu9_uoA%26search_date%3D19122026%26static_fare_key%3DTY%257CP1_JW%257CH1%257CL0%257CCH0%257CR0%257CTBC0%26t%3DTW17984892001798495800000110ICNKIX_148c0d1f6d0c37b83b91202d1b43640f_6326" target="_blank" rel="sponsored noopener"><span class="story-media"><img src="../photos/osaka-1-640w.jpg" alt="" width="640" height="480" loading="lazy" decoding="async" referrerpolicy="no-referrer" data-fb="../photos/osaka-1-640w.jpg"><span class="story-badge">Aviasales</span></span><span class="story-body"><span class="story-kicker">航空券</span><span class="story-line">今月いちばんわくわくする出費。</span><strong class="story-title">Seoul → Osaka cheapest flight (2026-12-28)</strong><span class="story-row"><span class="story-price">₩102,116</span><span class="story-cta">セールを見る →</span></span></span></a><button type="button" class="story-wish" data-wish="aviasales-SEL-OSA-7ff7981b" aria-label="保存" aria-pressed="false">♥</button></article>
+          <article class="story-card" data-story-id="klook-h-54f608b45d" data-partner="klook" data-cat="hotel" data-tab="hotel" data-city="도쿄"><a class="story-link" href="https://affiliate.klook.com/redirect?aid=148742&amp;_currency=USD&amp;k_site=https%3A%2F%2Fwww.klook.com%2Fko%2Fhotels%2Fdetail%2F239885-tokyo-plaza-hotel%2F%3Fcheck_in%3D2027-01-20%26check_out%3D2027-01-21%26room_num%3D1%26adult_num%3D1%26child_num%3D0%26age%3D%26page_source%3D&amp;aff_label1=pool" target="_blank" rel="sponsored noopener"><span class="story-media"><img src="https://res.klook.com/klook-hotel/image/upload/w_640,h_480,c_fill,q_auto,f_auto/travelapi/5000000/4800000/4799200/4799151/96c9f3c6_z.jpg" alt="" width="640" height="480" loading="lazy" decoding="async" referrerpolicy="no-referrer" data-fb="../photos/tokyo-1-640w.jpg"><span class="story-badge">Klook</span></span><span class="story-body"><span class="story-kicker">ホテル</span><span class="story-line">目覚めたら窓の外は旅先の朝。</span><strong class="story-title">도쿄 플라자 호텔</strong><span class="story-row"><span class="story-price">USD 68.05</span><span class="story-cta">最安値で予約 →</span></span></span></a><button type="button" class="story-wish" data-wish="klook-h-54f608b45d" aria-label="保存" aria-pressed="false">♥</button></article>
+          <article class="story-card" data-story-id="welcomepickups-tokyo" data-partner="welcomepickups" data-cat="transfer" data-tab="pickup" data-city="도쿄"><a class="story-link" href="https://tp.media/r?campaign_id=627&amp;marker=824226&amp;p=8919&amp;sub_id=pool&amp;trs=619165&amp;u=https%3A%2F%2Fwww.welcomepickups.com%2Ftokyo%2F" target="_blank" rel="sponsored noopener"><span class="story-media"><img src="../photos/tokyo-3-640w.jpg" alt="" width="640" height="480" loading="lazy" decoding="async" referrerpolicy="no-referrer" data-fb="../photos/tokyo-3-640w.jpg"><span class="story-badge">Welcome Pickups</span></span><span class="story-body"><span class="story-kicker">空港・送迎</span><span class="story-line">移動がスムーズなら旅はぐっと軽くなります。</span><strong class="story-title">Tokyo airport transfer (Welcome Pickups)</strong><span class="story-row"><span class="story-price" style="display:none"></span><span class="story-cta">セールを見る →</span></span></span></a><button type="button" class="story-wish" data-wish="welcomepickups-tokyo" aria-label="保存" aria-pressed="false">♥</button></article>
         </div>
         <div class="stories-foot">
-          <button type="button" class="stories-next stories-next-big" data-stories-next>別の思い出をひらく ↻</button>
+          <button type="button" class="stories-next stories-next-big" data-stories-next>もっと見る ↻</button>
           <p class="stories-note">このセクションの商品・価格は公式アフィリエイトパートナーが提供しています。リンク経由の予約・購入で当サイトが手数料を受け取る場合がありますが、利用者の追加負担はありません。最終価格・在庫はパートナーページが基準です。</p>
         </div>
+      </div>
+    </section>
+
+    <!-- ================= EDITOR'S PICK TOP 3 (v17) ================= -->
+    <section class="sec sec-soft" id="top3" aria-labelledby="top3Title">
+      <div class="wrap">
+        <div class="sec-head">
+          <p class="eyebrow">EDITOR&#x27;S PICK · TOP 3</p>
+          <h2 id="top3Title">いま最も見られている TOP 3</h2>
+          <p class="sec-sub">旅行編集部が航空券・ツアー・宿泊/eSIMから3つだけ選びました。番号を押して予約へ。</p>
+        </div>
+        <ol class="top3" data-top3 aria-label="編集部ピック TOP 3">
+        <li class="top3-item" data-top3-item data-story-id="aviasales-SEL-OSA-7ff7981b" data-tab="flight" data-partner="aviasales">
+          <span class="top3-rank" aria-hidden="true">1</span>
+          <a class="top3-link" href="https://tp.media/r?campaign_id=100&amp;marker=824226&amp;p=4114&amp;sub_id=pool&amp;trs=619165&amp;u=https%3A%2F%2Fwww.aviasales.com%2Fsearch%2FSEL2812OSA1%3Fexpected_price%3D102116%26expected_price_currency%3Dkrw%26expected_price_source%3Dshare%26expected_price_uuid%3D01a28cfd-4789-8040-6010-6cbaccca3667%26itinerary_key%3DnygSpKNLehfYmNURu9_uoA%26search_date%3D19122026%26static_fare_key%3DTY%257CP1_JW%257CH1%257CL0%257CCH0%257CR0%257CTBC0%26t%3DTW17984892001798495800000110ICNKIX_148c0d1f6d0c37b83b91202d1b43640f_6326" target="_blank" rel="sponsored noopener">
+            <span class="top3-media"><img src="../photos/osaka-1-640w.jpg" alt="" width="640" height="480" loading="lazy" decoding="async" referrerpolicy="no-referrer" data-fb="../photos/osaka-1-640w.jpg"></span>
+            <span class="top3-body">
+              <span class="top3-kicker">航空券セール · Aviasales</span>
+              <strong class="top3-title">Seoul → Osaka cheapest flight (2026-12-28)</strong>
+              <span class="top3-line">予約ボタンひとつで次の思い出が決まる。</span>
+              <span class="top3-row"><span class="top3-price">₩102,116</span><span class="top3-cta">セールを見る →</span></span>
+            </span>
+          </a>
+        </li>
+        <li class="top3-item" data-top3-item data-story-id="klook-20707" data-tab="tour" data-partner="klook">
+          <span class="top3-rank" aria-hidden="true">2</span>
+          <a class="top3-link" href="https://affiliate.klook.com/redirect?aid=148742&amp;_currency=USD&amp;k_site=https%3A%2F%2Fwww.klook.com%2Fko%2Factivity%2F20707-teamlab-borderless-admission-ticket-tokyo&amp;aff_label1=pool" target="_blank" rel="sponsored noopener">
+            <span class="top3-media"><img src="https://res.klook.com/image/upload/w_640,h_480,c_fill,q_auto,f_auto/activities/jrj7lehqfkhqjxaxao9e.jpg" alt="" width="640" height="480" loading="lazy" decoding="async" referrerpolicy="no-referrer" data-fb="../photos/tokyo-2-640w.jpg"></span>
+            <span class="top3-body">
+              <span class="top3-kicker">ツアー・体験 · Klook</span>
+              <strong class="top3-title">Teamlab Borderless Admission Ticket Tokyo</strong>
+              <span class="top3-line">並ばず入れる余裕が記憶を変えます。</span>
+              <span class="top3-row"><span class="top3-price">USD 21.05</span><span class="top3-cta">最安値で予約 →</span></span>
+            </span>
+          </a>
+        </li>
+        <li class="top3-item" data-top3-item data-story-id="airalo-12043" data-tab="esim" data-partner="airalo">
+          <span class="top3-rank" aria-hidden="true">3</span>
+          <a class="top3-link" href="https://tp.media/r?campaign_id=541&amp;marker=824226&amp;p=8310&amp;sub_id=pool&amp;trs=619165&amp;u=https%3A%2F%2Fwww.airalo.com%2Fjapan-esim%2Fmoshi-moshi-7days-5gb%3Fcurrency%3DUSD" target="_blank" rel="sponsored noopener">
+            <span class="top3-media"><img src="../photos/fukuoka-4-640w.jpg" alt="" width="640" height="480" loading="lazy" decoding="async" referrerpolicy="no-referrer" data-fb="../photos/fukuoka-4-640w.jpg"></span>
+            <span class="top3-body">
+              <span class="top3-kicker">eSIM · Airalo</span>
+              <strong class="top3-title">5 GB Japan travel eSIM valid for 7 days</strong>
+              <span class="top3-line">着いた瞬間からつながる旅の余裕。</span>
+              <span class="top3-row"><span class="top3-price">9.00 USD</span><span class="top3-cta">プラン・料金を見る →</span></span>
+            </span>
+          </a>
+        </li>
+        </ol>
       </div>
     </section>
 
@@ -1013,6 +1183,51 @@
 <a class="link-card" href="guides/osaka-kansai-airport-transfer/"><b>関西空港アクセス</b><span>難波・梅田・京都の料金</span><i>→</i></a>
 <a class="link-card" href="guides/jeju-3days-itinerary/"><b>済州 2泊3日コース</b><span>日程・宿・レンタカー</span><i>→</i></a>
 <a class="link-card" href="guides/fukuoka-sapporo-hotel-area/"><b>福岡・札幌 宿泊エリア</b><span>1泊相場・空港アクセス</span><i>→</i></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= QUICK TRAVEL CALCULATOR (v17) ================= -->
+    <section class="sec sec-soft" id="calc" aria-labelledby="calcTitle">
+      <div class="wrap">
+        <div class="sec-head">
+          <p class="eyebrow">QUICK TRAVEL CALC</p>
+          <h2 id="calcTitle">かんたん旅の計算機</h2>
+          <p class="sec-sub">ウォンを円・ドル・ドン・バーツにすぐ変換、総予算を人数で割ってみましょう。入力内容はブラウザの外に出ません。</p>
+        </div>
+        <div class="calc-grid" data-qcalc data-cur="JPY">
+          <div class="calc-card">
+            <h3>かんたん為替計算</h3>
+            <div class="calc-rows">
+              <label class="calc-field">ウォン(₩)
+                <input type="number" inputmode="decimal" min="0" step="1000" value="100000" data-calc-krw aria-label="ウォン(₩)">
+              </label>
+              <label class="calc-field"><span data-calc-frn-label>円(¥)</span>
+                <input type="number" inputmode="decimal" min="0" step="1" value="10870" data-calc-frn aria-label="現地通貨">
+              </label>
+            </div>
+            <div class="calc-chips" role="group" aria-label="円(¥)"><button type="button" class="calc-chip is-on" data-calc-cur="JPY" aria-pressed="true">円(¥)</button><button type="button" class="calc-chip" data-calc-cur="USD" aria-pressed="false">ドル($)</button><button type="button" class="calc-chip" data-calc-cur="VND" aria-pressed="false">ドン(₫)</button><button type="button" class="calc-chip" data-calc-cur="THB" aria-pressed="false">バーツ(฿)</button></div>
+            <p class="calc-eq"><b data-calc-out>¥10,870</b> <span data-calc-rate>100円 = 920ウォン</span></p>
+            <p class="calc-note">参考用の固定レートです。実際の為替レート・手数料はカード会社や両替所でご確認ください。</p>
+          </div>
+          <div class="calc-card">
+            <h3>予算を1/Nに分ける</h3>
+            <div class="calc-rows">
+              <label class="calc-field">総予算(₩)
+                <input type="number" inputmode="numeric" min="0" step="10000" value="1000000" data-calc-total aria-label="総予算(₩)">
+              </label>
+              <label class="calc-field">人数
+                <input type="number" inputmode="numeric" min="1" step="1" value="2" data-calc-people aria-label="人数">
+              </label>
+            </div>
+            <p class="calc-eq"><b data-calc-pp>₩500,000</b> <span>1人あたり</span></p>
+            <p class="calc-note">参考用の固定レートです。実際の為替レート・手数料はカード会社や両替所でご確認ください。</p>
+          </div>
+          <div class="calc-links">
+            <span>詳しく計算する</span>
+            <a class="btn-line" href="../tools/budget/">旅行予算シミュレーター →</a>
+            <a class="btn-line" href="../tools/pass-calculator/">交通パス元取れ計算機 →</a>
+          </div>
         </div>
       </div>
     </section>
@@ -1445,7 +1660,7 @@
        Klook 고정 위젯(#tours)보다 먼저 10,000건 풀의 다양한 여행 상품·감성 스토리가 바로 보이게 한다. */
     var main = document.getElementById('main');
     var faq = document.getElementById('faq');
-    var ids = ['stories', 'tours', 'search', 'cities', 'guides', 'tools'];
+    var ids = ['stories', 'top3', 'tours', 'search', 'cities', 'guides', 'tools', 'calc'];
     var secs = [];
     for (var si = 0; si < ids.length; si++) { var el = document.getElementById(ids[si]); if (el) secs.push(el); }
     var storiesEl = document.getElementById('stories');
@@ -1464,7 +1679,7 @@
   <script data-modu-stories="1">
   (function () {
     'use strict';
-    var CFG = {"lang": "ja", "data": "../data/", "photo": "../photos/", "total": 9882, "shards": 10, "partners": {"klook": "Klook", "tiqets": "Tiqets", "trip.com": "Trip.com", "airalo": "Airalo", "aviasales": "Aviasales", "welcomepickups": "Welcome Pickups", "localrent": "Localrent", "yesim": "Yesim", "radicalstorage": "Radical Storage", "economybookings": "EconomyBookings", "getrentacar": "GetRentacar", "gettransfer": "GetTransfer"}, "text": {"meta": "公式パートナー12社 · {n}件の旅 · {date}更新", "cta": "物語の続きへ →"}, "cat": {"esim": "eSIM", "transfer": "空港・送迎", "car_rental": "レンタカー", "attraction": "入場券・名所", "tour": "ツアー・体験", "rail": "鉄道・パス", "hotel": "ホテル", "flight": "航空券", "other": "旅の便利"}, "tpl": {"esim": ["出発前の1分で安心。着いた瞬間から、つながる旅へ。", "知らない路地で地図を開くとき、途切れないデータが旅の余裕をつくります。", "空港を出たその瞬間から、旅先での「つながる」を当たり前に。"], "transfer": ["旅の最初の挨拶は移動から。スムーズな一歩が旅の温度を変えます。", "空港を出た瞬間、知らない街の交通で迷わないために。", "迎えの車が待っている安心 — それだけで旅はぐっと軽くなります。"], "car_rental": ["鍵を受け取った瞬間、地図はあなたの自由な道になります。", "決まったコースなしで風のままに走る一日、それも旅の自由です。", "車窓の景色に引き寄せられた場所で止まってみてください。"], "attraction": ["並ばずに入れる余裕、その一時間が旅の記憶を変えます。", "一年後も語りたくなる景色へのチケット。", "誰かが列に並ぶ間に、あなたはもうその景色の中に。"], "tour": ["現地の人の話を聞きながら歩く一日は、ずっと長く心に残ります。", "ガイドブックにはない、その街の本当の表情を近くで。", "まだ歩いたことのない道へ踏み出すときめき — 今日の小さな冒険。"], "rail": ["窓の外を流れる景色が、今回の旅のBGMになります。", "一枚のパスで、路地も海も自由に行き来できる楽しさ。", "乗り場に迷わない余裕 — パスがあれば十分です。"], "hotel": ["一日の終わり、明かりを消す前にもう一度窓の外を眺める夜。", "目を覚ませば窓の外が旅先 — 今日はどこへ行こう。", "たくさん歩いた日の部屋、湯船とベッドが明日の旅をつくります。"], "flight": ["予約ボタンひとつで、次の思い出の日付が決まります。", "出発時刻を決めれば、あの場所の空気が待っています。", "今月いちばんわくわくする出費 — どこかへ行く航空券。"], "other": ["荷物を置いた瞬間、街の路地がぐっと軽くなります。", "最終日も両手が自由なら、最後の一時間まで旅になります。", "チェックアウト後も荷物の心配なく、旅の最終ページをゆっくりと。"]}, "photos": {"제주": ["jeju-1-640w.jpg", "jeju-2-640w.jpg", "jeju-3-640w.jpg", "jeju-alt-1-640w.jpg", "jeju-alt-2-640w.jpg"], "부산": ["busan-1-640w.jpg", "busan-2-640w.jpg", "busan-3-640w.jpg", "busan-4-640w.jpg"], "강릉": ["gangneung-1-640w.jpg", "gangneung-2-640w.jpg", "gangneung-3-640w.jpg"], "속초": ["gangneung-1-640w.jpg", "gangneung-2-640w.jpg", "gangneung-3-640w.jpg"], "경주": ["gyeongju-1-640w.jpg", "gyeongju-2-640w.jpg", "gyeongju-3-640w.jpg", "gyeongju-4-640w.jpg"], "여수": ["yeosu-1-640w.jpg", "yeosu-2-640w.jpg", "yeosu-3-640w.jpg", "yeosu-4-640w.jpg"], "도쿄": ["tokyo-1-640w.jpg", "tokyo-2-640w.jpg", "tokyo-3-640w.jpg", "tokyo-5-640w.jpg"], "오사카": ["osaka-1-640w.jpg", "osaka-2-640w.jpg", "osaka-3-640w.jpg"], "교토": ["osaka-1-640w.jpg", "osaka-2-640w.jpg", "osaka-3-640w.jpg"], "후쿠오카": ["fukuoka-1-640w.jpg", "fukuoka-2-640w.jpg", "fukuoka-3-640w.jpg", "fukuoka-4-640w.jpg"], "삿포로": ["sapporo-1-640w.jpg", "sapporo-2-640w.jpg", "sapporo-3-640w.jpg", "sapporo-4-640w.jpg"], "다낭": ["danang-1-640w.jpg", "danang-2-640w.jpg", "danang-3-640w.jpg", "danang-5-640w.jpg"], "방콕": ["bangkok-1-640w.jpg", "bangkok-2-640w.jpg", "bangkok-3-640w.jpg"], "타이베이": ["taipei-1-640w.jpg", "taipei-2-640w.jpg", "taipei-3-640w.jpg", "taipei-4-640w.jpg"], "서울": ["seoul-1-640w.jpg"], "일본": ["fukuoka-1-640w.jpg", "fukuoka-2-640w.jpg", "fukuoka-3-640w.jpg", "fukuoka-4-640w.jpg", "osaka-1-640w.jpg", "osaka-2-640w.jpg", "osaka-3-640w.jpg", "sapporo-1-640w.jpg", "sapporo-2-640w.jpg", "sapporo-3-640w.jpg", "sapporo-4-640w.jpg", "tokyo-1-640w.jpg", "tokyo-2-640w.jpg", "tokyo-3-640w.jpg", "tokyo-5-640w.jpg"], "태국": ["bangkok-1-640w.jpg", "bangkok-2-640w.jpg", "bangkok-3-640w.jpg"], "베트남": ["danang-1-640w.jpg", "danang-2-640w.jpg", "danang-3-640w.jpg", "danang-5-640w.jpg"], "대만": ["taipei-1-640w.jpg", "taipei-2-640w.jpg", "taipei-3-640w.jpg", "taipei-4-640w.jpg"], "대한민국": ["busan-1-640w.jpg", "busan-2-640w.jpg", "busan-3-640w.jpg", "busan-4-640w.jpg", "gangneung-1-640w.jpg", "gangneung-2-640w.jpg", "gangneung-3-640w.jpg", "gyeongju-1-640w.jpg", "gyeongju-2-640w.jpg", "gyeongju-3-640w.jpg", "gyeongju-4-640w.jpg", "jeju-1-640w.jpg", "jeju-2-640w.jpg", "jeju-3-640w.jpg", "jeju-alt-1-640w.jpg", "jeju-alt-2-640w.jpg", "seoul-1-640w.jpg", "yeosu-1-640w.jpg", "yeosu-2-640w.jpg", "yeosu-3-640w.jpg", "yeosu-4-640w.jpg"], "한국": ["busan-1-640w.jpg", "busan-2-640w.jpg", "busan-3-640w.jpg", "busan-4-640w.jpg", "gangneung-1-640w.jpg", "gangneung-2-640w.jpg", "gangneung-3-640w.jpg", "gyeongju-1-640w.jpg", "gyeongju-2-640w.jpg", "gyeongju-3-640w.jpg", "gyeongju-4-640w.jpg", "jeju-1-640w.jpg", "jeju-2-640w.jpg", "jeju-3-640w.jpg", "jeju-alt-1-640w.jpg", "jeju-alt-2-640w.jpg", "seoul-1-640w.jpg", "yeosu-1-640w.jpg", "yeosu-2-640w.jpg", "yeosu-3-640w.jpg", "yeosu-4-640w.jpg"], "__cat_esim": ["tokyo-2-640w.jpg", "seoul-1-640w.jpg", "sapporo-1-640w.jpg", "bangkok-1-640w.jpg"], "__cat_flight": ["sapporo-1-640w.jpg", "tokyo-5-640w.jpg", "bangkok-1-640w.jpg", "taipei-2-640w.jpg"], "__cat_hotel": ["jeju-alt-1-640w.jpg", "fukuoka-2-640w.jpg", "sapporo-2-640w.jpg", "osaka-3-640w.jpg"], "__cat_transfer": ["busan-1-640w.jpg", "danang-5-640w.jpg", "sapporo-2-640w.jpg", "bangkok-3-640w.jpg"], "__cat_attraction": ["gyeongju-3-640w.jpg", "jeju-3-640w.jpg", "osaka-2-640w.jpg", "taipei-2-640w.jpg"], "__cat_tour": ["gyeongju-3-640w.jpg", "jeju-3-640w.jpg", "taipei-4-640w.jpg", "fukuoka-1-640w.jpg"], "__cat_rail": ["osaka-3-640w.jpg", "tokyo-5-640w.jpg", "seoul-1-640w.jpg", "bangkok-3-640w.jpg"], "__cat_other": ["busan-4-640w.jpg", "fukuoka-1-640w.jpg", "yeosu-4-640w.jpg", "taipei-4-640w.jpg"]}};
+    var CFG = {"lang": "ja", "data": "../data/", "photo": "../photos/", "total": 9882, "shards": 10, "partners": {"klook": "Klook", "tiqets": "Tiqets", "trip.com": "Trip.com", "airalo": "Airalo", "aviasales": "Aviasales", "welcomepickups": "Welcome Pickups", "localrent": "Localrent", "yesim": "Yesim", "radicalstorage": "Radical Storage", "economybookings": "EconomyBookings", "getrentacar": "GetRentacar", "gettransfer": "GetTransfer"}, "text": {"meta": "公式パートナー12社 · {n}件の商品 · {date}更新", "wish": "保存", "wishOn": "保存解除"}, "cta": {"book": "最安値で予約 →", "deal": "セールを見る →", "plan": "プラン・料金を見る →"}, "cat": {"esim": "eSIM", "transfer": "空港・送迎", "car_rental": "レンタカー", "attraction": "入場券・名所", "tour": "ツアー・体験", "rail": "鉄道・パス", "hotel": "ホテル", "flight": "航空券", "other": "旅の便利"}, "tab": {"all": "すべて", "tour": "ツアー・体験", "flight": "航空券セール", "hotel": "ホテル・宿泊", "esim": "eSIM", "pickup": "空港送迎・パス"}, "tpl": {"esim": ["出発1分前、{city}のデータはもう安心。", "着いた瞬間からつながる旅の余裕。", "知らない路地でも地図が途切れません。"], "transfer": ["空港を出た最初の移動を、スマートに。", "{city}到着、車が待っていれば迷いません。", "移動がスムーズなら旅はぐっと軽くなります。"], "car_rental": ["鍵を受け取れば旅の幅が広がります。", "決まったコースなしで風のままに。", "景色に惹かれた場所で、停まってみてください。"], "attraction": ["並ばず入れる余裕が記憶を変えます。", "{city}で最も長く残る一枚の景色。", "誰かが並ぶ間に、あなたは景色の中へ。"], "tour": ["現地の話と歩く{city}の一日。", "ガイドブックにない街の本当の表情。", "歩いたことのない道へ、小さな冒険。"], "rail": ["車窓の景色が旅のBGMになります。", "一枚のパスで路地も海も自由に。", "乗り場に迷わない、パスがあれば十分。"], "hotel": ["一日の終わり、消灯前にもう一度窓の外へ。", "目覚めたら窓の外は旅先の朝。", "歩いた日の湯船とベッドが明日を作る。"], "flight": ["予約ボタンひとつで次の思い出が決まる。", "出発時刻を決めれば{city}旅行が始まります。", "今月いちばんわくわくする出費。"], "other": ["荷物を置けば街の路地が軽くなります。", "最終日も両手自由なら旅は続きます。", "チェックアウト後も荷物の心配なし。"]}, "photos": {"제주": ["jeju-1-640w.jpg", "jeju-2-640w.jpg", "jeju-3-640w.jpg", "jeju-alt-1-640w.jpg", "jeju-alt-2-640w.jpg"], "부산": ["busan-1-640w.jpg", "busan-2-640w.jpg", "busan-3-640w.jpg", "busan-4-640w.jpg"], "강릉": ["gangneung-1-640w.jpg", "gangneung-2-640w.jpg", "gangneung-3-640w.jpg"], "속초": ["gangneung-1-640w.jpg", "gangneung-2-640w.jpg", "gangneung-3-640w.jpg"], "경주": ["gyeongju-1-640w.jpg", "gyeongju-2-640w.jpg", "gyeongju-3-640w.jpg", "gyeongju-4-640w.jpg"], "여수": ["yeosu-1-640w.jpg", "yeosu-2-640w.jpg", "yeosu-3-640w.jpg", "yeosu-4-640w.jpg"], "도쿄": ["tokyo-1-640w.jpg", "tokyo-2-640w.jpg", "tokyo-3-640w.jpg", "tokyo-5-640w.jpg"], "오사카": ["osaka-1-640w.jpg", "osaka-2-640w.jpg", "osaka-3-640w.jpg"], "교토": ["osaka-1-640w.jpg", "osaka-2-640w.jpg", "osaka-3-640w.jpg"], "후쿠오카": ["fukuoka-1-640w.jpg", "fukuoka-2-640w.jpg", "fukuoka-3-640w.jpg", "fukuoka-4-640w.jpg"], "삿포로": ["sapporo-1-640w.jpg", "sapporo-2-640w.jpg", "sapporo-3-640w.jpg", "sapporo-4-640w.jpg"], "다낭": ["danang-1-640w.jpg", "danang-2-640w.jpg", "danang-3-640w.jpg", "danang-5-640w.jpg"], "방콕": ["bangkok-1-640w.jpg", "bangkok-2-640w.jpg", "bangkok-3-640w.jpg"], "타이베이": ["taipei-1-640w.jpg", "taipei-2-640w.jpg", "taipei-3-640w.jpg", "taipei-4-640w.jpg"], "서울": ["seoul-1-640w.jpg"], "홍콩": ["hongkong-1-640w.jpg", "hongkong-2-640w.jpg"], "싱가포르": ["singapore-1-640w.jpg", "singapore-2-640w.jpg"], "발리": ["bali-1-640w.jpg", "bali-2-640w.jpg"], "덴파사르": ["bali-1-640w.jpg", "bali-2-640w.jpg"], "세부": ["cebu-1-640w.jpg", "cebu-2-640w.jpg"], "나트랑": ["nhatrang-1-640w.jpg", "nhatrang-2-640w.jpg"], "냐짱": ["nhatrang-1-640w.jpg", "nhatrang-2-640w.jpg"], "파리": ["paris-1-640w.jpg", "paris-2-640w.jpg"], "런던": ["london-1-640w.jpg", "london-2-640w.jpg"], "로마": ["rome-1-640w.jpg", "rome-2-640w.jpg"], "뉴욕": ["newyork-1-640w.jpg", "newyork-2-640w.jpg"], "호놀룰루": ["honolulu-1-640w.jpg", "honolulu-2-640w.jpg"], "하와이": ["honolulu-1-640w.jpg", "honolulu-2-640w.jpg"], "일본": ["fukuoka-1-640w.jpg", "fukuoka-2-640w.jpg", "fukuoka-3-640w.jpg", "fukuoka-4-640w.jpg", "osaka-1-640w.jpg", "osaka-2-640w.jpg", "osaka-3-640w.jpg", "sapporo-1-640w.jpg", "sapporo-2-640w.jpg", "sapporo-3-640w.jpg", "sapporo-4-640w.jpg", "tokyo-1-640w.jpg", "tokyo-2-640w.jpg", "tokyo-3-640w.jpg", "tokyo-5-640w.jpg"], "태국": ["bangkok-1-640w.jpg", "bangkok-2-640w.jpg", "bangkok-3-640w.jpg"], "베트남": ["danang-1-640w.jpg", "danang-2-640w.jpg", "danang-3-640w.jpg", "danang-5-640w.jpg", "nhatrang-1-640w.jpg", "nhatrang-2-640w.jpg"], "대만": ["taipei-1-640w.jpg", "taipei-2-640w.jpg", "taipei-3-640w.jpg", "taipei-4-640w.jpg"], "대한민국": ["busan-1-640w.jpg", "busan-2-640w.jpg", "busan-3-640w.jpg", "busan-4-640w.jpg", "gangneung-1-640w.jpg", "gangneung-2-640w.jpg", "gangneung-3-640w.jpg", "gyeongju-1-640w.jpg", "gyeongju-2-640w.jpg", "gyeongju-3-640w.jpg", "gyeongju-4-640w.jpg", "jeju-1-640w.jpg", "jeju-2-640w.jpg", "jeju-3-640w.jpg", "jeju-alt-1-640w.jpg", "jeju-alt-2-640w.jpg", "seoul-1-640w.jpg", "yeosu-1-640w.jpg", "yeosu-2-640w.jpg", "yeosu-3-640w.jpg", "yeosu-4-640w.jpg"], "한국": ["busan-1-640w.jpg", "busan-2-640w.jpg", "busan-3-640w.jpg", "busan-4-640w.jpg", "gangneung-1-640w.jpg", "gangneung-2-640w.jpg", "gangneung-3-640w.jpg", "gyeongju-1-640w.jpg", "gyeongju-2-640w.jpg", "gyeongju-3-640w.jpg", "gyeongju-4-640w.jpg", "jeju-1-640w.jpg", "jeju-2-640w.jpg", "jeju-3-640w.jpg", "jeju-alt-1-640w.jpg", "jeju-alt-2-640w.jpg", "seoul-1-640w.jpg", "yeosu-1-640w.jpg", "yeosu-2-640w.jpg", "yeosu-3-640w.jpg", "yeosu-4-640w.jpg"], "프랑스": ["paris-1-640w.jpg", "paris-2-640w.jpg"], "영국": ["london-1-640w.jpg", "london-2-640w.jpg"], "United Kingdom": ["london-1-640w.jpg", "london-2-640w.jpg"], "이탈리아": ["rome-1-640w.jpg", "rome-2-640w.jpg"], "미국": ["newyork-1-640w.jpg", "newyork-2-640w.jpg", "honolulu-1-640w.jpg", "honolulu-2-640w.jpg"], "United States": ["newyork-1-640w.jpg", "newyork-2-640w.jpg", "honolulu-1-640w.jpg", "honolulu-2-640w.jpg"], "인도네시아": ["bali-1-640w.jpg", "bali-2-640w.jpg"], "필리핀": ["cebu-1-640w.jpg", "cebu-2-640w.jpg"], "__cat_esim": ["tokyo-2-640w.jpg", "seoul-1-640w.jpg", "sapporo-1-640w.jpg", "bangkok-1-640w.jpg"], "__cat_flight": ["sapporo-1-640w.jpg", "tokyo-5-640w.jpg", "bangkok-1-640w.jpg", "taipei-2-640w.jpg"], "__cat_hotel": ["jeju-alt-1-640w.jpg", "fukuoka-2-640w.jpg", "sapporo-2-640w.jpg", "osaka-3-640w.jpg"], "__cat_transfer": ["busan-1-640w.jpg", "danang-5-640w.jpg", "sapporo-2-640w.jpg", "bangkok-3-640w.jpg"], "__cat_attraction": ["gyeongju-3-640w.jpg", "jeju-3-640w.jpg", "osaka-2-640w.jpg", "taipei-2-640w.jpg"], "__cat_tour": ["gyeongju-3-640w.jpg", "jeju-3-640w.jpg", "taipei-4-640w.jpg", "fukuoka-1-640w.jpg"], "__cat_rail": ["osaka-3-640w.jpg", "tokyo-5-640w.jpg", "seoul-1-640w.jpg", "bangkok-3-640w.jpg"], "__cat_other": ["busan-4-640w.jpg", "fukuoka-1-640w.jpg", "yeosu-4-640w.jpg", "taipei-4-640w.jpg"]}, "groups": {"tokyo": ["도쿄"], "osaka": ["오사카", "교토"], "fukusap": ["후쿠오카", "삿포로"], "danbkk": ["다낭", "방콕"], "taipei": ["타이베이"], "jejubusan": ["제주", "부산", "제주시"]}};
     var BOT_RE = /bot|crawl|spider|slurp|yeti|bingpreview|google-extended|gptbot|oai-searchbot|chatgpt-user|claude|anthropic|perplexity|ccbot|facebookexternalhit|twitterbot|linkedinbot|applebot|discordbot|telegrambot|whatsapp|embedly/i;
     if (BOT_RE.test(navigator.userAgent || '')) return;
     if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
@@ -1472,20 +1687,20 @@
     if (!section || !window.fetch) return;
     var grid = section.querySelector('[data-stories-grid]');
     var metaEl = section.querySelector('[data-stories-meta]');
-    var btns = [].slice.call(section.querySelectorAll('[data-stories-next]'));
+    var emptyEl = section.querySelector('[data-deal-empty]');
+    var nextBtns = [].slice.call(section.querySelectorAll('[data-stories-next]'));
+    var tabBtns = [].slice.call(section.querySelectorAll('[data-deal-tab]'));
+    var chipBtns = [].slice.call(section.querySelectorAll('[data-deal-city]'));
+    var wishToggle = section.querySelector('[data-wish-toggle]');
+    var wishCountEl = section.querySelector('[data-wish-count]');
     if (!grid) return;
     var LANG = CFG.lang;
-    var COUNT = 8, N_T1 = 6, SHARD_N = CFG.shards || 10;
-    /* 고전환 실결제 상품 우선 가중치 (v15): 1순위 klook·tiqets·trip.com·airalo·yesim·aviasales / 2순위 픽업·렌터카·수하물 */
-    var TIER = { klook: 1, tiqets: 1, 'trip.com': 1, airalo: 1, yesim: 1, aviasales: 1,
-                 welcomepickups: 2, gettransfer: 2, localrent: 2, economybookings: 2, getrentacar: 2, radicalstorage: 2 };
+    var COUNT = 8, SHARD_N = CFG.shards || 10;
+    var TIER1 = { klook: 1, tiqets: 1, 'trip.com': 1, airalo: 1, yesim: 1, aviasales: 1 };
     var BASE_W = { klook: 9, tiqets: 9, 'trip.com': 8, airalo: 8, yesim: 3, aviasales: 6,
                    welcomepickups: 2.6, gettransfer: 2.0, localrent: 2.0, economybookings: 1.5, getrentacar: 1.5, radicalstorage: 1.2 };
-    var KO_CITY = {}, KO_ESIM = {}, KO_FLIGHT = {}, KO_AREA = {};
-    (CFG.koCity || []).forEach(function (c) { KO_CITY[c] = 1; KO_AREA[c] = 1; });
-    (CFG.koArea || []).forEach(function (c) { KO_AREA[c] = 1; });
-    (CFG.koEsim || []).forEach(function (c) { KO_ESIM[c] = 1; });
-    (CFG.koFlight || []).forEach(function (c) { KO_FLIGHT[c] = 1; });
+    var KO = CFG.ko || { core: {}, more: {}, area: {}, esim: {}, esimCore: {}, flight: {} };
+    function inMap(m, k) { return !!(m && m[k]); }
 
     function shuffle(a) { for (var i = a.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)); var t = a[i]; a[i] = a[j]; a[j] = t; } return a; }
     function hashStr(s) { var h = 0; for (var i = 0; i < s.length; i++) h = (h * 31 + s.charCodeAt(i)) >>> 0; return h; }
@@ -1496,16 +1711,40 @@
       if (c === 'esim' || c === 'flight' || c === 'hotel' || c === 'transfer' || c === 'attraction' || c === 'tour' || c === 'rail') return c;
       return 'other';
     }
+    function tabOf(x) {
+      if (x.subcategory === 'car_rental' || x.subcategory === 'luggage_storage' || x.partner === 'radicalstorage') return 'other';
+      var c = x.category;
+      if (c === 'attraction' || c === 'tour') return 'tour';
+      if (c === 'flight') return 'flight';
+      if (c === 'hotel') return 'hotel';
+      if (c === 'esim') return 'esim';
+      if (c === 'transfer' || c === 'rail') return 'pickup';
+      return 'other';
+    }
+    function ctaOf(x) {
+      var c = catKey(x);
+      if (c === 'flight' || c === 'transfer' || c === 'car_rental') return CFG.cta.deal;
+      if (c === 'esim' || c === 'other') return CFG.cta.plan;
+      return CFG.cta.book;
+    }
+    function fmtPrice(p) {
+      p = String(p || '').trim();
+      if (!p) return '';
+      if (LANG !== 'ko') return p;
+      if (p.charAt(0) === '₩') return p;
+      var m = p.match(/^(?:USD\s*\$?\s*([0-9][0-9,]*(?:\.[0-9]+)?))$|^(?:([0-9][0-9,]*(?:\.[0-9]+)?)\s*USD)$|^\$\s*([0-9][0-9,]*(?:\.[0-9]+)?)$/i);
+      if (!m) return p;
+      var num = parseFloat((m[1] || m[2] || m[3]).replace(/,/g, ''));
+      var krw = num * 1400;
+      krw = krw >= 1000 ? Math.round(krw / 100) * 100 : Math.round(krw);
+      return '약 ₩' + krw.toLocaleString('en-US');
+    }
     function koRelevant(x) {
       if (LANG !== 'ko') return true;
-      if (x.category === 'esim') return !!KO_ESIM[x.city || ''];
-      if (x.partner === 'aviasales') return !!KO_FLIGHT[x.city || ''];
-      return !!KO_AREA[x.city || ''];
-    }
-    function narrow(list, minN) {
-      if (LANG !== 'ko') return list;
-      var pref = list.filter(koRelevant);
-      return pref.length >= minN ? pref : list;
+      var c = x.city || '';
+      if (x.category === 'esim') return inMap(KO.esim, c);
+      if (x.partner === 'aviasales') return inMap(KO.flight, c);
+      return inMap(KO.core, c) || inMap(KO.more, c) || inMap(KO.area, c);
     }
     function weightOf(x) {
       var w = BASE_W[x.partner] || 1;
@@ -1513,98 +1752,86 @@
       if (x.price_hint) w *= 1.3;
       if (LANG === 'ko') {
         var c = x.city || '';
-        if (x.category === 'esim') w *= KO_ESIM[c] ? 3.2 : 0.22;
-        else if (x.partner === 'aviasales') w *= KO_FLIGHT[c] ? 4.5 : 0.10;
-        else w *= KO_AREA[c] ? 4.0 : 0.10;
+        if (x.category === 'esim') w *= inMap(KO.esim, c) ? (inMap(KO.esimCore, c) ? 5.0 : 0.45) : 0.02;
+        else if (x.partner === 'aviasales') w *= inMap(KO.flight, c) ? (inMap(KO.flightCore, c) ? 4.5 : 0.35) : 0.02;
+        else w *= inMap(KO.core, c) ? 4.0 : (inMap(KO.more, c) ? 2.2 : 0.03);
       }
       return w;
     }
-    function wpick(list, picked, used) {
-      var cand = [], i, x;
-      for (i = 0; i < list.length; i++) { x = list[i]; if (!picked[x.id]) cand.push(x); }
-      if (!cand.length) return null;
-      if (used) {
-        var alt = [];
-        for (i = 0; i < cand.length; i++) if (!used[cand[i].partner]) alt.push(cand[i]);
-        if (alt.length) cand = alt;
+    function cityMatch(x, g) {
+      if (!g || g === 'all') return true;
+      var c = x.city || '';
+      if (x.category === 'esim') {
+        if (g === 'tokyo' || g === 'osaka' || g === 'fukusap') return c === '일본';
+        if (g === 'danbkk') return c === '태국' || c === '베트남';
+        if (g === 'taipei') return c === '대만';
+        if (g === 'jejubusan') return c === '대한민국' || c === '한국';
       }
-      var tot = 0, ws = [], w;
-      for (i = 0; i < cand.length; i++) { w = weightOf(cand[i]); ws.push(w); tot += w; }
-      var r = Math.random() * tot;
-      for (i = 0; i < cand.length; i++) { r -= ws[i]; if (r <= 0) return cand[i]; }
-      return cand[cand.length - 1];
+      var list = CFG.groups[g] || [];
+      return list.indexOf(c) >= 0;
     }
-    function pickSet(all, seen) {
-      var cand = [], i, x;
-      for (i = 0; i < all.length; i++) if (!seen[all[i].id]) cand.push(all[i]);
-      if (cand.length < COUNT) cand = all.slice();
-      var t1 = [], t2 = [];
-      for (i = 0; i < cand.length; i++) {
-        x = cand[i];
-        if (TIER[x.partner] === 1) t1.push(x); else t2.push(x);
-      }
-      var exp = [], esim = [], flight = [], hotel = [];
-      for (i = 0; i < t1.length; i++) {
-        x = t1[i];
-        if (x.partner === 'aviasales') flight.push(x);
-        else if (x.category === 'esim') esim.push(x);
-        else if (x.category === 'hotel') hotel.push(x);
-        else exp.push(x);
-      }
-      exp = narrow(exp, 4); esim = narrow(esim, 4); flight = narrow(flight, 2); hotel = narrow(hotel, 2);
-      var picks = [], picked = {}, used = {};
-      function take(list) {
-        if (!list || !list.length) return null;
-        var y = wpick(list, picked, used);
-        if (y) { picks.push(y); picked[y.id] = 1; used[y.partner] = 1; }
-        return y;
-      }
-      take(exp); take(exp);
-      take(esim); take(esim);
-      take(flight);
-      take(hotel);
-      while (picks.length < N_T1) {
-        var rest = t1.filter(function (z) { return !picked[z.id]; });
-        if (!take(rest)) break;
-      }
-      var pickupAll = t2.filter(function (z) { return z.partner === 'welcomepickups' || z.partner === 'gettransfer'; });
-      var auxAll = t2.filter(function (z) { return z.partner === 'localrent' || z.partner === 'economybookings' || z.partner === 'getrentacar' || z.partner === 'radicalstorage'; });
-      /* ko: 보조 카드도 인기 지역(한국인 여행자 기준) 우선 — 없으면 일반 풀로 완화 */
-      var pickupKo = LANG === 'ko' ? pickupAll.filter(koRelevant) : pickupAll;
-      var auxKo = LANG === 'ko' ? auxAll.filter(koRelevant) : auxAll;
-      var firstPool = pickupKo.length ? pickupKo : (auxKo.length ? auxKo : (LANG === 'ko' ? [] : pickupAll));
-      if (firstPool.length) take(firstPool);
-      if (picks.length < COUNT && auxKo.length) take(auxKo);
-      if (picks.length < COUNT && pickupAll.length) take(pickupAll);
-      if (picks.length < COUNT && auxAll.length) take(auxAll);
-      if (picks.length < COUNT) take(t2);
-      while (picks.length < COUNT) {
-        var rest2 = t2.filter(function (z) { return !picked[z.id]; });
-        if (!take(rest2)) break;
-      }
-      while (picks.length < COUNT) {
-        var rest3 = t1.filter(function (z) { return !picked[z.id]; });
-        if (!take(rest3)) break;
-      }
-      shuffle(picks);
-      return picks.slice(0, COUNT);
+    var state = { tab: 'all', city: 'all', kw: '', wishOnly: false };
+    var KW = [];
+    function setKw(s) { KW = (s || '').split(',').map(function (z) { return z.replace(/^\s+|\s+$/g, ''); }).filter(Boolean); }
+    function kwHit(x) {
+      if (!KW.length) return true;
+      var hay = ((x.city || '') + ' ' + (x.title_ko || '') + ' ' + (x.title_en || '')).toLowerCase();
+      for (var i = 0; i < KW.length; i++) if (hay.indexOf(KW[i].toLowerCase()) >= 0) return true;
+      return false;
+    }
+    function matches(x) {
+      if (!koRelevant(x)) return false;
+      if (state.tab !== 'all' && tabOf(x) !== state.tab) return false;
+      if (!cityMatch(x, state.city)) return false;
+      if (!kwHit(x)) return false;
+      return true;
     }
 
-    /* ---- localStorage modu_seen_pool (겹치지 않는 랜덤) ---- */
-    var seen = {}, seenArr = [];
+    /* ---- 찜 목록 (localStorage) ---- */
+    var WISH_ID = 'modu_wish_v1', wish = [], wishIds = {};
     try {
-      var rawSeen = JSON.parse(localStorage.getItem('modu_seen_pool') || '[]');
-      if (Object.prototype.toString.call(rawSeen) === '[object Array]') {
-        for (var si = 0; si < rawSeen.length; si++) { var sid = String(rawSeen[si]); if (!seen[sid]) { seen[sid] = 1; seenArr.push(sid); } }
-        if (seenArr.length > 4000) { var drop = seenArr.splice(0, seenArr.length - 4000); for (var di = 0; di < drop.length; di++) delete seen[drop[di]]; }
+      var rw = JSON.parse(localStorage.getItem(WISH_ID) || '[]');
+      if (Object.prototype.toString.call(rw) === '[object Array]') {
+        for (var wi = 0; wi < rw.length; wi++) { var wo = rw[wi]; if (wo && wo.id && !wishIds[wo.id]) { wishIds[wo.id] = 1; wish.push(wo); } }
       }
     } catch (e) {}
-    function seenAdd(ids) {
-      for (var i = 0; i < ids.length; i++) { if (!seen[ids[i]]) { seen[ids[i]] = 1; seenArr.push(ids[i]); } }
-      if (seenArr.length > 4000) { var drop = seenArr.splice(0, seenArr.length - 4000); for (var d = 0; d < drop.length; d++) delete seen[drop[d]]; }
-      try { localStorage.setItem('modu_seen_pool', JSON.stringify(seenArr)); } catch (e) {}
+    function saveWish() { try { localStorage.setItem(WISH_ID, JSON.stringify(wish)); } catch (e) {} }
+    function slimItem(x) {
+      var o = { id: x.id, partner: x.partner, category: x.category, city: x.city, title_ko: x.title_ko, title_en: x.title_en, url: x.url };
+      if (x.image) o.image = x.image;
+      if (x.price_hint) o.price_hint = x.price_hint;
+      if (x.subcategory) o.subcategory = x.subcategory;
+      return o;
+    }
+    function toggleWish(id) {
+      if (wishIds[id]) {
+        delete wishIds[id];
+        for (var i = 0; i < wish.length; i++) if (wish[i].id === id) { wish.splice(i, 1); break; }
+      } else {
+        var src = null;
+        for (var k = 0; k < allItems.length; k++) if (allItems[k].id === id) { src = allItems[k]; break; }
+        if (!src) return;
+        wishIds[id] = 1; wish.push(slimItem(src));
+      }
+      saveWish(); paintWish();
+      if (state.wishOnly) renderWishList(); else paintCardWish();
+    }
+    function paintWish() {
+      if (wishCountEl) wishCountEl.textContent = String(wish.length);
+      if (wishToggle) wishToggle.setAttribute('aria-pressed', state.wishOnly ? 'true' : 'false');
+    }
+    function paintCardWish() {
+      var btns = grid.querySelectorAll('.story-wish');
+      for (var i = 0; i < btns.length; i++) {
+        var id = btns[i].getAttribute('data-wish');
+        var on = !!wishIds[id];
+        btns[i].classList.toggle('is-on', on);
+        btns[i].setAttribute('aria-pressed', on ? 'true' : 'false');
+        btns[i].setAttribute('aria-label', on ? CFG.text.wishOn : CFG.text.wish);
+      }
     }
 
+    /* ---- 풀 샤드 로드 ---- */
     var loaded = {}, allItems = [], version = '', busy = false;
     function shardUrl(i) { return CFG.data + 'pool-' + i + '.json' + (version ? '?v=' + version : ''); }
     function fetchShard(i) {
@@ -1619,12 +1846,46 @@
         return arr;
       });
     }
-    function randomShardIdxs(exclude, n) {
-      var pool = [], i;
-      for (i = 0; i < SHARD_N; i++) if (!exclude || !exclude[i]) pool.push(i);
-      if (pool.length < n) { pool = []; for (i = 0; i < SHARD_N; i++) pool.push(i); }
-      shuffle(pool);
-      return pool.slice(0, Math.min(n, pool.length));
+    function unfetchedIdxs() { var out = []; for (var i = 0; i < SHARD_N; i++) if (!loaded[i]) out.push(i); return shuffle(out); }
+    function ensureShards(total) {
+      total = total || 2;
+      if (Object.keys(loaded).length >= total) return Promise.resolve();
+      var idxs = unfetchedIdxs().slice(0, Math.min(total - Object.keys(loaded).length, SHARD_N));
+      if (!idxs.length) return Promise.resolve();
+      section.setAttribute('data-stories-shards', Object.keys(loaded).map(String).join(','));
+      return Promise.all(idxs.map(fetchShard)).catch(function () {});
+    }
+    function countMatch(seen) {
+      var n = 0;
+      for (var i = 0; i < allItems.length; i++) { var x = allItems[i]; if (!seen[x.id] && matches(x)) n++; }
+      return n;
+    }
+    function ensureCandidates(seen, cb) {
+      var tries = 0;
+      function step() {
+        if (countMatch(seen) >= COUNT * 3 || tries >= 5 || Object.keys(loaded).length >= SHARD_N) { cb(); return; }
+        tries++;
+        var idxs = unfetchedIdxs().slice(0, 2);
+        if (!idxs.length) { cb(); return; }
+        section.setAttribute('data-stories-shards', Object.keys(loaded).concat(idxs).map(String).join(','));
+        Promise.all(idxs.map(fetchShard)).then(step).catch(function () { cb(); });
+      }
+      step();
+    }
+
+    /* ---- 겹치지 않는 랜덤 (localStorage modu_seen_pool) ---- */
+    var seen = {}, seenArr = [];
+    try {
+      var rawSeen = JSON.parse(localStorage.getItem('modu_seen_pool') || '[]');
+      if (Object.prototype.toString.call(rawSeen) === '[object Array]') {
+        for (var si = 0; si < rawSeen.length; si++) { var sid = String(rawSeen[si]); if (!seen[sid]) { seen[sid] = 1; seenArr.push(sid); } }
+        if (seenArr.length > 4000) { var drop = seenArr.splice(0, seenArr.length - 4000); for (var di = 0; di < drop.length; di++) delete seen[drop[di]]; }
+      }
+    } catch (e) {}
+    function seenAdd(ids) {
+      for (var i = 0; i < ids.length; i++) { if (!seen[ids[i]]) { seen[ids[i]] = 1; seenArr.push(ids[i]); } }
+      if (seenArr.length > 4000) { var drop = seenArr.splice(0, seenArr.length - 4000); for (var d = 0; d < drop.length; d++) delete seen[drop[d]]; }
+      try { localStorage.setItem('modu_seen_pool', JSON.stringify(seenArr)); } catch (e) {}
     }
     function fallbackPhoto(x) {
       var lists = CFG.photos, city = x.city || '', l = lists[city] || null, k;
@@ -1639,6 +1900,7 @@
     }
     function storyLine(x, used) {
       var arr = (CFG.tpl[catKey(x)] || CFG.tpl.other || CFG.tpl.transfer || ['']);
+      if (LANG !== 'ko') { var nc = []; for (var ni = 0; ni < arr.length; ni++) if (arr[ni].indexOf('{city}') < 0) nc.push(arr[ni]); if (nc.length) arr = nc; }
       var cands = [], i;
       for (i = 0; i < arr.length; i++) if (!used || !used[arr[i]]) cands.push(arr[i]);
       if (!cands.length) cands = arr;
@@ -1668,18 +1930,25 @@
       title.textContent = (LANG === 'ko' ? (x.title_ko || x.title_en) : (x.title_en || x.title_ko)) || '';
       var row = document.createElement('span'); row.className = 'story-row';
       var price = document.createElement('span'); price.className = 'story-price';
-      if (x.price_hint) price.textContent = x.price_hint; else price.style.display = 'none';
-      var cta = document.createElement('span'); cta.className = 'story-cta'; cta.textContent = CFG.text.cta;
+      var ptxt = fmtPrice(x.price_hint);
+      if (ptxt) price.textContent = ptxt; else price.style.display = 'none';
+      var cta = document.createElement('span'); cta.className = 'story-cta'; cta.textContent = ctaOf(x);
       row.appendChild(price); row.appendChild(cta);
       body.appendChild(kicker); body.appendChild(line); body.appendChild(title); body.appendChild(row);
       a.appendChild(media); a.appendChild(body);
-      var card = document.createElement('article'); card.className = 'story-card'; card.setAttribute('data-story-id', x.id);
-      card.setAttribute('data-partner', x.partner); card.setAttribute('data-cat', catKey(x)); card.setAttribute('data-city', x.city || '');
+      var card = document.createElement('article'); card.className = 'story-card';
+      card.setAttribute('data-story-id', x.id);
+      card.setAttribute('data-partner', x.partner); card.setAttribute('data-cat', catKey(x)); card.setAttribute('data-tab', tabOf(x)); card.setAttribute('data-city', x.city || '');
       card.appendChild(a);
+      var wb = document.createElement('button'); wb.type = 'button'; wb.className = 'story-wish'; wb.setAttribute('data-wish', x.id);
+      var won = !!wishIds[x.id];
+      wb.setAttribute('aria-pressed', won ? 'true' : 'false'); wb.setAttribute('aria-label', won ? CFG.text.wishOn : CFG.text.wish);
+      if (won) wb.classList.add('is-on');
+      wb.textContent = '♥';
+      card.appendChild(wb);
       return card;
     }
-    function renderSet(items) {
-      if (!items || items.length < 4) return;
+    function renderList(items, addSeen) {
       var frag = document.createDocumentFragment();
       grid.innerHTML = '';
       var usedLines = {};
@@ -1688,8 +1957,9 @@
       var ids = items.map(function (z) { return z.id; });
       grid.setAttribute('data-stories-count', String(items.length));
       grid.setAttribute('data-story-ids', ids.join(','));
-      seenAdd(ids);
+      if (addSeen) seenAdd(ids);
       section.setAttribute('data-stories-ready', '1');
+      if (emptyEl) emptyEl.classList.toggle('is-on', items.length === 0);
     }
     function paintMeta(m) {
       if (!metaEl) return;
@@ -1697,6 +1967,123 @@
       var n = Number(m.total || CFG.total || 10000).toLocaleString('en-US');
       metaEl.textContent = CFG.text.meta.replace('{n}', n).replace('{date}', d);
     }
+
+    /* ---- 랜덤 추출 (가중치 + 파트너·도시 다양성, ko 는 상위 7장 Tier1) ---- */
+    function wpick(pool, picked, usedP, usedC) {
+      var alt = [], i, z;
+      for (i = 0; i < pool.length; i++) if (!picked[pool[i].id]) alt.push(pool[i]);
+      if (!alt.length) return null;
+      var a2 = []; for (i = 0; i < alt.length; i++) if (!usedP[alt[i].partner]) a2.push(alt[i]);
+      if (a2.length) alt = a2;
+      var a3 = []; for (i = 0; i < alt.length; i++) if (!usedC[alt[i].city]) a3.push(alt[i]);
+      if (a3.length) alt = a3;
+      var tot = 0, ws = [];
+      for (i = 0; i < alt.length; i++) { z = weightOf(alt[i]); ws.push(z); tot += z; }
+      var r = Math.random() * tot;
+      for (i = 0; i < alt.length; i++) { r -= ws[i]; if (r <= 0) return alt[i]; }
+      return alt[alt.length - 1];
+    }
+    function pickSet(list, seenIds) {
+      var cand = [], i, x;
+      for (i = 0; i < list.length; i++) { x = list[i]; if (matches(x) && !seenIds[x.id]) cand.push(x); }
+      if (cand.length < COUNT) {
+        cand = [];
+        for (i = 0; i < list.length; i++) { x = list[i]; if (matches(x)) cand.push(x); }
+      }
+      if (!cand.length) return [];
+      var picks = [], picked = {}, usedP = {}, usedC = {};
+      var t1 = [], t2 = [];
+      for (i = 0; i < cand.length; i++) { if (TIER1[cand[i].partner]) t1.push(cand[i]); else t2.push(cand[i]); }
+      function take(pool, forceTab) {
+        if (!pool || !pool.length) return null;
+        var sub = [];
+        for (var k = 0; k < pool.length; k++) {
+          var z = pool[k];
+          if (picked[z.id]) continue;
+          if (forceTab && tabOf(z) !== forceTab) continue;
+          sub.push(z);
+        }
+        var y = wpick(sub, picked, usedP, usedC);
+        if (y) { picks.push(y); picked[y.id] = 1; usedP[y.partner] = 1; usedC[y.city] = 1; }
+        return y;
+      }
+      var slotOrder = ['tour', 'flight', 'hotel', 'esim', 'tour', 'hotel', 'esim'];
+      var t1Target = Math.min(7, COUNT);
+      for (var s = 0; s < slotOrder.length && picks.length < t1Target; s++) take(t1, slotOrder[s]);
+      var guard = 0;
+      while (picks.length < t1Target && guard++ < 40) { if (!take(t1, null)) break; }
+      if (picks.length < COUNT) take(t2, 'pickup');
+      if (picks.length < COUNT) take(t2, 'other');
+      guard = 0;
+      while (picks.length < COUNT && guard++ < 60) {
+        if (!take(t1, null)) { if (!take(t2, null)) break; }
+      }
+      shuffle(picks);
+      return picks.slice(0, COUNT);
+    }
+
+    /* ---- 렌더 흐름 ---- */
+    function paintControls() {
+      for (var i = 0; i < tabBtns.length; i++) {
+        var on = tabBtns[i].getAttribute('data-deal-tab') === state.tab;
+        tabBtns[i].setAttribute('aria-selected', on ? 'true' : 'false');
+        tabBtns[i].classList.toggle('is-on', on);
+      }
+      for (var j = 0; j < chipBtns.length; j++) {
+        var on2 = chipBtns[j].getAttribute('data-deal-city') === state.city;
+        chipBtns[j].setAttribute('aria-pressed', on2 ? 'true' : 'false');
+        chipBtns[j].classList.toggle('is-on', on2);
+      }
+      paintWish();
+    }
+    function renderWishList() {
+      var items = wish.slice();
+      renderList(items, false);
+      grid.setAttribute('data-wish-view', '1');
+      section.setAttribute('data-deal-state', JSON.stringify(state));
+    }
+    function refresh(useSeen) {
+      if (state.wishOnly) { renderWishList(); return; }
+      busy = true;
+      ensureCandidates(seen, function () {
+        var picks = pickSet(allItems, useSeen === false ? {} : seen);
+        renderList(picks, true);
+        grid.removeAttribute('data-wish-view');
+        section.setAttribute('data-deal-state', JSON.stringify(state));
+        busy = false;
+      });
+    }
+    function applyFilter(tab, city, kw) {
+      state.tab = tab || 'all'; state.city = city || 'all'; state.kw = kw || ''; state.wishOnly = false;
+      setKw(state.kw);
+      paintControls();
+      refresh(true);
+    }
+    window.__moduDealFilter = applyFilter;
+
+    /* 탭 · 칩 · 찜 · 다음 버튼 */
+    section.addEventListener('click', function (ev) {
+      var t = ev.target;
+      var tb = t.closest ? t.closest('[data-deal-tab]') : null;
+      if (tb && section.contains(tb)) { applyFilter(tb.getAttribute('data-deal-tab'), state.city, ''); return; }
+      var cb = t.closest ? t.closest('[data-deal-city]') : null;
+      if (cb && section.contains(cb)) { applyFilter(state.tab, cb.getAttribute('data-deal-city'), ''); return; }
+      var wb = t.closest ? t.closest('[data-wish]') : null;
+      if (wb) { ev.preventDefault(); toggleWish(wb.getAttribute('data-wish')); return; }
+      var nb = t.closest ? t.closest('[data-stories-next]') : null;
+      if (nb) {
+        if (busy) return;
+        if (state.wishOnly) state.wishOnly = false;
+        paintControls(); refresh(true); return;
+      }
+      var wt = t.closest ? t.closest('[data-wish-toggle]') : null;
+      if (wt) {
+        state.wishOnly = !state.wishOnly;
+        paintControls();
+        if (state.wishOnly) { renderWishList(); }
+        else { refresh(true); }
+      }
+    });
     grid.addEventListener('error', function (e) {
       var t = e.target;
       if (t && t.tagName === 'IMG' && t.getAttribute('data-fb') && t.getAttribute('data-fb-used') !== '1') {
@@ -1705,24 +2092,72 @@
       }
     }, true);
 
-    function nextSet() {
-      if (busy) return;
-      busy = true;
-      var un = 0;
-      for (var i = 0; i < allItems.length; i++) if (!seen[allItems[i].id]) un++;
-      var load = Promise.resolve();
-      if (un < 40) {
-        var ex = {}; for (var k in loaded) ex[k] = 1;
-        load = Promise.all(randomShardIdxs(ex, 2).map(fetchShard)).catch(function () {});
-      }
-      load.then(function () {
-        renderSet(pickSet(allItems, seen));
-        busy = false;
-      });
-    }
-    for (var bi = 0; bi < btns.length; bi++) btns[bi].addEventListener('click', nextSet);
+    /* 상단 트렌드 티커 클릭 → 해당 필터로 이동 */
+    var tick = document.querySelector('[data-tick]');
+    if (tick) tick.addEventListener('click', function (ev) {
+      var a = ev.target.closest ? ev.target.closest('.tick-item') : null;
+      if (!a) return;
+      ev.preventDefault();
+      applyFilter(a.getAttribute('data-deal-tab') || 'all', a.getAttribute('data-deal-city') || 'all', a.getAttribute('data-deal-kw') || '');
+      var y = section.getBoundingClientRect().top + window.pageYOffset - 70;
+      try { window.scrollTo({ top: y, behavior: 'smooth' }); } catch (e) { window.scrollTo(0, y); }
+    });
 
-    /* 초기 로드: pool-meta.json(버전·최신 건수) → 무작위 샤드 2개 → 겹치지 않는 8카드 */
+    /* ---- TOP 3 (에디터 픽) 랜덤 교체 ---- */
+    var top3 = document.querySelector('[data-top3]');
+    function buildTop3Item(x, rank) {
+      var fb = CFG.photo + fallbackPhoto(x);
+      var li = document.createElement('li'); li.className = 'top3-item';
+      li.setAttribute('data-top3-item', ''); li.setAttribute('data-story-id', x.id); li.setAttribute('data-tab', tabOf(x)); li.setAttribute('data-partner', x.partner);
+      var rk = document.createElement('span'); rk.className = 'top3-rank'; rk.setAttribute('aria-hidden', 'true'); rk.textContent = String(rank);
+      var a = document.createElement('a'); a.className = 'top3-link'; a.href = x.url; a.target = '_blank'; a.rel = 'sponsored noopener';
+      var media = document.createElement('span'); media.className = 'top3-media';
+      var img = document.createElement('img'); img.setAttribute('alt', ''); img.setAttribute('width', '640'); img.setAttribute('height', '480');
+      img.setAttribute('loading', 'lazy'); img.setAttribute('decoding', 'async'); img.setAttribute('referrerpolicy', 'no-referrer');
+      img.setAttribute('data-fb', fb); img.src = x.image || fb;
+      media.appendChild(img);
+      var body = document.createElement('span'); body.className = 'top3-body';
+      var kicker = document.createElement('span'); kicker.className = 'top3-kicker';
+      kicker.textContent = (CFG.tab[tabOf(x)] || '') + ' · ' + (CFG.partners[x.partner] || x.partner);
+      var title = document.createElement('strong'); title.className = 'top3-title';
+      title.textContent = (LANG === 'ko' ? (x.title_ko || x.title_en) : (x.title_en || x.title_ko)) || '';
+      var line = document.createElement('span'); line.className = 'top3-line'; line.textContent = storyLine(x, null);
+      var row = document.createElement('span'); row.className = 'top3-row';
+      var price = document.createElement('span'); price.className = 'top3-price';
+      var ptxt = fmtPrice(x.price_hint); if (ptxt) price.textContent = ptxt; else price.style.display = 'none';
+      var cta = document.createElement('span'); cta.className = 'top3-cta'; cta.textContent = ctaOf(x);
+      row.appendChild(price); row.appendChild(cta);
+      body.appendChild(kicker); body.appendChild(title); body.appendChild(line); body.appendChild(row);
+      a.appendChild(media); a.appendChild(body);
+      li.appendChild(rk); li.appendChild(a);
+      return li;
+    }
+    function refreshTop3(exclude) {
+      if (!top3) return;
+      var ex = exclude || {};
+      var used = {}, picks = [];
+      function pluck(tabs, count) {
+        var pool = [], i, x;
+        for (i = 0; i < allItems.length; i++) { x = allItems[i]; if (!koRelevant(x) || ex[x.id] || used[x.id]) continue; if (tabs.indexOf(tabOf(x)) < 0) continue; pool.push(x); }
+        for (var c = 0; c < count && pool.length; c++) {
+          var y = wpick(pool, used, {}, {});
+          if (!y) break;
+          used[y.id] = 1; picks.push(y);
+        }
+      }
+      pluck(['flight'], 1);
+      pluck(['tour'], 1);
+      var third = Math.random() < 0.5 ? ['hotel'] : ['esim'];
+      pluck(third, 1);
+      if (picks.length < 3) pluck(['hotel', 'esim', 'tour', 'flight'], 3 - picks.length);
+      if (picks.length < 3) return;
+      top3.innerHTML = '';
+      for (var i = 0; i < picks.length; i++) top3.appendChild(buildTop3Item(picks[i], i + 1));
+      top3.setAttribute('data-top3-ready', '1');
+    }
+
+    /* 초기 로드: pool-meta.json → 무작위 샤드 2개 → 8카드 + TOP3 */
+    paintControls();
     fetch(CFG.data + 'pool-meta.json', { cache: 'no-cache' }).then(function (r) {
       return r.ok ? r.json() : null;
     }).catch(function () { return null; }).then(function (m) {
@@ -1732,16 +2167,75 @@
         if (m.updated_at) version = String(m.updated_at).replace(/[^0-9]/g, '').slice(0, 12);
         paintMeta(m);
       }
-      var idxs = randomShardIdxs(null, 2);
-      section.setAttribute('data-stories-shards', idxs.join(','));
-      return Promise.all(idxs.map(fetchShard));
+      return ensureShards(2);
     }).then(function () {
-      renderSet(pickSet(allItems, seen));
-    }).catch(function () { /* 네트워크 실패 시 정적 폴백 6카드 유지 */ });
+      var picks = pickSet(allItems, seen);
+      renderList(picks, true);
+      section.setAttribute('data-deal-state', JSON.stringify(state));
+      var ex = {}; for (var i = 0; i < picks.length; i++) ex[picks[i].id] = 1;
+      refreshTop3(ex);
+    }).catch(function () { /* 실패 시 정적 폴백 6카드 유지 */ });
+  })();
+  </script>
+  <script data-modu-calc="1">
+  (function () {
+    'use strict';
+    var CFG = {"rates": {"JPY": 9.2, "USD": 1400.0, "VND": 0.055, "THB": 40.0}, "sym": {"JPY": "¥", "USD": "$", "VND": "₫", "THB": "฿"}, "dec": {"JPY": 0, "USD": 2, "VND": 0, "THB": 2}, "curLabel": {"JPY": "円(¥)", "USD": "ドル($)", "VND": "ドン(₫)", "THB": "バーツ(฿)"}, "rateNote": {"JPY": "100円 = 920ウォン", "USD": "1ドル = 1,400ウォン", "VND": "1,000ドン = 55ウォン", "THB": "1バーツ = 40ウォン"}};
+    var root = document.querySelector('[data-qcalc]');
+    if (!root) return;
+    var rates = CFG.rates, sym = CFG.sym, dec = CFG.dec;
+    var cur = root.getAttribute('data-cur') || 'JPY';
+    var krwIn = root.querySelector('[data-calc-krw]');
+    var frnIn = root.querySelector('[data-calc-frn]');
+    var outEl = root.querySelector('[data-calc-out]');
+    var rateEl = root.querySelector('[data-calc-rate]');
+    var frnLabel = root.querySelector('[data-calc-frn-label]');
+    var chips = [].slice.call(root.querySelectorAll('[data-calc-cur]'));
+    var totalIn = root.querySelector('[data-calc-total]');
+    var peopleIn = root.querySelector('[data-calc-people]');
+    var ppEl = root.querySelector('[data-calc-pp]');
+    function num(v, d) { var n = parseFloat(v); return isFinite(n) && n >= 0 ? n : d; }
+    function fmt(n, d) { return Number(n).toLocaleString('en-US', { minimumFractionDigits: d, maximumFractionDigits: d }); }
+    function paintCur() {
+      for (var i = 0; i < chips.length; i++) {
+        var on = chips[i].getAttribute('data-calc-cur') === cur;
+        chips[i].setAttribute('aria-pressed', on ? 'true' : 'false');
+        chips[i].classList.toggle('is-on', on);
+      }
+      if (frnLabel) frnLabel.textContent = CFG.curLabel[cur];
+      if (rateEl) rateEl.textContent = CFG.rateNote[cur];
+    }
+    function fromKrw() {
+      var krw = num(krwIn.value, 0);
+      var f = krw / rates[cur];
+      frnIn.value = f.toFixed(dec[cur]);
+      if (outEl) outEl.textContent = sym[cur] + fmt(f, dec[cur]);
+    }
+    function fromFrn() {
+      var f = num(frnIn.value, 0);
+      var krw = Math.round(f * rates[cur]);
+      krwIn.value = String(krw);
+      if (outEl) outEl.textContent = sym[cur] + fmt(f, dec[cur]);
+    }
+    function split() {
+      var tot = num(totalIn.value, 0), ppl = Math.max(1, Math.floor(num(peopleIn.value, 1)));
+      if (ppEl) ppEl.textContent = '₩' + fmt(Math.round(tot / ppl), 0);
+    }
+    if (krwIn) krwIn.addEventListener('input', fromKrw);
+    if (frnIn) frnIn.addEventListener('input', fromFrn);
+    root.addEventListener('click', function (ev) {
+      var b = ev.target.closest ? ev.target.closest('[data-calc-cur]') : null;
+      if (!b) return;
+      cur = b.getAttribute('data-calc-cur');
+      paintCur(); fromKrw();
+    });
+    if (totalIn) totalIn.addEventListener('input', split);
+    if (peopleIn) peopleIn.addEventListener('input', split);
+    paintCur(); fromKrw(); split();
   })();
   </script>
 
 <script data-modu-langstore="1">(function(){try{document.addEventListener("click",function(e){var a=e.target&&e.target.closest?e.target.closest(".lang a"):null;if(!a)return;var c="";var h=(a.getAttribute("hreflang")||"").toLowerCase();if(h)c=h.split("-")[0];if(["ko","en","ja","zh","th"].indexOf(c)>=0&&window.localStorage)window.localStorage.setItem("modu_lang",c);},true);}catch(err){}})();</script>
-  <script src="../v11.js?v=15" defer></script>
+  <script src="../v11.js?v=17" defer></script>
 </body>
 </html>

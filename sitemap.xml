@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://modu-kr.github.io/en/</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://modu-kr.github.io/"/>
@@ -14,7 +14,7 @@
   </url>
   <url>
     <loc>https://modu-kr.github.io/ja/</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://modu-kr.github.io/"/>
@@ -26,7 +26,7 @@
   </url>
   <url>
     <loc>https://modu-kr.github.io/zh/</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://modu-kr.github.io/"/>
@@ -38,7 +38,7 @@
   </url>
   <url>
     <loc>https://modu-kr.github.io/th/</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://modu-kr.github.io/"/>
@@ -422,7 +422,7 @@
   </url>
   <url>
     <loc>https://modu-kr.github.io/disclosure/</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.4</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://modu-kr.github.io/disclosure/"/>
@@ -566,7 +566,7 @@
   </url>
   <url>
     <loc>https://modu-kr.github.io/en/disclosure/</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.4</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://modu-kr.github.io/disclosure/"/>
@@ -902,7 +902,7 @@
   </url>
   <url>
     <loc>https://modu-kr.github.io/ja/disclosure/</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.4</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://modu-kr.github.io/disclosure/"/>
@@ -1238,7 +1238,7 @@
   </url>
   <url>
     <loc>https://modu-kr.github.io/th/disclosure/</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.4</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://modu-kr.github.io/disclosure/"/>
@@ -1574,7 +1574,7 @@
   </url>
   <url>
     <loc>https://modu-kr.github.io/zh/disclosure/</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.4</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://modu-kr.github.io/disclosure/"/>
@@ -1862,7 +1862,7 @@
   </url>
   <url>
     <loc>https://modu-kr.github.io/</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://modu-kr.github.io/"/>
